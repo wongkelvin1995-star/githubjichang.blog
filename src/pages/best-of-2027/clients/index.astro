@@ -1,0 +1,46 @@
+---
+import AlmanacLayout from '../../../layouts/AlmanacLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import RepoCard from '../../../components/RepoCard.astro';
+import reposData from '../../../data/repos.json';
+
+const featured = reposData.filter(r => r.stars > 10000 || ['MetaCubeX/mihomo', 'SagerNet/sing-box', 'louislam/uptime-kuma', 'clash-verge-rev/clash-verge-rev'].includes(r.full)).slice(0, 8);
+
+const breadcrumbs = [
+  { label: '2027 年度精选', href: '/best-of-2027/' },
+  { label: '2027 年度最佳客户端' }
+].filter(Boolean);
+
+const title = '2027 年度最佳客户端｜2027 年度精选｜GitHub 机场推荐2027';
+const description = '在界面交互与多核调度上表现出众的跨平台图形客户端。';
+---
+
+<AlmanacLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <section class="almanac-card" style="border-top: 4px solid var(--bronze-gold); background: linear-gradient(180deg, #faf6ee 0%, #ffffff 100%);">
+    <h1 style="font-size: 2.1rem; color: #7f5115; margin-bottom: 0.5rem;">
+      🏆 2027 年度最佳客户端
+    </h1>
+    <p style="font-size: 1.05rem; color: var(--text-ink); line-height: 1.7; margin-bottom: 1.25rem;">
+      在界面交互与多核调度上表现出众的跨平台图形客户端。
+    </p>
+
+    <!-- 导航切换 -->
+    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-subtle);">
+      <a href="/best-of-2027/" class="btn btn-outline" style="font-size: 0.85rem;">年度总榜</a>
+      <a href="/best-of-2027/open-source/" class="btn btn-outline" style="font-size: 0.85rem;">开源旗舰</a>
+      <a href="/best-of-2027/network-tools/" class="btn btn-outline" style="font-size: 0.85rem;">网络工具</a>
+      <a href="/best-of-2027/vpn-projects/" class="btn btn-outline" style="font-size: 0.85rem;">VPN 项目</a>
+      <a href="/best-of-2027/proxy-tools/" class="btn btn-outline" style="font-size: 0.85rem;">代理先锋</a>
+      <a href="/best-of-2027/airport-resources/" class="btn btn-outline" style="font-size: 0.85rem;">机场生态</a>
+      <a href="/best-of-2027/clients/" class="btn btn-outline" style="font-size: 0.85rem;">年度客户端</a>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 1.25rem;">
+      {featured.map(r => (
+        <RepoCard repo={r} />
+      ))}
+    </div>
+  </section>
+</AlmanacLayout>

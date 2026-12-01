@@ -1,0 +1,118 @@
+---
+import AlmanacLayout from '../../../layouts/AlmanacLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+
+const breadcrumbs = [
+  { label: 'GitHub 使用指南', href: '/github-guide/' },
+  { label: 'Release 版本与更新管理指南' }
+];
+
+const title = 'Release版本与更新管理指南2027｜SemVer语义化版本、资产命名与版本跟踪实战';
+const description = '掌握 GitHub Release 资产管理规范，理解语义化版本命名、Changelog 变更日志、CPU 架构产物甄别及长期版本升级维护策略。';
+---
+
+<AlmanacLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <article class="almanac-card" style="border-top: 4px solid var(--forest-green);">
+    <h1 style="font-size: 2rem; color: var(--forest-green-dark); margin-bottom: 0.75rem; line-height: 1.3;">
+      Release 版本与更新管理指南 2027 · 资产命名与安全维护实战
+    </h1>
+    <p style="font-size: 1.05rem; color: var(--text-ink); line-height: 1.8; margin-bottom: 1.5rem;">
+      在开源软件生命周期中，Release 承载着稳定的分发产物。理解版本号规律、架构命名及破坏性更新（Breaking Changes），是保障生产与开发环境连续性的必修课。
+    </p>
+
+    <!-- 导航切换 -->
+    <nav class="guide-nav-tabs" style="margin-bottom: 1.75rem;">
+      <a href="/github-guide/" class="guide-nav-tab">指南首页</a>
+      <a href="/github-guide/search/" class="guide-nav-tab">精准搜索</a>
+      <a href="/github-guide/download/" class="guide-nav-tab">安全下载</a>
+      <a href="/github-guide/readme/" class="guide-nav-tab">文档阅读</a>
+      <a href="/github-guide/releases/" class="guide-nav-tab active">版本管理</a>
+      <a href="/github-guide/topics/" class="guide-nav-tab">主题发现</a>
+      <a href="/github-guide/fork/" class="guide-nav-tab">Fork 分析</a>
+      <a href="/github-guide/clone/" class="guide-nav-tab">克隆加速</a>
+    </nav>
+
+    <!-- 核心教程正文 -->
+    <div style="line-height: 1.85; color: var(--text-ink);">
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        01. 语义化版本号（SemVer）解读规则
+      </h2>
+      <p>
+        多数成熟项目遵循 <code>v主版本号.次版本号.修订号</code>（Major.Minor.Patch）规范：
+      </p>
+      <ul>
+        <li><strong>主版本号（Major）</strong>：代表重构或重大架构变更。通常包含不向后兼容的破坏性修改（Breaking Changes），升级时需重点检查现有配置文件格式。</li>
+        <li><strong>次版本号（Minor）</strong>：新增功能但向下兼容，例如引入新协议支持（如 Hysteria2 或 WireGuard 支持）。</li>
+        <li><strong>修订号（Patch）</strong>：针对已发现缺陷或紧急 CVE 安全漏洞的补丁修复，建议及时跟进升级。</li>
+        <li><strong>Pre-release 标记</strong>：带有 <code>alpha</code>、<code>beta</code> 或 <code>rc</code>（Release Candidate）后缀的版本属于预发布版，可能存在不稳定或内存泄漏隐患，普通用户应慎用。</li>
+      </ul>
+
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        02. 操作系统与 CPU 架构资产命名对应表
+      </h2>
+      <p>
+        现代跨平台客户端与内核在 Releases 中通常发布多达十几种构建物，下载前应确认本机环境：
+      </p>
+      <div style="overflow-x: auto; margin-bottom: 1rem;">
+        <table style="width: 100%; border-collapse: collapse; font-size: 0.875rem;">
+          <thead>
+            <tr style="background: #f4f6f3; color: var(--forest-green-dark);">
+              <th style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle); text-align: left;">操作系统</th>
+              <th style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle); text-align: left;">处理器架构</th>
+              <th style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle); text-align: left;">常见资产文件名标识</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle);">Windows</td>
+              <td style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle);">Intel / AMD 64位</td>
+              <td style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle);"><code>windows-x64-setup.exe</code> / <code>win64.zip</code></td>
+            </tr>
+            <tr>
+              <td style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle);">Windows</td>
+              <td style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle);">ARM 处理器 (骁龙等)</td>
+              <td style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle);"><code>windows-arm64.exe</code> / <code>arm64.zip</code></td>
+            </tr>
+            <tr>
+              <td style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle);">macOS</td>
+              <td style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle);">Apple Silicon (M1/M2/M3/M4)</td>
+              <td style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle);"><code>darwin-arm64.dmg</code> / <code>mac-arm64.tar.gz</code></td>
+            </tr>
+            <tr>
+              <td style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle);">macOS</td>
+              <td style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle);">Intel 芯片老款 Mac</td>
+              <td style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle);"><code>darwin-x64.dmg</code> / <code>universal.dmg</code></td>
+            </tr>
+            <tr>
+              <td style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle);">Linux / 路由器</td>
+              <td style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle);">x86_64 / armv7 / mips</td>
+              <td style="padding: 0.65rem 1rem; border: 1px solid var(--border-subtle);"><code>linux-amd64.tar.gz</code> / <code>armv7.tar.gz</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        03. 稳定升级与回滚管理原则
+      </h2>
+      <p>
+        执行生产环境更新前，遵循以下维护守则可有效防止意外停机：
+      </p>
+      <ul>
+        <li><strong>先备份后覆盖</strong>：在替换客户端或内核前，备份 <code>config.yaml</code> 配置文件和自定义规则脚本；</li>
+        <li><strong>通读 Release Notes</strong>：重点排查是否有弃用参数（Deprecated Flags）或语法变更；</li>
+        <li><strong>保留上一代可执行文件</strong>：将上一稳定版备份为 <code>mihomo-prev.exe</code>，一旦新版发生异常可瞬间无缝回退。</li>
+      </ul>
+
+      <div style="background: var(--bg-paper); padding: 1.25rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); margin-top: 1.5rem;">
+        <h3 style="font-size: 1.1rem; color: var(--forest-green-dark); margin-bottom: 0.5rem;">关联专题推荐</h3>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="/github-guide/download/" style="color: var(--forest-green); font-weight: 600;">开源项目安全下载指南 →</a>
+          <a href="/articles/github-clash-ecosystem-projects-guide/" style="color: var(--forest-green); font-weight: 600;">Clash 生态项目全景与版本演进 →</a>
+        </div>
+      </div>
+    </div>
+  </article>
+</AlmanacLayout>

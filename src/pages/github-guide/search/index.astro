@@ -1,0 +1,100 @@
+---
+import AlmanacLayout from '../../../layouts/AlmanacLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+
+const breadcrumbs = [
+  { label: 'GitHub 使用指南', href: '/github-guide/' },
+  { label: 'GitHub 精准搜索指南' }
+];
+
+const title = 'GitHub精准搜索指南2027｜高级语法、参数筛选与官方源定位实战';
+const description = '系统解析 GitHub 高级搜索语法，掌握 in:name、stars:>、pushed:>、language: 及 fork 过滤参数，秒级定位权威官方开源仓库。';
+---
+
+<AlmanacLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <article class="almanac-card" style="border-top: 4px solid var(--forest-green);">
+    <h1 style="font-size: 2rem; color: var(--forest-green-dark); margin-bottom: 0.75rem; line-height: 1.3;">
+      GitHub 精准搜索指南 2027 · 高级语法与官方源定位实战
+    </h1>
+    <p style="font-size: 1.05rem; color: var(--text-ink); line-height: 1.8; margin-bottom: 1.5rem;">
+      面向开发者与网络爱好者的 GitHub 精准检索实战手册。掌握常用语法糖与组合过滤条件，在海量开源项目中高效定位高可信度的官方原版仓库。
+    </p>
+
+    <!-- 导航切换 -->
+    <nav class="guide-nav-tabs" style="margin-bottom: 1.75rem;">
+      <a href="/github-guide/" class="guide-nav-tab">指南首页</a>
+      <a href="/github-guide/search/" class="guide-nav-tab active">精准搜索</a>
+      <a href="/github-guide/download/" class="guide-nav-tab">安全下载</a>
+      <a href="/github-guide/readme/" class="guide-nav-tab">文档阅读</a>
+      <a href="/github-guide/releases/" class="guide-nav-tab">版本管理</a>
+      <a href="/github-guide/topics/" class="guide-nav-tab">主题发现</a>
+      <a href="/github-guide/fork/" class="guide-nav-tab">Fork 分析</a>
+      <a href="/github-guide/clone/" class="guide-nav-tab">克隆加速</a>
+    </nav>
+
+    <!-- 核心教程正文 -->
+    <div style="line-height: 1.85; color: var(--text-ink);">
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        01. 基础范围限定参数（Scope Modifiers）
+      </h2>
+      <p>
+        默认情况下，GitHub 全局搜索会同时扫描仓库名称、描述、README 以及代码文本，容易被大量无关讨论或搬运仓库淹没。使用以下范围修饰符可精确限定匹配位置：
+      </p>
+      <ul>
+        <li><code>in:name &lt;关键词&gt;</code>：仅在仓库名称中进行匹配。例如查找客户端核心时使用 <code>mihomo in:name</code>。</li>
+        <li><code>in:description &lt;关键词&gt;</code>：仅在仓库简介（Description）中检索，适合寻找某一应用场景的项目。</li>
+        <li><code>in:readme &lt;关键词&gt;</code>：在详细的 README.md 文档内匹配特定术语或协议规范。</li>
+      </ul>
+
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        02. 项目活跃度与时间线筛选
+      </h2>
+      <p>
+        网络代理技术与协议规范演进极快，已废弃的项目通常存在严重的安全漏洞。通过时间线与热度过滤可剔除陈旧代码：
+      </p>
+      <div style="background: #ffffff; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 1rem 1.25rem; margin-bottom: 1rem;">
+        <ul style="margin: 0; padding-left: 1.25rem;">
+          <li><code>pushed:&gt;2026-01-01</code>：仅筛选在指定日期后有代码推送的活跃项目。</li>
+          <li><code>stars:&gt;500</code>：过滤关注度低于 500 的初创项目或低质量搬运仓库。</li>
+          <li><code>forks:&gt;100</code>：寻找被社区广泛二次开发和审查的基石项目。</li>
+          <li><code>archived:false</code>：主动排除作者已设为“只读归档（Archive）”的废弃仓库。</li>
+        </ul>
+      </div>
+
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        03. 开发语言与开源许可证限定
+      </h2>
+      <p>
+        不同开发语言直接决定了软件的运行效率与跨平台表现。例如 Go/Rust 构建的内核具备更高的并发性能与极低的内存占用：
+      </p>
+      <ul>
+        <li><code>language:Go</code> 或 <code>language:Rust</code>：快速定位由 Go 或 Rust 编写的高性能代理内核。</li>
+        <li><code>license:gpl-3.0</code> 或 <code>license:mit</code>：确保项目具备明确规范的开源授权，便于合法合规使用与技术研究。</li>
+      </ul>
+
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        04. 典型实战组合范例
+      </h2>
+      <div style="background: #fdfdfa; border-left: 4px solid var(--forest-green); padding: 1rem 1.25rem; margin-bottom: 1.25rem;">
+        <p style="margin-bottom: 0.5rem;"><strong>实战范例一：定位 2026 年后仍活跃的 Go 语言代理核心</strong></p>
+        <code style="background: #ffffff; border: 1px solid var(--border-subtle); padding: 0.35rem 0.65rem; border-radius: 4px; display: block; font-family: monospace;">proxy kernel in:name,description language:Go stars:&gt;1000 pushed:&gt;2026-01-01 archived:false</code>
+        <p style="margin-top: 0.75rem; margin-bottom: 0.5rem;"><strong>实战范例二：查找优质开源分流规则集</strong></p>
+        <code style="background: #ffffff; border: 1px solid var(--border-subtle); padding: 0.35rem 0.65rem; border-radius: 4px; display: block; font-family: monospace;">ruleset OR geosite in:name stars:&gt;500 pushed:&gt;2026-06-01</code>
+      </div>
+
+      <div style="background: var(--bg-paper); padding: 1.25rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); margin-top: 1.5rem;">
+        <h3 style="font-size: 1.1rem; color: var(--forest-green-dark); margin-bottom: 0.5rem;">下一步阅读建议</h3>
+        <p style="margin-bottom: 0.75rem;">
+          检索到候选仓库后，切勿直接点击下载运行。请继续查阅后续教程掌握完整的核验链路：
+        </p>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="/github-guide/download/" style="color: var(--forest-green); font-weight: 600;">开源项目安全下载指南 →</a>
+          <a href="/github-guide/readme/" style="color: var(--forest-green); font-weight: 600;">仓库与 README 阅读指南 →</a>
+          <a href="/articles/github-repository-security-check-checklist/" style="color: var(--forest-green); font-weight: 600;">全维度安全检查清单 →</a>
+        </div>
+      </div>
+    </div>
+  </article>
+</AlmanacLayout>

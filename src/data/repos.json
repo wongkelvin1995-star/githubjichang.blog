@@ -1,0 +1,3994 @@
+[
+  {
+    "order": 1,
+    "full": "MetaCubeX/mihomo",
+    "owner": "MetaCubeX",
+    "repo": "mihomo",
+    "url": "https://github.com/MetaCubeX/mihomo",
+    "zh": "Clash.Meta 内核的延续项目（mihomo），支持多种代理协议与规则分流，是大量 Clash 系图形客户端的底层内核。",
+    "description": "A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.",
+    "stars": 36232,
+    "forks": 4851,
+    "language": "Python",
+    "topics": [
+      "honkai-star-rail",
+      "mihomo",
+      "python",
+      "star-rail-api"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-29T01:21:43Z",
+    "updated_at": "2026-11-30T07:27:14Z",
+    "latest_release": {
+      "tag": "v1.19.34",
+      "name": "v1.19.34",
+      "published_at": "2026-11-11T07:01:35Z",
+      "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.34"
+    },
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android",
+      "OpenWrt"
+    ],
+    "cats": [
+      "proxy",
+      "clash",
+      "core"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "MetaCubeX",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 MetaCubeX 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 2,
+    "full": "MetaCubeX/ClashMetaForAndroid",
+    "owner": "MetaCubeX",
+    "repo": "ClashMetaForAndroid",
+    "url": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+    "zh": "基于 mihomo 内核的 Android 客户端，可导入 Clash 格式配置与订阅。",
+    "description": "A rule-based tunnel for Android.",
+    "stars": 50528,
+    "forks": 3115,
+    "language": "Kotlin",
+    "topics": [],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": true,
+    "pushed_at": "2026-11-29T01:00:09Z",
+    "updated_at": "2026-11-30T07:57:54Z",
+    "latest_release": {
+      "tag": "v2.11.37",
+      "name": "v2.11.37",
+      "published_at": "2026-11-11T06:52:15Z",
+      "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.37"
+    },
+    "platforms": [
+      "Android"
+    ],
+    "cats": [
+      "proxy",
+      "clash",
+      "client"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "MetaCubeX",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 MetaCubeX 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "社区衍生分支 (Fork)",
+    "riskLevel": "注意核验 (Low-Medium)",
+    "riskNote": "为社区派生分支仓库，使用时请核对上游主线与分支同步情况",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 3,
+    "full": "MetaCubeX/metacubexd",
+    "owner": "MetaCubeX",
+    "repo": "metacubexd",
+    "url": "https://github.com/MetaCubeX/metacubexd",
+    "zh": "mihomo / Clash API 的网页控制面板，用于查看连接、切换策略组与查看日志。",
+    "description": "Mihomo Dashboard, The Official One, XD",
+    "stars": 4781,
+    "forks": 569,
+    "language": "TypeScript",
+    "topics": [
+      "clash",
+      "daisyui",
+      "dashboard",
+      "docker",
+      "electron",
+      "mihomo",
+      "proxy",
+      "solidjs",
+      "tailwindcss"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-28T15:35:41Z",
+    "updated_at": "2026-11-30T07:34:37Z",
+    "latest_release": {
+      "tag": "v1.278.0",
+      "name": "v1.278.0",
+      "published_at": "2026-11-28T15:34:09Z",
+      "url": "https://github.com/MetaCubeX/metacubexd/releases/tag/v1.278.0"
+    },
+    "platforms": [
+      "Web"
+    ],
+    "cats": [
+      "proxy",
+      "clash",
+      "dashboard"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "MetaCubeX",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 MetaCubeX 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 4,
+    "full": "MetaCubeX/meta-rules-dat",
+    "owner": "MetaCubeX",
+    "repo": "meta-rules-dat",
+    "url": "https://github.com/MetaCubeX/meta-rules-dat",
+    "zh": "为 mihomo 提供的 geoip / geosite 规则数据仓库，定期构建发布。",
+    "description": "rules-dat for mihomo",
+    "stars": 5761,
+    "forks": 826,
+    "language": "Shell",
+    "topics": [],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": true,
+    "pushed_at": "2026-11-30T03:40:19Z",
+    "updated_at": "2026-11-30T07:21:28Z",
+    "latest_release": {
+      "tag": "latest",
+      "name": "Release 2026-11-30 11:36",
+      "published_at": "2026-11-30T03:38:50Z",
+      "url": "https://github.com/MetaCubeX/meta-rules-dat/releases/tag/latest"
+    },
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "rules"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "MetaCubeX",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 MetaCubeX 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "社区衍生分支 (Fork)",
+    "riskLevel": "注意核验 (Low-Medium)",
+    "riskNote": "为社区派生分支仓库，使用时请核对上游主线与分支同步情况",
+    "originalAnalysis": {
+      "category": "rules",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 5,
+    "full": "clash-verge-rev/clash-verge-rev",
+    "owner": "clash-verge-rev",
+    "repo": "clash-verge-rev",
+    "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "zh": "基于 Tauri 的桌面图形客户端，内置 mihomo 内核，支持订阅管理、规则与 TUN 模式。",
+    "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+    "stars": 161563,
+    "forks": 11624,
+    "language": "TypeScript",
+    "topics": [
+      "clash",
+      "clash-meta",
+      "clash-verge",
+      "linux",
+      "mac",
+      "mihomo",
+      "tauri-app",
+      "windows"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-30T06:03:07Z",
+    "updated_at": "2026-11-30T07:53:52Z",
+    "latest_release": {
+      "tag": "v2.5.10",
+      "name": "Clash Verge Rev v2.5.10",
+      "published_at": "2026-11-03T10:04:21Z",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.5.10"
+    },
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "proxy",
+      "clash",
+      "client"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "clash-verge-rev",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 clash-verge-rev 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 6,
+    "full": "chen08209/FlClash",
+    "owner": "concord-net",
+    "repo": "FlClash",
+    "url": "https://github.com/concord-net/FlClash",
+    "zh": "基于 Flutter 的多平台 Clash 系客户端，界面采用 Material 风格。",
+    "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
+    "stars": 66511,
+    "forks": 4430,
+    "language": "Dart",
+    "topics": [
+      "clash",
+      "clash-meta",
+      "flutter",
+      "hysteria",
+      "multi-platform",
+      "proxy",
+      "v2ray",
+      "vless",
+      "vpn"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-26T07:58:26Z",
+    "updated_at": "2026-11-30T07:57:58Z",
+    "latest_release": {
+      "tag": "v0.9.5",
+      "name": "v0.9.5",
+      "published_at": "2026-11-26T08:31:49Z",
+      "url": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5"
+    },
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android"
+    ],
+    "cats": [
+      "proxy",
+      "clash",
+      "client"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "concord-net",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 concord-net 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 7,
+    "full": "vernesong/OpenClash",
+    "owner": "vernesong",
+    "repo": "OpenClash",
+    "url": "https://github.com/vernesong/OpenClash",
+    "zh": "运行在 OpenWrt 路由器上的 Clash 系插件，可为局域网设备提供规则分流。",
+    "description": "A Clash Client For OpenWrt",
+    "stars": 28412,
+    "forks": 4086,
+    "language": "JavaScript",
+    "topics": [
+      "clash",
+      "luci",
+      "mihomo",
+      "openclash",
+      "openwrt",
+      "shadowsocks",
+      "snell",
+      "v2ray",
+      "vmess"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-29T07:05:52Z",
+    "updated_at": "2026-11-30T05:20:23Z",
+    "latest_release": {
+      "tag": "v0.48.002",
+      "name": "v0.48.002",
+      "published_at": "2026-10-12T03:40:07Z",
+      "url": "https://github.com/vernesong/OpenClash/releases/tag/v0.48.002"
+    },
+    "platforms": [
+      "OpenWrt"
+    ],
+    "cats": [
+      "proxy",
+      "clash",
+      "client"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "vernesong",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 vernesong 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 8,
+    "full": "juewuy/ShellCrash",
+    "owner": "juewuy",
+    "repo": "ShellCrash",
+    "url": "https://github.com/juewuy/ShellCrash",
+    "zh": "以 Shell 脚本管理 Clash / mihomo 内核的工具，适合路由器与 Linux 设备。",
+    "description": "Run sing-box/mihomo as client in shell",
+    "stars": 13732,
+    "forks": 1890,
+    "language": "Shell",
+    "topics": [],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-29T18:12:42Z",
+    "updated_at": "2026-11-30T05:14:05Z",
+    "latest_release": {
+      "tag": "1.9.4",
+      "name": "1.9.4-release",
+      "published_at": "2026-02-15T11:33:00Z",
+      "url": "https://github.com/juewuy/ShellCrash/releases/tag/1.9.4"
+    },
+    "platforms": [
+      "Linux",
+      "OpenWrt"
+    ],
+    "cats": [
+      "proxy",
+      "clash",
+      "client"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "juewuy",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 juewuy 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 9,
+    "full": "SagerNet/sing-box",
+    "owner": "SagerNet",
+    "repo": "sing-box",
+    "url": "https://github.com/SagerNet/sing-box",
+    "zh": "通用代理平台 sing-box，支持多种入站与出站协议，并提供官方图形客户端。",
+    "description": "The universal proxy platform",
+    "stars": 40459,
+    "forks": 5011,
+    "language": "Go",
+    "topics": [],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-29T04:55:25Z",
+    "updated_at": "2026-11-30T07:53:05Z",
+    "latest_release": {
+      "tag": "v1.14.6",
+      "name": "1.14.6",
+      "published_at": "2026-11-28T00:57:36Z",
+      "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.6"
+    },
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android",
+      "iOS"
+    ],
+    "cats": [
+      "proxy",
+      "core",
+      "singbox"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "SagerNet",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 SagerNet 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 10,
+    "full": "SagerNet/sing-geosite",
+    "owner": "SagerNet",
+    "repo": "sing-geosite",
+    "url": "https://github.com/SagerNet/sing-geosite",
+    "zh": "sing-box 使用的 geosite 规则集生成仓库。",
+    "description": " Geosite database and rule sets for sing-box. ",
+    "stars": 1027,
+    "forks": 315,
+    "language": "Go",
+    "topics": [],
+    "license": "CC-BY-SA-4.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-30T07:12:19Z",
+    "updated_at": "2026-11-29T00:24:45Z",
+    "latest_release": {
+      "tag": "20261130013709",
+      "name": "20261130013709",
+      "published_at": "2026-11-30T07:12:19Z",
+      "url": "https://github.com/SagerNet/sing-geosite/releases/tag/20261130013709"
+    },
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "rules",
+      "singbox"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "SagerNet",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 SagerNet 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "rules",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 11,
+    "full": "GUI-for-Cores/GUI.for.SingBox",
+    "owner": "GUI-for-Cores",
+    "repo": "GUI.for.SingBox",
+    "url": "https://github.com/GUI-for-Cores/GUI.for.SingBox",
+    "zh": "为 sing-box 内核提供桌面图形界面的第三方项目。",
+    "description": "Modern, lightweight desktop app built with Wails (Go) and Vue 3. Efficient, cross-platform, and fast.",
+    "stars": 8238,
+    "forks": 701,
+    "language": "Vue",
+    "topics": [
+      "gui",
+      "rolldown-vite",
+      "sing-box",
+      "typescript",
+      "vue3",
+      "wails"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-25T01:43:32Z",
+    "updated_at": "2026-11-29T10:41:30Z",
+    "latest_release": {
+      "tag": "v1.29.0",
+      "name": "v1.29.0",
+      "published_at": "2026-11-10T14:28:10Z",
+      "url": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/tag/v1.29.0"
+    },
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "proxy",
+      "client",
+      "singbox"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "GUI-for-Cores",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 GUI-for-Cores 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 12,
+    "full": "MatsuriDayo/NekoBoxForAndroid",
+    "owner": "MatsuriDayo",
+    "repo": "NekoBoxForAndroid",
+    "url": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
+    "zh": "基于 sing-box 的 Android 代理客户端。",
+    "description": "NekoBox for Android / sing-box / universal proxy toolchain for Android",
+    "stars": 23660,
+    "forks": 1993,
+    "language": "Kotlin",
+    "topics": [
+      "android",
+      "gfw",
+      "proxy",
+      "shadowsocks",
+      "sing-box",
+      "trojan",
+      "vmess",
+      "vpn"
+    ],
+    "license": "GPL-3.0",
+    "archived": true,
+    "fork": false,
+    "pushed_at": "2026-02-09T03:54:59Z",
+    "updated_at": "2026-11-30T07:28:31Z",
+    "latest_release": {
+      "tag": "1.4.2",
+      "name": "1.4.2",
+      "published_at": "2026-02-09T03:55:00Z",
+      "url": "https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/tag/1.4.2"
+    },
+    "platforms": [
+      "Android"
+    ],
+    "cats": [
+      "proxy",
+      "client",
+      "singbox"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "MatsuriDayo",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 MatsuriDayo 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "已归档 / 停止维护",
+    "riskLevel": "中等风险 (Medium - 停止维护)",
+    "riskNote": "原作者已停止维护或归档，仅作技术档案参考，生产环境建议评估替代方案",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "技术历史研究者、旧配置迁移用户",
+      "usageSafetyNotice": "⚠️ 该项目已处于归档状态，潜在安全漏洞未修复，切勿在关键生产环境运行未审计的二进制文件。"
+    }
+  },
+  {
+    "order": 13,
+    "full": "hiddify/hiddify-app",
+    "owner": "hiddify",
+    "repo": "hiddify-app",
+    "url": "https://github.com/hiddify/hiddify-app",
+    "zh": "基于 sing-box 内核的多平台客户端，支持导入多种订阅格式。",
+    "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
+    "stars": 34614,
+    "forks": 3287,
+    "language": "Dart",
+    "topics": [
+      "clash",
+      "clashmeta",
+      "ech",
+      "hysteria",
+      "hysteria2",
+      "proxy",
+      "reality",
+      "shadowsocks",
+      "shadowtls",
+      "sing-box",
+      "singbox",
+      "ssh",
+      "tuic",
+      "v2ray",
+      "vless",
+      "vmess",
+      "wireguard",
+      "xray"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-26T11:26:30Z",
+    "updated_at": "2026-11-30T07:09:00Z",
+    "latest_release": {
+      "tag": "v5.9.15",
+      "name": "v5.9.15",
+      "published_at": "2026-11-19T07:44:59Z",
+      "url": "https://github.com/hiddify/hiddify-app/releases/tag/v5.9.15"
+    },
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android",
+      "iOS"
+    ],
+    "cats": [
+      "proxy",
+      "client",
+      "singbox"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "hiddify",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 hiddify 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 14,
+    "full": "2dust/v2rayN",
+    "owner": "2dust",
+    "repo": "v2rayN",
+    "url": "https://github.com/2dust/v2rayN",
+    "zh": "桌面图形客户端 v2rayN，支持 Xray、sing-box 等多个内核切换。",
+    "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
+    "stars": 121781,
+    "forks": 16435,
+    "language": "C#",
+    "topics": [
+      "proxy",
+      "shadowsocks",
+      "socks5",
+      "trojan",
+      "v2fly",
+      "v2ray",
+      "vless",
+      "vmess",
+      "windows",
+      "xray",
+      "xtls"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-30T06:43:48Z",
+    "updated_at": "2026-11-30T07:45:11Z",
+    "latest_release": {
+      "tag": "7.25.6",
+      "name": "",
+      "published_at": "2026-10-11T05:59:58Z",
+      "url": "https://github.com/2dust/v2rayN/releases/tag/7.25.6"
+    },
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "cats": [
+      "proxy",
+      "client",
+      "v2ray"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "2dust",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 2dust 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 15,
+    "full": "2dust/v2rayNG",
+    "owner": "2dust",
+    "repo": "v2rayNG",
+    "url": "https://github.com/2dust/v2rayNG",
+    "zh": "Android 平台的 V2Ray / Xray 客户端。",
+    "description": "A V2Ray client for Android, support Xray core and v2fly core",
+    "stars": 66830,
+    "forks": 8799,
+    "language": "Kotlin",
+    "topics": [
+      "android",
+      "proxy",
+      "shadowsocks",
+      "socks5",
+      "trojan",
+      "v2fly",
+      "v2ray",
+      "vless",
+      "vmess",
+      "vpn",
+      "xray",
+      "xtls"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-30T07:07:40Z",
+    "updated_at": "2026-11-30T07:55:45Z",
+    "latest_release": {
+      "tag": "2.3.15",
+      "name": "",
+      "published_at": "2026-11-01T06:59:32Z",
+      "url": "https://github.com/2dust/v2rayNG/releases/tag/2.3.15"
+    },
+    "platforms": [
+      "Android"
+    ],
+    "cats": [
+      "proxy",
+      "client",
+      "v2ray"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "2dust",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 2dust 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 16,
+    "full": "XTLS/Xray-core",
+    "owner": "XTLS",
+    "repo": "Xray-core",
+    "url": "https://github.com/XTLS/Xray-core",
+    "zh": "Xray 核心项目，提供 VLESS、XTLS、REALITY 等协议实现。",
+    "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
+    "stars": 43252,
+    "forks": 6217,
+    "language": "Go",
+    "topics": [
+      "anticensorship",
+      "dns",
+      "network",
+      "proxy",
+      "reality",
+      "shadowsocks",
+      "socks5",
+      "tls",
+      "trojan",
+      "tunnel",
+      "utls",
+      "vision",
+      "vless",
+      "vmess",
+      "vpn",
+      "wireguard",
+      "xhttp",
+      "xray",
+      "xtls",
+      "xudp"
+    ],
+    "license": "MPL-2.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-29T07:11:38Z",
+    "updated_at": "2026-11-30T07:15:58Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android"
+    ],
+    "cats": [
+      "proxy",
+      "core",
+      "xray"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "XTLS",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 XTLS 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 17,
+    "full": "XTLS/REALITY",
+    "owner": "XTLS",
+    "repo": "REALITY",
+    "url": "https://github.com/XTLS/REALITY",
+    "zh": "REALITY 传输层安全实现的独立仓库，被 Xray 等项目引用。",
+    "description": "THE NEXT FUTURE",
+    "stars": 5650,
+    "forks": 492,
+    "language": "Go",
+    "topics": [
+      "reality",
+      "vless",
+      "xray",
+      "xtls",
+      "xudp"
+    ],
+    "license": "MPL-2.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-08T10:22:18Z",
+    "updated_at": "2026-11-29T17:05:11Z",
+    "latest_release": null,
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "proxy",
+      "xray"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "XTLS",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 XTLS 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 18,
+    "full": "v2fly/v2ray-core",
+    "owner": "v2fly",
+    "repo": "v2ray-core",
+    "url": "https://github.com/v2fly/v2ray-core",
+    "zh": "V2Ray 社区维护版核心（v2fly），提供 VMess 等协议实现。",
+    "description": "A platform for building proxies to bypass network restrictions.",
+    "stars": 34814,
+    "forks": 5079,
+    "language": "Go",
+    "topics": [
+      "anticensorship",
+      "hacktoberfest",
+      "network",
+      "proxy",
+      "shadowsocks",
+      "socks5",
+      "trojan",
+      "tunnel",
+      "v2fly",
+      "v2ray",
+      "vless",
+      "vmess",
+      "vpn"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-25T21:10:34Z",
+    "updated_at": "2026-11-30T05:09:41Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "proxy",
+      "core",
+      "v2ray"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "v2fly",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 v2fly 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 19,
+    "full": "v2fly/domain-list-community",
+    "owner": "v2fly",
+    "repo": "domain-list-community",
+    "url": "https://github.com/v2fly/domain-list-community",
+    "zh": "社区维护的域名分类列表，是众多 geosite 数据的上游来源。",
+    "description": "Community managed domain list. Generate geosite.dat for V2Ray.",
+    "stars": 10048,
+    "forks": 1495,
+    "language": "Go",
+    "topics": [
+      "geosite",
+      "v2ray"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-30T02:02:29Z",
+    "updated_at": "2026-11-30T06:33:53Z",
+    "latest_release": null,
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "rules",
+      "v2ray"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "v2fly",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 v2fly 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "rules",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 20,
+    "full": "Loyalsoldier/v2ray-rules-dat",
+    "owner": "Loyalsoldier",
+    "repo": "v2ray-rules-dat",
+    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat",
+    "zh": "增强版 geoip.dat / geosite.dat 规则文件，每日自动构建。",
+    "description": "🦄 🎃 👻 V2Ray 路由规则文件加强版，可代替 V2Ray 官方 geoip.dat 和 geosite.dat，适用于 V2Ray、Xray-core、mihomo(Clash-Meta)、hysteria、Trojan-Go 和 leaf。Enhanced edition of V2Ray rules dat files, applicable to V2Ray, Xray-core, mihomo(Clash-Meta), hysteria, Trojan-Go and leaf.",
+    "stars": 21142,
+    "forks": 2796,
+    "language": "Go",
+    "topics": [
+      "adblock",
+      "adguard",
+      "anticensorship",
+      "chinalist",
+      "dnsmasq",
+      "easylist",
+      "geoip",
+      "geosite",
+      "gfw",
+      "gfwlist",
+      "hysteria",
+      "ipv4",
+      "ipv6",
+      "mihomo",
+      "proxy",
+      "routing",
+      "trojan",
+      "trojan-go",
+      "v2ray",
+      "xray"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-29T22:05:14Z",
+    "updated_at": "2026-11-30T07:21:02Z",
+    "latest_release": null,
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "rules",
+      "v2ray"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "Loyalsoldier",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 Loyalsoldier 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "rules",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 21,
+    "full": "Loyalsoldier/clash-rules",
+    "owner": "Loyalsoldier",
+    "repo": "clash-rules",
+    "url": "https://github.com/Loyalsoldier/clash-rules",
+    "zh": "适用于 Clash Premium / mihomo 的 RULE-SET 规则集合。",
+    "description": "🦄️ 🎃 👻 Clash Premium 规则集(RULE-SET)，兼容 ClashX Pro、Clash for Windows 等基于 Clash Premium 内核的客户端。",
+    "stars": 29543,
+    "forks": 2227,
+    "language": "Go",
+    "topics": [
+      "adblock",
+      "adguard",
+      "anticensorship",
+      "chinalist",
+      "clash",
+      "dnsmasq",
+      "easylist",
+      "geosite",
+      "gfw",
+      "gfwlist",
+      "proxy",
+      "routing",
+      "shadowsocks",
+      "ss",
+      "ssr",
+      "surge",
+      "v2ray"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-29T22:35:16Z",
+    "updated_at": "2026-11-30T04:38:16Z",
+    "latest_release": null,
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "rules",
+      "clash"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "Loyalsoldier",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 Loyalsoldier 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "rules",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 22,
+    "full": "blackmatrix7/ios_rule_script",
+    "owner": "blackmatrix7",
+    "repo": "ios_rule_script",
+    "url": "https://github.com/blackmatrix7/ios_rule_script",
+    "zh": "覆盖多种客户端格式的分流规则与脚本集合。",
+    "description": "分流规则、重写写规则及脚本。",
+    "stars": 28814,
+    "forks": 4148,
+    "language": "JavaScript",
+    "topics": [],
+    "license": "GPL-2.0",
+    "archived": true,
+    "fork": false,
+    "pushed_at": "2026-10-27T21:45:44Z",
+    "updated_at": "2026-11-30T05:35:55Z",
+    "latest_release": null,
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "rules"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "blackmatrix7",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 blackmatrix7 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "已归档 / 停止维护",
+    "riskLevel": "中等风险 (Medium - 停止维护)",
+    "riskNote": "原作者已停止维护或归档，仅作技术档案参考，生产环境建议评估替代方案",
+    "originalAnalysis": {
+      "category": "rules",
+      "targetAudience": "技术历史研究者、旧配置迁移用户",
+      "usageSafetyNotice": "⚠️ 该项目已处于归档状态，潜在安全漏洞未修复，切勿在关键生产环境运行未审计的二进制文件。"
+    }
+  },
+  {
+    "order": 23,
+    "full": "ACL4SSR/ACL4SSR",
+    "owner": "ACL4SSR",
+    "repo": "ACL4SSR",
+    "url": "https://github.com/ACL4SSR/ACL4SSR",
+    "zh": "常被订阅转换模板引用的分流规则与配置模板仓库。",
+    "description": "SSR 去广告ACL规则/SS完整GFWList规则/Clash规则碎片，Telegram频道订阅地址",
+    "stars": 7021,
+    "forks": 2040,
+    "language": "Python",
+    "topics": [
+      "acl",
+      "acl4ssr",
+      "clash",
+      "gfwlist"
+    ],
+    "license": "CC-BY-SA-4.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-29T04:59:43Z",
+    "updated_at": "2026-11-30T03:13:10Z",
+    "latest_release": null,
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "rules",
+      "subscription"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "ACL4SSR",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 ACL4SSR 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "rules",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 24,
+    "full": "tindy2013/subconverter",
+    "owner": "tindy2013",
+    "repo": "subconverter",
+    "url": "https://github.com/tindy2013/subconverter",
+    "zh": "订阅格式转换后端，可在 Clash、Surge、Quantumult X 等格式之间转换。",
+    "description": "Utility to convert between various subscription format",
+    "stars": 17131,
+    "forks": 3836,
+    "language": "C++",
+    "topics": [
+      "clash",
+      "clashr",
+      "emoji",
+      "gist",
+      "quantumult",
+      "quantumultx",
+      "regular-expression",
+      "rename",
+      "ss",
+      "ssr",
+      "subconverter",
+      "surfboard",
+      "surge",
+      "v2ray"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-07-09T15:40:27Z",
+    "updated_at": "2026-11-29T15:08:44Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Docker"
+    ],
+    "cats": [
+      "subscription"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "tindy2013",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 tindy2013 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "subscription",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 25,
+    "full": "CareyWang/sub-web",
+    "owner": "CareyWang",
+    "repo": "sub-web",
+    "url": "https://github.com/CareyWang/sub-web",
+    "zh": "配合 subconverter 使用的前端页面，用于生成转换后的订阅链接。",
+    "description": "配合 subconverter 使用的前端页面，用于生成转换后的订阅链接。",
+    "stars": 6468,
+    "forks": 2023,
+    "language": "JavaScript",
+    "topics": [],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-07T14:06:49Z",
+    "updated_at": "2026-11-28T23:49:49Z",
+    "latest_release": null,
+    "platforms": [
+      "Web"
+    ],
+    "cats": [
+      "subscription"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "CareyWang",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 CareyWang 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "subscription",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 26,
+    "full": "shadowsocks/shadowsocks-rust",
+    "owner": "shadowsocks",
+    "repo": "shadowsocks-rust",
+    "url": "https://github.com/shadowsocks/shadowsocks-rust",
+    "zh": "Shadowsocks 协议的 Rust 实现，包含服务端与本地客户端。",
+    "description": "A Rust port of shadowsocks",
+    "stars": 11016,
+    "forks": 1468,
+    "language": "Rust",
+    "topics": [
+      "http-proxy",
+      "rust",
+      "security",
+      "shadowsocks",
+      "socks4",
+      "socks5",
+      "transparent-proxy"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-29T05:12:49Z",
+    "updated_at": "2026-11-30T02:02:14Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "proxy",
+      "core",
+      "shadowsocks"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "shadowsocks",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 shadowsocks 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 27,
+    "full": "shadowsocks/shadowsocks-libev",
+    "owner": "shadowsocks",
+    "repo": "shadowsocks-c",
+    "url": "https://github.com/shadowsocks/shadowsocks-c",
+    "zh": "Shadowsocks 的 C 语言轻量实现，适合嵌入式与路由器环境。",
+    "description": "Self-contained Shadowsocks implementation in C with libuv, asynchronous DNS, and portable static builds for Linux, macOS, Windows, and FreeBSD.",
+    "stars": 16190,
+    "forks": 6181,
+    "language": "C++",
+    "topics": [
+      "c",
+      "shadowsocks"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-10-28T01:34:50Z",
+    "updated_at": "2026-11-30T05:36:08Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux"
+    ],
+    "cats": [
+      "proxy",
+      "core",
+      "shadowsocks"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "shadowsocks",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 shadowsocks 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 28,
+    "full": "shadowsocks/shadowsocks-windows",
+    "owner": "shadowsocks",
+    "repo": "shadowsocks-windows",
+    "url": "https://github.com/shadowsocks/shadowsocks-windows",
+    "zh": "Shadowsocks 官方组织下的 Windows 客户端。",
+    "description": "A C# port of shadowsocks",
+    "stars": 59479,
+    "forks": 16093,
+    "language": "C#",
+    "topics": [
+      "c-sharp",
+      "proxy",
+      "shadowsocks"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2025-01-01T08:09:55Z",
+    "updated_at": "2026-11-30T06:55:05Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows"
+    ],
+    "cats": [
+      "proxy",
+      "client",
+      "shadowsocks"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "shadowsocks",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 shadowsocks 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 29,
+    "full": "shadowsocks/shadowsocks-android",
+    "owner": "shadowsocks",
+    "repo": "shadowsocks-android",
+    "url": "https://github.com/shadowsocks/shadowsocks-android",
+    "zh": "Shadowsocks 官方组织下的 Android 客户端。",
+    "description": "A shadowsocks client for Android",
+    "stars": 36864,
+    "forks": 11375,
+    "language": "Kotlin",
+    "topics": [
+      "android",
+      "shadowsocks"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-08-09T11:06:54Z",
+    "updated_at": "2026-11-30T07:54:59Z",
+    "latest_release": null,
+    "platforms": [
+      "Android"
+    ],
+    "cats": [
+      "proxy",
+      "client",
+      "shadowsocks"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "shadowsocks",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 shadowsocks 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 30,
+    "full": "apernet/hysteria",
+    "owner": "HyNetworks",
+    "repo": "hysteria",
+    "url": "https://github.com/HyNetworks/hysteria",
+    "zh": "基于 QUIC 的代理工具 Hysteria，侧重在不稳定网络下的传输表现。",
+    "description": "Hysteria is powerful, lightning-fast, and censorship-resistant open-source proxy software",
+    "stars": 23245,
+    "forks": 2338,
+    "language": "Go",
+    "topics": [
+      "censorship-circumvention",
+      "golang",
+      "http-proxy",
+      "hysteria",
+      "proxy",
+      "quic",
+      "relay",
+      "reliable-udp",
+      "socks5",
+      "tun",
+      "vpn"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-28T22:06:10Z",
+    "updated_at": "2026-11-30T05:26:02Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "proxy",
+      "core"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "HyNetworks",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 HyNetworks 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 31,
+    "full": "trojan-gfw/trojan",
+    "owner": "trojan-gfw",
+    "repo": "trojan",
+    "url": "https://github.com/trojan-gfw/trojan",
+    "zh": "Trojan 协议的原始 C++ 实现。",
+    "description": "An unidentifiable mechanism that helps you bypass GFW.",
+    "stars": 19750,
+    "forks": 2994,
+    "language": "C++",
+    "topics": [
+      "anticensorship",
+      "antisurveillance",
+      "bypass-gfw",
+      "censorship-circumvention",
+      "china",
+      "gfw",
+      "trojan"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2024-08-21T09:27:36Z",
+    "updated_at": "2026-11-30T07:42:40Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "proxy",
+      "core"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "trojan-gfw",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 trojan-gfw 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 32,
+    "full": "p4gefau1t/trojan-go",
+    "owner": "p4gefau1t",
+    "repo": "trojan-go",
+    "url": "https://github.com/p4gefau1t/trojan-go",
+    "zh": "Trojan 协议的 Go 实现，附加多路复用等扩展功能。",
+    "description": "Go实现的Trojan代理，支持多路复用/路由功能/CDN中转/Shadowsocks混淆插件，多平台，无依赖。A Trojan proxy written in Go. An unidentifiable mechanism that helps you bypass GFW. https://p4gefau1t.github.io/trojan-go/",
+    "stars": 8381,
+    "forks": 1748,
+    "language": "Go",
+    "topics": [
+      "anticensorship",
+      "china",
+      "gfw",
+      "go",
+      "golang",
+      "network",
+      "privacy",
+      "proxy",
+      "tls",
+      "transparent-proxy",
+      "trojan-gfw",
+      "trojan-go",
+      "tunnel"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2024-07-14T08:52:08Z",
+    "updated_at": "2026-11-28T16:50:24Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "proxy",
+      "core"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "p4gefau1t",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 p4gefau1t 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 33,
+    "full": "Qv2ray/Qv2ray",
+    "owner": "Qv2ray",
+    "repo": "Qv2ray",
+    "url": "https://github.com/Qv2ray/Qv2ray",
+    "zh": "曾经流行的跨平台 V2Ray 图形客户端，现已归档，适合作为“停止维护项目”的识别案例。",
+    "description": ":star: Linux / Windows / macOS 跨平台 V2Ray 客户端 | 支持 VMess / VLESS / SSR / Trojan / Trojan-Go / NaiveProxy / HTTP / HTTPS / SOCKS5 | 使用 C++ / Qt 开发 | 可拓展插件式设计 :star:",
+    "stars": 16857,
+    "forks": 3121,
+    "language": "C++",
+    "topics": [
+      "aur",
+      "cmake",
+      "cpp",
+      "cpp17",
+      "debian",
+      "plugin",
+      "qt5",
+      "qv2ray",
+      "qv2ray-plugins",
+      "ssr",
+      "trojan",
+      "trojan-go",
+      "v2fly",
+      "v2ray"
+    ],
+    "license": "GPL-3.0",
+    "archived": true,
+    "fork": false,
+    "pushed_at": "2026-10-29T15:08:19Z",
+    "updated_at": "2026-11-29T12:43:32Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "proxy",
+      "client",
+      "v2ray"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "Qv2ray",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 Qv2ray 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "已归档 / 停止维护",
+    "riskLevel": "中等风险 (Medium - 停止维护)",
+    "riskNote": "原作者已停止维护或归档，仅作技术档案参考，生产环境建议评估替代方案",
+    "originalAnalysis": {
+      "category": "proxy",
+      "targetAudience": "技术历史研究者、旧配置迁移用户",
+      "usageSafetyNotice": "⚠️ 该项目已处于归档状态，潜在安全漏洞未修复，切勿在关键生产环境运行未审计的二进制文件。"
+    }
+  },
+  {
+    "order": 34,
+    "full": "WireGuard/wireguard-go",
+    "owner": "WireGuard",
+    "repo": "wireguard-go",
+    "url": "https://github.com/WireGuard/wireguard-go",
+    "zh": "WireGuard 协议的 Go 语言用户态实现，由 WireGuard 项目维护（GitHub 为镜像）。",
+    "description": "Mirror only. Official repository is at https://git.zx2c4.com/wireguard-go",
+    "stars": 4599,
+    "forks": 1759,
+    "language": "Go",
+    "topics": [],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-10-24T22:10:38Z",
+    "updated_at": "2026-11-30T07:01:42Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "cats": [
+      "vpn",
+      "wireguard"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "WireGuard",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 WireGuard 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "vpn",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 35,
+    "full": "wg-easy/wg-easy",
+    "owner": "wg-easy",
+    "repo": "wg-easy",
+    "url": "https://github.com/wg-easy/wg-easy",
+    "zh": "以 Docker 方式部署 WireGuard 并提供网页管理界面的工具。",
+    "description": "The easiest way to run WireGuard VPN + Web-based Admin UI.",
+    "stars": 27627,
+    "forks": 2631,
+    "language": "TypeScript",
+    "topics": [],
+    "license": "AGPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-30T07:58:33Z",
+    "updated_at": "2026-11-30T07:40:29Z",
+    "latest_release": null,
+    "platforms": [
+      "Docker",
+      "Linux"
+    ],
+    "cats": [
+      "vpn",
+      "wireguard"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "wg-easy",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 wg-easy 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "vpn",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 36,
+    "full": "ngoduykhanh/wireguard-ui",
+    "owner": "ngoduykhanh",
+    "repo": "wireguard-ui",
+    "url": "https://github.com/ngoduykhanh/wireguard-ui",
+    "zh": "WireGuard 服务端的网页配置管理界面。",
+    "description": "Wireguard web interface",
+    "stars": 5162,
+    "forks": 642,
+    "language": "Go",
+    "topics": [
+      "wireguard",
+      "wireguard-admin",
+      "wireguard-config-gen",
+      "wireguard-go",
+      "wireguard-ui",
+      "wireguard-vpn",
+      "wireguard-web"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2024-08-09T14:26:26Z",
+    "updated_at": "2026-11-28T15:08:38Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux",
+      "Docker"
+    ],
+    "cats": [
+      "vpn",
+      "wireguard"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "ngoduykhanh",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 ngoduykhanh 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "vpn",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 37,
+    "full": "angristan/wireguard-install",
+    "owner": "angristan",
+    "repo": "wireguard-install",
+    "url": "https://github.com/angristan/wireguard-install",
+    "zh": "在 Linux 服务器上安装 WireGuard 的 Shell 脚本。",
+    "description": "WireGuard VPN installer for Linux servers",
+    "stars": 11451,
+    "forks": 1672,
+    "language": "Shell",
+    "topics": [
+      "linux",
+      "nat",
+      "privacy",
+      "vpn",
+      "wireguard"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-05-02T15:59:41Z",
+    "updated_at": "2026-11-30T07:32:46Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux"
+    ],
+    "cats": [
+      "vpn",
+      "wireguard"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "angristan",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 angristan 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "vpn",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 38,
+    "full": "OpenVPN/openvpn",
+    "owner": "OpenVPN",
+    "repo": "openvpn",
+    "url": "https://github.com/OpenVPN/openvpn",
+    "zh": "OpenVPN 开源 VPN 守护进程的官方仓库。",
+    "description": "OpenVPN  is  an open source VPN daemon",
+    "stars": 14891,
+    "forks": 3447,
+    "language": "C",
+    "topics": [
+      "security",
+      "vpn"
+    ],
+    "license": "GPL-2.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-29T21:47:20Z",
+    "updated_at": "2026-11-30T06:02:56Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "vpn"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "OpenVPN",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 OpenVPN 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "vpn",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 39,
+    "full": "hwdsl2/setup-ipsec-vpn",
+    "owner": "hwdsl2",
+    "repo": "setup-ipsec-vpn",
+    "url": "https://github.com/hwdsl2/setup-ipsec-vpn",
+    "zh": "自动搭建 IPsec VPN 服务器（IPsec/L2TP、IKEv2）的脚本。",
+    "description": "Set up your own IPsec VPN server in just a few minutes, with IPsec/L2TP, Cisco IPsec and IKEv2. Supports Ubuntu, Debian, CentOS/RHEL, Alpine Linux and Raspberry Pi OS. Includes client config and management scripts.",
+    "stars": 29168,
+    "forks": 6513,
+    "language": "Shell",
+    "topics": [
+      "alpine-linux",
+      "bash",
+      "cisco-ipsec",
+      "debian",
+      "encryption",
+      "ikev2",
+      "installer",
+      "ipsec",
+      "l2tp",
+      "libreswan",
+      "linux",
+      "network",
+      "privacy",
+      "raspberry-pi",
+      "security",
+      "self-hosted",
+      "ubuntu",
+      "vpn",
+      "vpn-client",
+      "vpn-server"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-29T06:17:45Z",
+    "updated_at": "2026-11-30T05:41:50Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux"
+    ],
+    "cats": [
+      "vpn"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "hwdsl2",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 hwdsl2 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "vpn",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 40,
+    "full": "tailscale/tailscale",
+    "owner": "tailscale",
+    "repo": "tailscale",
+    "url": "https://github.com/tailscale/tailscale",
+    "zh": "基于 WireGuard 的组网工具 Tailscale 的客户端与核心代码。",
+    "description": "The easiest, most secure way to use WireGuard and 2FA.",
+    "stars": 39895,
+    "forks": 3588,
+    "language": "Go",
+    "topics": [
+      "2fa",
+      "oauth",
+      "sso",
+      "tailscale",
+      "vpn",
+      "wireguard"
+    ],
+    "license": "BSD-3-Clause",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-30T06:56:19Z",
+    "updated_at": "2026-11-30T07:50:42Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android",
+      "iOS"
+    ],
+    "cats": [
+      "vpn",
+      "wireguard"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "tailscale",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 tailscale 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "vpn",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 41,
+    "full": "juanfont/headscale",
+    "owner": "juanfont",
+    "repo": "headscale",
+    "url": "https://github.com/juanfont/headscale",
+    "zh": "Tailscale 控制服务器的开源自托管实现。",
+    "description": "An open source, self-hosted implementation of the Tailscale control server",
+    "stars": 46249,
+    "forks": 2687,
+    "language": "Go",
+    "topics": [
+      "tailscale",
+      "tailscale-control-server",
+      "tailscale-server",
+      "wireguard"
+    ],
+    "license": "BSD-3-Clause",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-30T04:44:52Z",
+    "updated_at": "2026-11-30T07:38:31Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux",
+      "Docker"
+    ],
+    "cats": [
+      "vpn",
+      "wireguard"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "juanfont",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 juanfont 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "vpn",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 42,
+    "full": "netbirdio/netbird",
+    "owner": "netbirdio",
+    "repo": "netbird",
+    "url": "https://github.com/netbirdio/netbird",
+    "zh": "基于 WireGuard 的点对点组网与访问控制平台。",
+    "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
+    "stars": 31396,
+    "forks": 1896,
+    "language": "Go",
+    "topics": [
+      "golang",
+      "mesh",
+      "mesh-networks",
+      "nat-traversal",
+      "netbird",
+      "vpn",
+      "wireguard",
+      "wireguard-vpn",
+      "wiretrustee",
+      "zero-trust-network-access"
+    ],
+    "license": "BSD-3-Clause",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-29T17:51:49Z",
+    "updated_at": "2026-11-30T07:32:59Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android",
+      "iOS"
+    ],
+    "cats": [
+      "vpn",
+      "wireguard"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "netbirdio",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 netbirdio 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "vpn",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 43,
+    "full": "slackhq/nebula",
+    "owner": "slackhq",
+    "repo": "nebula",
+    "url": "https://github.com/slackhq/nebula",
+    "zh": "Slack 开源的覆盖网络（overlay network）工具。",
+    "description": "A scalable overlay networking tool with a focus on performance, simplicity and security",
+    "stars": 18583,
+    "forks": 1209,
+    "language": "Go",
+    "topics": [],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-24T15:16:34Z",
+    "updated_at": "2026-11-30T07:48:14Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "vpn"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "slackhq",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 slackhq 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "vpn",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 44,
+    "full": "zerotier/ZeroTierOne",
+    "owner": "zerotier",
+    "repo": "ZeroTierOne",
+    "url": "https://github.com/zerotier/ZeroTierOne",
+    "zh": "ZeroTier 虚拟局域网客户端与核心。",
+    "description": "A Smart Ethernet Switch for Earth",
+    "stars": 17295,
+    "forks": 1999,
+    "language": "C++",
+    "topics": [
+      "decentralization",
+      "networking",
+      "peer-to-peer",
+      "sd-wan",
+      "sdn",
+      "virtual-network",
+      "vpn"
+    ],
+    "license": "BSL-1.1 (商业源码许可证)",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-09-03T17:04:55Z",
+    "updated_at": "2026-11-30T07:29:49Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android",
+      "iOS"
+    ],
+    "cats": [
+      "vpn"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "zerotier",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 zerotier 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "vpn",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 45,
+    "full": "AdguardTeam/AdGuardHome",
+    "owner": "AdguardTeam",
+    "repo": "AdGuardHome",
+    "url": "https://github.com/AdguardTeam/AdGuardHome",
+    "zh": "可自托管的全网广告与追踪拦截 DNS 服务器。",
+    "description": "Network-wide ads & trackers blocking DNS server",
+    "stars": 38960,
+    "forks": 2644,
+    "language": "TypeScript",
+    "topics": [
+      "adblock",
+      "adguard",
+      "dns",
+      "dns-over-https",
+      "dns-over-quic",
+      "dns-over-tls",
+      "dnscrypt",
+      "golang",
+      "open-source",
+      "privacy"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-27T14:29:56Z",
+    "updated_at": "2026-11-30T07:08:29Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "OpenWrt",
+      "Docker"
+    ],
+    "cats": [
+      "dns"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "AdguardTeam",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 AdguardTeam 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "dns",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 46,
+    "full": "pi-hole/pi-hole",
+    "owner": "pi-hole",
+    "repo": "pi-hole",
+    "url": "https://github.com/pi-hole/pi-hole",
+    "zh": "以 DNS 黑洞方式拦截广告的网络级工具。",
+    "description": "A black hole for Internet advertisements",
+    "stars": 62299,
+    "forks": 3405,
+    "language": "Shell",
+    "topics": [
+      "ad-blocker",
+      "blocker",
+      "cloud",
+      "dashboard",
+      "dhcp",
+      "dhcp-server",
+      "dns-server",
+      "dnsmasq",
+      "pi-hole",
+      "raspberry-pi",
+      "shell"
+    ],
+    "license": "EUPL-1.2",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-29T17:59:17Z",
+    "updated_at": "2026-11-30T07:50:31Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux",
+      "Docker"
+    ],
+    "cats": [
+      "dns"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "pi-hole",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 pi-hole 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "dns",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 47,
+    "full": "DNSCrypt/dnscrypt-proxy",
+    "owner": "DNSCrypt",
+    "repo": "dnscrypt-proxy",
+    "url": "https://github.com/DNSCrypt/dnscrypt-proxy",
+    "zh": "支持 DNSCrypt 与 DoH 等加密 DNS 协议的本地代理。",
+    "description": "dnscrypt-proxy 2 - A flexible DNS proxy, with support for encrypted DNS protocols.",
+    "stars": 13896,
+    "forks": 1135,
+    "language": "Go",
+    "topics": [
+      "anonymized",
+      "anonymized-dns",
+      "dns",
+      "dns-over-https",
+      "dnscrypt",
+      "dnscrypt-proxy",
+      "dnscrypt-proxy2",
+      "doh",
+      "oblivious-dns-over-https",
+      "oblivious-doh",
+      "odoh",
+      "proxy"
+    ],
+    "license": "ISC",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-30T03:53:03Z",
+    "updated_at": "2026-11-30T03:36:40Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "OpenWrt"
+    ],
+    "cats": [
+      "dns",
+      "security"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "DNSCrypt",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 DNSCrypt 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "dns",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 48,
+    "full": "IrineSistiana/mosdns",
+    "owner": "IrineSistiana",
+    "repo": "mosdns",
+    "url": "https://github.com/IrineSistiana/mosdns",
+    "zh": "插件化的 DNS 转发器，可按规则分流解析请求。",
+    "description": "一个 DNS 转发器",
+    "stars": 3790,
+    "forks": 493,
+    "language": "Go",
+    "topics": [
+      "dns",
+      "dns-over-http",
+      "dns-over-https",
+      "dns-over-quic",
+      "dns-over-tls",
+      "dns-proxy",
+      "dns-server",
+      "mosdns"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-02-27T07:01:08Z",
+    "updated_at": "2026-11-28T12:46:09Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux",
+      "Windows",
+      "OpenWrt"
+    ],
+    "cats": [
+      "dns"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "IrineSistiana",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 IrineSistiana 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "dns",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 49,
+    "full": "pymumu/smartdns",
+    "owner": "pymumu",
+    "repo": "smartdns",
+    "url": "https://github.com/pymumu/smartdns",
+    "zh": "本地 DNS 服务器，会从多个上游选择响应较快的结果。",
+    "description": "A local DNS server to obtain the fastest website IP for the best Internet experience, support DoT, DoH, DoQ. 一个本地DNS服务器，获取最快的网站IP，获得最佳上网体验，支持DoH，DoT，DoQ。",
+    "stars": 11470,
+    "forks": 1252,
+    "language": "C",
+    "topics": [
+      "c",
+      "dns",
+      "dns-over-https",
+      "dns-over-tls",
+      "dns-server",
+      "dns64",
+      "doh",
+      "doh3",
+      "doq",
+      "dot",
+      "nftables",
+      "nftables-sets",
+      "openwrt",
+      "openwrt-package",
+      "smartdns",
+      "stubby"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-25T18:16:35Z",
+    "updated_at": "2026-11-30T06:55:53Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux",
+      "OpenWrt"
+    ],
+    "cats": [
+      "dns"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "pymumu",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 pymumu 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "dns",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 50,
+    "full": "coredns/coredns",
+    "owner": "coredns",
+    "repo": "coredns",
+    "url": "https://github.com/coredns/coredns",
+    "zh": "CNCF 毕业项目，插件化的 DNS 服务器。",
+    "description": "CoreDNS is a DNS server that chains plugins",
+    "stars": 14468,
+    "forks": 2578,
+    "language": "Go",
+    "topics": [
+      "cncf",
+      "coredns",
+      "dns-server",
+      "go",
+      "plugin",
+      "service-discovery"
+    ],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-27T04:14:46Z",
+    "updated_at": "2026-11-29T19:15:37Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux",
+      "Docker"
+    ],
+    "cats": [
+      "dns"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "coredns",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 coredns 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "dns",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 51,
+    "full": "librespeed/speedtest",
+    "owner": "librespeed",
+    "repo": "speedtest",
+    "url": "https://github.com/librespeed/speedtest",
+    "zh": "可自托管的网页测速工具，无需 Flash 或 Java。",
+    "description": "Self-hosted Speed Test for HTML5 and more. Easy setup, examples, configurable, mobile friendly. Supports PHP, Node, Multiple servers, and more",
+    "stars": 15338,
+    "forks": 2517,
+    "language": "JavaScript",
+    "topics": [
+      "hacktoberfest",
+      "html5-speedtest",
+      "internet-speed",
+      "internet-speed-checker",
+      "librespeed",
+      "php",
+      "speedtest",
+      "web-worker",
+      "xhr"
+    ],
+    "license": "LGPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-27T07:04:59Z",
+    "updated_at": "2026-11-30T01:00:59Z",
+    "latest_release": null,
+    "platforms": [
+      "Web",
+      "Docker"
+    ],
+    "cats": [
+      "speedtest"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "librespeed",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 librespeed 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "speedtest",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 52,
+    "full": "openspeedtest/Speed-Test",
+    "owner": "openspeedtest",
+    "repo": "Speed-Test",
+    "url": "https://github.com/openspeedtest/Speed-Test",
+    "zh": "HTML5 网络测速服务端，可部署在自己的服务器上。",
+    "description": "SpeedTest by OpenSpeedTest™ is a Free and Open-Source HTML5 Network Performance Estimation Tool Written in Vanilla Javascript and only uses built-in Web APIs like XMLHttpRequest (XHR), HTML, CSS, JS, & SVG. No Third-Party frameworks or libraries are Required. Started in 2011 and moved to OpenSpeedTest.com dedicated Project/Domain Name in 2013.",
+    "stars": 3883,
+    "forks": 375,
+    "language": "JavaScript",
+    "topics": [
+      "css",
+      "html5",
+      "html5-speedtest",
+      "javascript",
+      "network-monitoring",
+      "network-speed-meter",
+      "network-tools",
+      "speedtest",
+      "svg",
+      "xhr2"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-04-22T11:33:37Z",
+    "updated_at": "2026-11-30T01:06:35Z",
+    "latest_release": null,
+    "platforms": [
+      "Web",
+      "Docker"
+    ],
+    "cats": [
+      "speedtest"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "openspeedtest",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 openspeedtest 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "speedtest",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 53,
+    "full": "sivel/speedtest-cli",
+    "owner": "sivel",
+    "repo": "speedtest-cli",
+    "url": "https://github.com/sivel/speedtest-cli",
+    "zh": "使用 speedtest.net 测试带宽的命令行工具（Python）。",
+    "description": "Command line interface for testing internet bandwidth using speedtest.net",
+    "stars": 14026,
+    "forks": 1901,
+    "language": "Python",
+    "topics": [
+      "python",
+      "python-library",
+      "python-script",
+      "speedtest"
+    ],
+    "license": "Apache-2.0",
+    "archived": true,
+    "fork": false,
+    "pushed_at": "2024-07-20T16:58:27Z",
+    "updated_at": "2026-11-29T20:20:13Z",
+    "latest_release": null,
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "speedtest"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "sivel",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 sivel 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "已归档 / 停止维护",
+    "riskLevel": "中等风险 (Medium - 停止维护)",
+    "riskNote": "原作者已停止维护或归档，仅作技术档案参考，生产环境建议评估替代方案",
+    "originalAnalysis": {
+      "category": "speedtest",
+      "targetAudience": "技术历史研究者、旧配置迁移用户",
+      "usageSafetyNotice": "⚠️ 该项目已处于归档状态，潜在安全漏洞未修复，切勿在关键生产环境运行未审计的二进制文件。"
+    }
+  },
+  {
+    "order": 54,
+    "full": "esnet/iperf",
+    "owner": "esnet",
+    "repo": "iperf",
+    "url": "https://github.com/esnet/iperf",
+    "zh": "iperf3 网络吞吐量测试工具，用于点对点带宽测量。",
+    "description": "iperf3:  A TCP, UDP, and SCTP network bandwidth measurement tool",
+    "stars": 8919,
+    "forks": 1480,
+    "language": "C",
+    "topics": [
+      "iperf3"
+    ],
+    "license": "BSD-3-Clause",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-25T19:14:43Z",
+    "updated_at": "2026-11-30T07:46:42Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "speedtest",
+      "diagnostics"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "esnet",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 esnet 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "speedtest",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 55,
+    "full": "showwin/speedtest-go",
+    "owner": "showwin",
+    "repo": "speedtest-go",
+    "url": "https://github.com/showwin/speedtest-go",
+    "zh": "Go 语言编写的命令行测速工具与库。",
+    "description": "CLI and Go API to Test Internet Speed using speedtest.net",
+    "stars": 884,
+    "forks": 147,
+    "language": "Go",
+    "topics": [
+      "cli",
+      "go",
+      "network",
+      "speedtest"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-09-06T03:34:37Z",
+    "updated_at": "2026-11-19T19:45:17Z",
+    "latest_release": null,
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "speedtest"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "showwin",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 showwin 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "speedtest",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 56,
+    "full": "faceair/clash-speedtest",
+    "owner": "faceair",
+    "repo": "clash-speedtest",
+    "url": "https://github.com/faceair/clash-speedtest",
+    "zh": "对 Clash 配置中的节点批量做延迟与下载测试的命令行工具。",
+    "description": "clash speedtest",
+    "stars": 1000,
+    "forks": 130,
+    "language": "Go",
+    "topics": [
+      "clash",
+      "mihomo"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-05-17T16:13:50Z",
+    "updated_at": "2026-11-28T10:52:15Z",
+    "latest_release": null,
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "speedtest",
+      "clash",
+      "airport"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "faceair",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 faceair 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "speedtest",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 57,
+    "full": "xxf098/LiteSpeedTest",
+    "owner": "xxf098",
+    "repo": "LiteSpeedTest",
+    "url": "https://github.com/xxf098/LiteSpeedTest",
+    "zh": "针对订阅节点批量测速的工具，支持多种协议。",
+    "description": "A simple tool for batch test ss/ssr/v2ray/trojan servers.",
+    "stars": 383,
+    "forks": 86,
+    "language": "Go",
+    "topics": [
+      "shadowsocks",
+      "shadowsocksr",
+      "speedtest",
+      "trojan",
+      "v2ray"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2023-09-23T08:10:16Z",
+    "updated_at": "2026-11-26T08:58:43Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "cats": [
+      "speedtest",
+      "airport"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "xxf098",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 xxf098 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "speedtest",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 58,
+    "full": "traviscross/mtr",
+    "owner": "traviscross",
+    "repo": "mtr",
+    "url": "https://github.com/traviscross/mtr",
+    "zh": "结合 traceroute 与 ping 的网络诊断工具 mtr。",
+    "description": "Official repository for mtr, a network diagnostic tool",
+    "stars": 3403,
+    "forks": 385,
+    "language": "C",
+    "topics": [],
+    "license": "GPL-2.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-22T16:15:11Z",
+    "updated_at": "2026-11-30T07:15:36Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux",
+      "macOS"
+    ],
+    "cats": [
+      "diagnostics"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "traviscross",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 traviscross 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "diagnostics",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 59,
+    "full": "nxtrace/NTrace-core",
+    "owner": "nxtrace",
+    "repo": "NTrace-core",
+    "url": "https://github.com/nxtrace/NTrace-core",
+    "zh": "可视化路由追踪工具 NextTrace，显示每一跳的地理与 ASN 信息。",
+    "description": "NextTrace, an open source visual route tracking CLI tool",
+    "stars": 8384,
+    "forks": 498,
+    "language": "Go",
+    "topics": [
+      "api",
+      "as-path",
+      "asn-lookup",
+      "geoip",
+      "geolocation",
+      "ip-lookup",
+      "network-analysis",
+      "next-trace",
+      "nexttrace",
+      "traceroute",
+      "utility"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-26T00:51:05Z",
+    "updated_at": "2026-11-30T07:57:10Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "diagnostics"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "nxtrace",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 nxtrace 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "diagnostics",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 60,
+    "full": "zhanghanyun/backtrace",
+    "owner": "zhanghanyun",
+    "repo": "backtrace",
+    "url": "https://github.com/zhanghanyun/backtrace",
+    "zh": "检测服务器回程线路类型的脚本工具。",
+    "description": "三网回程路由测试",
+    "stars": 1612,
+    "forks": 179,
+    "language": "Go",
+    "topics": [],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2025-06-10T07:57:47Z",
+    "updated_at": "2026-11-30T07:41:29Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux"
+    ],
+    "cats": [
+      "diagnostics",
+      "airport"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "zhanghanyun",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 zhanghanyun 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "diagnostics",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 61,
+    "full": "lmc999/RegionRestrictionCheck",
+    "owner": "lmc999",
+    "repo": "RegionRestrictionCheck",
+    "url": "https://github.com/lmc999/RegionRestrictionCheck",
+    "zh": "检测服务器 IP 对流媒体等服务地区可用性的脚本。",
+    "description": "A bash script to check the status of your IP on various geo-restricted services. ",
+    "stars": 5172,
+    "forks": 599,
+    "language": "Shell",
+    "topics": [],
+    "license": "AGPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2025-12-08T03:20:41Z",
+    "updated_at": "2026-11-30T07:31:52Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux"
+    ],
+    "cats": [
+      "diagnostics",
+      "airport"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "lmc999",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 lmc999 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "diagnostics",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 62,
+    "full": "nmap/nmap",
+    "owner": "nmap",
+    "repo": "nmap",
+    "url": "https://github.com/nmap/nmap",
+    "zh": "经典网络扫描与主机发现工具 Nmap 的源码仓库。",
+    "description": "Nmap - the Network Mapper. Github mirror of official SVN repository.",
+    "stars": 14142,
+    "forks": 3011,
+    "language": "C",
+    "topics": [
+      "asynchronous",
+      "c-plus-plus",
+      "libpcap",
+      "linux",
+      "lua",
+      "machine-learning",
+      "netcat",
+      "network-discovery",
+      "nmap",
+      "osx",
+      "pcre",
+      "ping",
+      "port-scanner",
+      "security",
+      "service-discovery",
+      "socket",
+      "windows"
+    ],
+    "license": "NPSL (Nmap源码协议)",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-29T23:15:06Z",
+    "updated_at": "2026-11-30T07:48:57Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "diagnostics",
+      "security"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "nmap",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 nmap 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "diagnostics",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 63,
+    "full": "louislam/uptime-kuma",
+    "owner": "louislam",
+    "repo": "uptime-kuma",
+    "url": "https://github.com/louislam/uptime-kuma",
+    "zh": "可自托管的在线状态监控工具，支持 HTTP、TCP、Ping 等检查方式与状态页。",
+    "description": "A fancy self-hosted monitoring tool",
+    "stars": 95042,
+    "forks": 8897,
+    "language": "JavaScript",
+    "topics": [
+      "docker",
+      "monitor",
+      "monitoring",
+      "responsive",
+      "self-hosted",
+      "selfhosted",
+      "single-page-app",
+      "socket-io",
+      "uptime",
+      "uptime-monitoring",
+      "webapp",
+      "websocket"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-30T00:05:17Z",
+    "updated_at": "2026-11-30T07:40:51Z",
+    "latest_release": null,
+    "platforms": [
+      "Docker",
+      "Linux",
+      "Windows"
+    ],
+    "cats": [
+      "monitoring",
+      "airport"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "louislam",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 louislam 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "monitoring",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 64,
+    "full": "TwiN/gatus",
+    "owner": "TwiN",
+    "repo": "gatus",
+    "url": "https://github.com/TwiN/gatus",
+    "zh": "以配置文件定义检查规则的健康监控与状态页工具。",
+    "description": "Automated developer-oriented status page with alerting and incident support",
+    "stars": 12982,
+    "forks": 933,
+    "language": "Go",
+    "topics": [
+      "alerting",
+      "container",
+      "dashboard",
+      "devops",
+      "docker",
+      "go",
+      "golang",
+      "health",
+      "monitor",
+      "monitoring",
+      "monitoring-tool",
+      "notifications",
+      "self-hosted",
+      "selfhosted",
+      "slack",
+      "status",
+      "status-page",
+      "statuspage",
+      "uptime",
+      "uptime-monitoring"
+    ],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-23T02:21:33Z",
+    "updated_at": "2026-11-30T07:39:55Z",
+    "latest_release": null,
+    "platforms": [
+      "Docker",
+      "Linux"
+    ],
+    "cats": [
+      "monitoring"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "TwiN",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 TwiN 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "monitoring",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 65,
+    "full": "nezhahq/nezha",
+    "owner": "nezhahq",
+    "repo": "nezha",
+    "url": "https://github.com/nezhahq/nezha",
+    "zh": "哪吒监控：自托管的服务器与网站监控面板。",
+    "description": ":trollface: Self-hosted, lightweight server and website monitoring and O&M tool",
+    "stars": 10442,
+    "forks": 1609,
+    "language": "Go",
+    "topics": [
+      "monitoring",
+      "monitoring-tool",
+      "system"
+    ],
+    "license": "WTFPL",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-30T04:08:56Z",
+    "updated_at": "2026-11-30T05:11:53Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux",
+      "Docker"
+    ],
+    "cats": [
+      "monitoring",
+      "airport"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "nezhahq",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 nezhahq 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "monitoring",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 66,
+    "full": "cppla/ServerStatus",
+    "owner": "cppla",
+    "repo": "ServerStatus",
+    "url": "https://github.com/cppla/ServerStatus",
+    "zh": "云探针 ServerStatus 的多服务器监控实现。",
+    "description": "云探针、多服务器探针、云监控、多服务器云监控，演示： https://tz.cloudcpp.com/",
+    "stars": 4685,
+    "forks": 907,
+    "language": "Go",
+    "topics": [],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-04T05:53:06Z",
+    "updated_at": "2026-11-29T08:48:22Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux"
+    ],
+    "cats": [
+      "monitoring"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "cppla",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 cppla 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "monitoring",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 67,
+    "full": "netdata/netdata",
+    "owner": "netdata",
+    "repo": "netdata",
+    "url": "https://github.com/netdata/netdata",
+    "zh": "实时系统与网络性能监控代理。",
+    "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
+    "stars": 81707,
+    "forks": 6743,
+    "language": "Go",
+    "topics": [
+      "ai",
+      "anomaly-detection",
+      "dashboard",
+      "data-visualization",
+      "database",
+      "devops",
+      "docker",
+      "grafana",
+      "kubernetes",
+      "linux",
+      "mcp",
+      "monitoring",
+      "mysql",
+      "netdata",
+      "observability",
+      "opentelemetry",
+      "postgresql",
+      "prometheus",
+      "self-hosted",
+      "sysadmin"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-30T06:53:30Z",
+    "updated_at": "2026-11-30T07:35:46Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux",
+      "Docker"
+    ],
+    "cats": [
+      "monitoring"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "netdata",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 netdata 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "monitoring",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 68,
+    "full": "prometheus/blackbox_exporter",
+    "owner": "prometheus",
+    "repo": "blackbox_exporter",
+    "url": "https://github.com/prometheus/blackbox_exporter",
+    "zh": "Prometheus 的黑盒探测器，可做 HTTP、DNS、TCP、ICMP 检测。",
+    "description": "Blackbox prober exporter",
+    "stars": 5972,
+    "forks": 1247,
+    "language": "Go",
+    "topics": [
+      "blackbox-exporter",
+      "icmp",
+      "prometheus",
+      "prometheus-exporter"
+    ],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-27T20:39:35Z",
+    "updated_at": "2026-11-30T07:02:37Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux",
+      "Docker"
+    ],
+    "cats": [
+      "monitoring"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "prometheus",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 prometheus 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "monitoring",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 69,
+    "full": "oetiker/SmokePing",
+    "owner": "oetiker",
+    "repo": "SmokePing",
+    "url": "https://github.com/oetiker/SmokePing",
+    "zh": "长期记录延迟与丢包的经典网络监测工具。",
+    "description": "The Active Monitoring System",
+    "stars": 1996,
+    "forks": 214,
+    "language": "Perl",
+    "topics": [],
+    "license": "GPL-2.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-08-10T17:57:47Z",
+    "updated_at": "2026-11-30T05:03:51Z",
+    "latest_release": null,
+    "platforms": [
+      "Linux"
+    ],
+    "cats": [
+      "monitoring",
+      "diagnostics"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "oetiker",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 oetiker 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "monitoring",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 70,
+    "full": "ossf/scorecard",
+    "owner": "ossf",
+    "repo": "scorecard",
+    "url": "https://github.com/ossf/scorecard",
+    "zh": "OpenSSF 开源项目安全实践自动评估工具。",
+    "description": "OpenSSF Scorecard - Security health metrics for Open Source",
+    "stars": 5881,
+    "forks": 799,
+    "language": "Go",
+    "topics": [
+      "openssf-scorecard",
+      "scorecard"
+    ],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-27T23:06:36Z",
+    "updated_at": "2026-11-29T21:42:33Z",
+    "latest_release": null,
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "security"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "ossf",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 ossf 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "security",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 71,
+    "full": "aquasecurity/trivy",
+    "owner": "aquasecurity",
+    "repo": "trivy",
+    "url": "https://github.com/aquasecurity/trivy",
+    "zh": "扫描容器镜像、文件系统与代码仓库漏洞的工具。",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "stars": 39897,
+    "forks": 971,
+    "language": "Go",
+    "topics": [
+      "containers",
+      "devsecops",
+      "docker",
+      "go",
+      "golang",
+      "hacktoberfest",
+      "iac",
+      "infrastructure-as-code",
+      "kubernetes",
+      "misconfiguration",
+      "security",
+      "security-tools",
+      "vulnerability",
+      "vulnerability-detection",
+      "vulnerability-scanners"
+    ],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-27T10:32:29Z",
+    "updated_at": "2026-11-30T07:32:44Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "security"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "aquasecurity",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 aquasecurity 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "security",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 72,
+    "full": "gitleaks/gitleaks",
+    "owner": "gitleaks",
+    "repo": "gitleaks",
+    "url": "https://github.com/gitleaks/gitleaks",
+    "zh": "检测 Git 仓库中泄露密钥与凭据的工具。",
+    "description": "Find secrets with Gitleaks 🔑",
+    "stars": 31440,
+    "forks": 2425,
+    "language": "Go",
+    "topics": [
+      "ai-powered",
+      "ci-cd",
+      "cicd",
+      "cli",
+      "data-loss-prevention",
+      "devsecops",
+      "dlp",
+      "git",
+      "gitleaks",
+      "go",
+      "golang",
+      "hacktoberfest",
+      "llm",
+      "llm-inference",
+      "llm-training",
+      "nhi",
+      "open-source",
+      "secret",
+      "security",
+      "security-tools"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-25T04:13:57Z",
+    "updated_at": "2026-11-30T07:40:29Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "security"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "gitleaks",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 gitleaks 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "security",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 73,
+    "full": "sigstore/cosign",
+    "owner": "sigstore",
+    "repo": "cosign",
+    "url": "https://github.com/sigstore/cosign",
+    "zh": "为容器与软件制品签名及验证的工具。",
+    "description": "Code signing and transparency for containers and binaries",
+    "stars": 6490,
+    "forks": 858,
+    "language": "Go",
+    "topics": [],
+    "license": "Apache-2.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-25T21:42:05Z",
+    "updated_at": "2026-11-30T03:14:57Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "security"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "sigstore",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 sigstore 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "security",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 74,
+    "full": "cli/cli",
+    "owner": "cli",
+    "repo": "cli",
+    "url": "https://github.com/cli/cli",
+    "zh": "GitHub 官方命令行工具 gh。",
+    "description": "GitHub’s official command line tool",
+    "stars": 47340,
+    "forks": 9521,
+    "language": "Go",
+    "topics": [
+      "cli",
+      "git",
+      "github-api-v4",
+      "golang"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-27T12:21:32Z",
+    "updated_at": "2026-11-30T07:05:53Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "cats": [
+      "github"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "cli",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 cli 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "github",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 75,
+    "full": "desktop/desktop",
+    "owner": "desktop",
+    "repo": "desktop",
+    "url": "https://github.com/desktop/desktop",
+    "zh": "GitHub Desktop 桌面客户端的开源仓库。",
+    "description": "Focus on what matters instead of fighting with Git.",
+    "stars": 22161,
+    "forks": 10749,
+    "language": "TypeScript",
+    "topics": [
+      "electron",
+      "git",
+      "github",
+      "github-desktop",
+      "typescript"
+    ],
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-30T07:49:47Z",
+    "updated_at": "2026-11-30T03:31:27Z",
+    "latest_release": null,
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "cats": [
+      "github"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "desktop",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 desktop 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "github",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 76,
+    "full": "git/git",
+    "owner": "git",
+    "repo": "git",
+    "url": "https://github.com/git/git",
+    "zh": "Git 版本控制系统的 GitHub 镜像仓库。",
+    "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
+    "stars": 64563,
+    "forks": 28717,
+    "language": "C",
+    "topics": [
+      "c",
+      "hacktoberfest",
+      "shell"
+    ],
+    "license": "GPL-2.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-30T02:06:29Z",
+    "updated_at": "2026-11-30T06:11:20Z",
+    "latest_release": null,
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "github"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "git",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 git 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "github",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 77,
+    "full": "521xueweihan/HelloGitHub",
+    "owner": "521xueweihan",
+    "repo": "HelloGitHub",
+    "url": "https://github.com/521xueweihan/HelloGitHub",
+    "zh": "中文开源项目推荐月刊 HelloGitHub。",
+    "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
+    "stars": 192038,
+    "forks": 13424,
+    "language": "Python",
+    "topics": [
+      "awesome",
+      "github",
+      "hellogithub",
+      "python"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-27T12:50:49Z",
+    "updated_at": "2026-11-30T07:58:18Z",
+    "latest_release": null,
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "github",
+      "chinese"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "521xueweihan",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 521xueweihan 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "github",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 78,
+    "full": "GitHubDaily/GitHubDaily",
+    "owner": "GitHubDaily",
+    "repo": "GitHubDaily",
+    "url": "https://github.com/GitHubDaily/GitHubDaily",
+    "zh": "持续收录优质 GitHub 开源项目的中文索引。",
+    "description": "坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub.",
+    "stars": 48591,
+    "forks": 4714,
+    "language": "Go",
+    "topics": [
+      "ai",
+      "algorithms-and-data-structures",
+      "backend",
+      "developer-tools",
+      "development",
+      "frontend",
+      "github",
+      "java",
+      "javascript",
+      "kubernetes",
+      "linux",
+      "markdown",
+      "open-source",
+      "python",
+      "tutorials",
+      "web"
+    ],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2025-12-31T18:59:20Z",
+    "updated_at": "2026-11-30T07:54:41Z",
+    "latest_release": null,
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "github",
+      "chinese"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "GitHubDaily",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 GitHubDaily 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "github",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 79,
+    "full": "jobbole/awesome-python-cn",
+    "owner": "jobbole",
+    "repo": "awesome-python-cn",
+    "url": "https://github.com/jobbole/awesome-python-cn",
+    "zh": "Python 资源大全中文版。",
+    "description": "Python资源大全中文版，包括：Web框架、网络爬虫、模板引擎、数据库、数据可视化、图片处理等，由「开源前哨」和「Python开发者」微信公号团队维护更新。",
+    "stars": 30711,
+    "forks": 7885,
+    "language": "Makefile",
+    "topics": [
+      "python"
+    ],
+    "license": "仅导航收录（未声明独立许可证）",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2022-08-29T11:28:59Z",
+    "updated_at": "2026-11-30T06:28:42Z",
+    "latest_release": null,
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "github",
+      "chinese"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "jobbole",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 jobbole 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "github",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  },
+  {
+    "order": 80,
+    "full": "ruanyf/weekly",
+    "owner": "ruanyf",
+    "repo": "weekly",
+    "url": "https://github.com/ruanyf/weekly",
+    "zh": "阮一峰《科技爱好者周刊》仓库，常推荐开源项目。",
+    "description": "科技爱好者周刊，每周五发布",
+    "stars": 108988,
+    "forks": 4598,
+    "language": "Go",
+    "topics": [],
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "pushed_at": "2026-11-28T14:53:35Z",
+    "updated_at": "2026-11-30T07:57:27Z",
+    "latest_release": null,
+    "platforms": [
+      "跨平台"
+    ],
+    "cats": [
+      "github",
+      "chinese"
+    ],
+    "verified_at": "2026-11-30",
+    "source": "GitHub Official API",
+    "author": "ruanyf",
+    "isThirdParty": true,
+    "resourceType": "第三方开源仓库（非本站自有资产）",
+    "attribution": "版权归原作者/组织 ruanyf 所有，本站仅提供合规资源索引与原创介绍",
+    "maintenanceStatus": "活跃维护中",
+    "riskLevel": "安全可控 (Low)",
+    "riskNote": "遵循规范开源协议，代码公开透明",
+    "originalAnalysis": {
+      "category": "github",
+      "targetAudience": "网络开发工程师、高级网络用户及自建节点运维人员",
+      "usageSafetyNotice": "建议始终从官方 Release 页面下载，并通过 SHA256 校验和核实二进制包的完整性。"
+    }
+  }
+]

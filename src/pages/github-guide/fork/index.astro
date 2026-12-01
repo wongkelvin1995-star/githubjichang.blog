@@ -1,0 +1,84 @@
+---
+import AlmanacLayout from '../../../layouts/AlmanacLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+
+const breadcrumbs = [
+  { label: 'GitHub 使用指南', href: '/github-guide/' },
+  { label: 'Fork 项目与原始仓库分析' }
+];
+
+const title = 'Fork项目与原始仓库分析指南2027｜分支差异对比、上游审查与后门甄别';
+const description = '掌握 GitHub Fork 分支审查机制，学会利用 Network 图谱与 Compare 差异对比功能，辨析社区良性演进分支与恶意投毒后门仓库。';
+---
+
+<AlmanacLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <article class="almanac-card" style="border-top: 4px solid var(--forest-green);">
+    <h1 style="font-size: 2rem; color: var(--forest-green-dark); margin-bottom: 0.75rem; line-height: 1.3;">
+      Fork 项目与原始仓库分析指南 2027 · 差异对比与后门甄别实战
+    </h1>
+    <p style="font-size: 1.05rem; color: var(--text-ink); line-height: 1.8; margin-bottom: 1.5rem;">
+      在开源生态中，Fork 既是社区协作与项目演进的催化剂，也可能被不法分子用作植入后门与供应链投毒的伪装。学会分析 Fork 差异是保障系统安全的重要技能。
+    </p>
+
+    <!-- 导航切换 -->
+    <nav class="guide-nav-tabs" style="margin-bottom: 1.75rem;">
+      <a href="/github-guide/" class="guide-nav-tab">指南首页</a>
+      <a href="/github-guide/search/" class="guide-nav-tab">精准搜索</a>
+      <a href="/github-guide/download/" class="guide-nav-tab">安全下载</a>
+      <a href="/github-guide/readme/" class="guide-nav-tab">文档阅读</a>
+      <a href="/github-guide/releases/" class="guide-nav-tab">版本管理</a>
+      <a href="/github-guide/topics/" class="guide-nav-tab">主题发现</a>
+      <a href="/github-guide/fork/" class="guide-nav-tab active">Fork 分析</a>
+      <a href="/github-guide/clone/" class="guide-nav-tab">克隆加速</a>
+    </nav>
+
+    <!-- 核心教程正文 -->
+    <div style="line-height: 1.85; color: var(--text-ink);">
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        01. 什么是 Fork 以及社区演进形态
+      </h2>
+      <p>
+        Fork 是将他人的上游仓库（Upstream）完整复制一份到自己的 GitHub 账户中。在网络工具领域，Fork 通常呈现以下三种形态：
+      </p>
+      <ul>
+        <li><strong>社区良性接力维护（Hard Fork）</strong>：当原始作者停更（例如原版 Clash Verge 停更）后，社区开发者组织成立新团队（如 <code>clash-verge-rev</code>）接手代码，持续修复 Bug 并支持新内核。这是健康透明的开源演进。</li>
+        <li><strong>功能特性微调（Custom Fork）</strong>：开发者为了满足自身特定路由器或系统的兼容需求，在上游基础上进行小修小改。</li>
+        <li><strong>恶意捆绑与钓鱼投毒（Malicious Fork）</strong>：攻击者克隆知名开源项目后，在代码中悄悄插入木马、窃密脚本或篡改 Release 构建包，冒充“最新增强版”在论坛与社群传播。</li>
+      </ul>
+
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        02. 使用 Compare 与 Network 功能核查代码改动
+      </h2>
+      <p>
+        当你在一个 Fork 仓库页面时，注意观察仓库标题下方的分支状态提示条：
+      </p>
+      <div style="background: #ffffff; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 1.25rem; margin-bottom: 1rem;">
+        <p style="margin-top: 0; font-family: monospace; font-size: 0.9rem; color: #2d3748;">
+          This branch is <strong>3 commits ahead</strong>, <strong>15 commits behind</strong> upstream:main.
+        </p>
+        <p style="margin-bottom: 0; font-size: 0.875rem; color: var(--text-ink);">
+          点击 <strong>Contribute -> Open pull request</strong> 或直接点击 <strong>Compare</strong>，GitHub 会自动渲染出该 Fork 仓库与原始官方仓库之间的<strong>逐行代码差异（Diff）</strong>。
+        </p>
+      </div>
+
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        03. 甄别恶意 Fork 的三项审查标准
+      </h2>
+      <ol style="padding-left: 1.25rem;">
+        <li><strong>审查 Diff 是否混入可疑外部网络请求</strong>：重点检查是否有向未知 IP 或第三方服务器发送 Base64 编码数据的隐藏请求。</li>
+        <li><strong>核对 Release 二进制与代码提交的一致性</strong>：很多恶意 Fork 仓库只在 Release 中上传带毒的 .exe，代码仓库本身却毫无异常。务必审查 GitHub Actions 是否由公开工作流构建。</li>
+        <li><strong>检查 Insights -> Network 关系图谱</strong>：在仓库的 Insights 菜单中点击 Network，直观查看所有分支的衍生关系，寻找 Star 更多、提交记录更透明的活跃主流分支。</li>
+      </ol>
+
+      <div style="background: var(--bg-paper); padding: 1.25rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); margin-top: 1.5rem;">
+        <h3 style="font-size: 1.1rem; color: var(--forest-green-dark); margin-bottom: 0.5rem;">关联专题推荐</h3>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="/github-guide/download/" style="color: var(--forest-green); font-weight: 600;">开源项目安全下载与哈希校验指南 →</a>
+          <a href="/articles/github-repository-security-check-checklist/" style="color: var(--forest-green); font-weight: 600;">GitHub 仓库全维度安全检查清单 →</a>
+        </div>
+      </div>
+    </div>
+  </article>
+</AlmanacLayout>

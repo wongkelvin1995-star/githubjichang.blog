@@ -1,0 +1,61 @@
+---
+import AlmanacLayout from '../../../layouts/AlmanacLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import RepoCard from '../../../components/RepoCard.astro';
+import AirportCard from '../../../components/AirportCard.astro';
+import reposData from '../../../data/repos.json';
+import airportsData from '../../../data/airports.json';
+
+const relevantRepos = reposData.filter(r => r.cats.includes('clash') || r.cats.includes('rules') || r.cats.includes('subscription') || r.cats.includes('speedtest') || r.cats.includes('monitoring')).slice(0, 8);
+const sampleBrands = airportsData.slice(0, 4);
+
+const breadcrumbs = [
+  { label: '机场资源目录', href: '/airport-resources/' },
+  { label: '机场测速与质量评估' }
+].filter(Boolean);
+
+const title = '机场测速与质量评估｜机场资源目录｜GitHub 机场推荐2027';
+const description = '节点测速脚本、带宽吞吐测试、延迟抖动与流媒体可用性检测工具汇总。';
+---
+
+<AlmanacLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <section class="almanac-card" style="border-top: 4px solid var(--bronze-gold);">
+    <h1 style="font-size: 2.1rem; color: var(--forest-green-dark); margin-bottom: 0.5rem;">
+      🗂️ 机场测速与质量评估
+    </h1>
+    <p style="font-size: 1.05rem; color: var(--text-ink); line-height: 1.7; margin-bottom: 1.25rem;">
+      节点测速脚本、带宽吞吐测试、延迟抖动与流媒体可用性检测工具汇总。
+    </p>
+
+    <!-- 子栏目导航 -->
+    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-subtle);">
+      <a href="/airport-resources/" class="btn btn-outline" style="font-size: 0.85rem;">目录首页</a>
+      <a href="/airport-resources/brands/" class="btn btn-gold" style="font-size: 0.85rem;">🏢 机场品牌中心</a>
+      <a href="/airport-resources/projects/" class="btn btn-outline" style="font-size: 0.85rem;">开源项目</a>
+      <a href="/airport-resources/subscriptions/" class="btn btn-outline" style="font-size: 0.85rem;">订阅转换</a>
+      <a href="/airport-resources/configs/" class="btn btn-outline" style="font-size: 0.85rem;">配置模板</a>
+      <a href="/airport-resources/rules/" class="btn btn-outline" style="font-size: 0.85rem;">分流规则</a>
+      <a href="/airport-resources/testing/" class="btn btn-outline" style="font-size: 0.85rem;">测速工具</a>
+      <a href="/airport-resources/monitoring/" class="btn btn-outline" style="font-size: 0.85rem;">状态监控</a>
+    </div>
+
+    <h2 style="font-size: 1.35rem; margin-top: 1rem;">🛠️ 核心相关开源工具与仓库</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+      {relevantRepos.map(r => (
+        <RepoCard repo={r} />
+      ))}
+    </div>
+
+    <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 2rem; border-bottom: 2px solid var(--border-subtle); padding-bottom: 0.5rem;">
+      <h2 style="font-size: 1.35rem; margin: 0;">🏢 已核验机场品牌推荐与档案</h2>
+      <a href="/airport-resources/brands/" style="font-size: 0.85rem;">查看全部 18 家品牌档案 →</a>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 1.25rem; margin-top: 1rem;">
+      {sampleBrands.map(b => (
+        <AirportCard brand={b} />
+      ))}
+    </div>
+  </section>
+</AlmanacLayout>

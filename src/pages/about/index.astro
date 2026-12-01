@@ -1,0 +1,107 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+
+const breadcrumbs = [
+  { label: '关于与法律披露' }
+];
+
+const title = '关于本站、编辑原则与商业披露｜GitHub 机场推荐 2027';
+const description = '详细说明 GitHub 机场推荐 2027 的网站宗旨、开源与商业服务边界、机场品牌核验准则、商业返利披露与用户隐私政策。';
+---
+
+<AlmanacLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <article class="almanac-card" style="border-top: 4px solid var(--forest-green); padding: 2rem;">
+    <h1 style="font-size: 2.1rem; color: var(--forest-green-dark); margin-bottom: 0.75rem;">
+      ℹ️ 关于本站、编辑原则与法律披露声明
+    </h1>
+
+    <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.5rem;">
+      生效日期：2026-11-30 · 版本：2027 旗舰版 · 适用域名：githubjichang.blog
+    </div>
+
+    <!-- 1. 关于本站 -->
+    <section id="about" style="margin-bottom: 2rem;">
+      <h2 style="font-size: 1.45rem;">01. 关于本站</h2>
+      <p>
+        <strong>githubjichang.blog</strong>（网站名称：<strong>GitHub 机场推荐 2027</strong>）采用 <strong>GitHub Repository Almanac PRO</strong>（经典开源仓库年鉴旗舰）框架建设，致力于打造兼具“技术档案年鉴”与“专业商业品牌展示”的综合资源门户。
+      </p>
+      <p>
+        网站一方面通过对 GitHub 上海量开源网络项目、VPN 协议、代理内核、分流规则与自动化工具进行结构化梳理，提供权威的技术检索价值；另一方面建立第三方机场服务品牌的严谨资料库，让访问者能够基于真实客观的数据发现适合的网络服务。
+      </p>
+    </section>
+
+    <!-- 2. 编辑原则 -->
+    <section id="editorial" style="margin-bottom: 2rem;">
+      <h2 style="font-size: 1.45rem;">02. 编辑原则与独立性声明</h2>
+      <ol style="margin-left: 1.5rem; line-height: 1.8;">
+        <li><strong>完全独立性</strong>：本站为完全独立的站点，不与其他任何博客建立自动化友情链接或站群互链，杜绝复制与伪原创。</li>
+        <li><strong>不冒充 GitHub 官方</strong>：本站明确申明与 GitHub, Inc. 无任何从属、认证或合作关系，严禁误导用户将本站视为 GitHub 官方站点。</li>
+        <li><strong>不虚构客观数据</strong>：仓库 Stars、Forks、更新时间均通过 GitHub 官方 REST API 自动同步；机场价格、套餐、优惠码均基于已核验的历史公开资料，绝不自行编造。</li>
+        <li><strong>拒绝伪造测速与评价</strong>：未实测的项目严禁生成虚假用户好评、星级打分或瞬时峰值测速图。</li>
+      </ol>
+    </section>
+
+    <!-- 3. 机场品牌收录说明 -->
+    <section id="airport-criteria" style="margin-bottom: 2rem;">
+      <h2 style="font-size: 1.45rem;">03. 机场品牌收录标准与价格计算规则</h2>
+      <p>
+        本站收录的机场品牌资料均来源于经过历史交叉比对的公开资料档案。为保障数据严谨性，执行以下换算准则：
+      </p>
+      <ul>
+        <li><strong>年付折月价规则</strong>：严格按照真实年付总金额 ÷ 12 进行计算。一次性买断套餐或未提供年付规格的套餐，禁止计入年付折月价。</li>
+        <li><strong>优惠码真实展示</strong>：保留商家原汁原味的优惠码；若无优惠码，则如实标注“未提供优惠码”，不制造误导性虚假折扣。</li>
+      </ul>
+    </section>
+
+    <!-- 4. 开源仓库收录说明 -->
+    <section id="repo-criteria" style="margin-bottom: 2rem;">
+      <h2 style="font-size: 1.45rem;">04. 开源仓库收录、版权合规与 API 安全说明</h2>
+      <p>
+        本站收录的开源软件严格遵循开源促进会（OSI）认可的开源许可证。所有项目均为原作者所有，本站绝不将第三方仓库冒充为自研资产，亦不镜像私自分发安装包。对于未声明显式许可证的项目，本站仅采用保守引用与原创介绍模式。
+      </p>
+      <p>
+        详见完整法律文件：<a href="/copyright/" style="font-weight: 600; color: var(--forest-green);">《全站开源版权声明与第三方资源合规中心》 →</a>；如需提出版权下架诉求，请访问 <a href="/copyright/#complaint" style="font-weight: 600; color: var(--bronze-gold);">版权投诉与即时下架通道 →</a>。
+      </p>
+    </section>
+
+    <!-- 5. 商业推广披露 -->
+    <section id="disclosure" style="margin-bottom: 2rem; background: var(--bg-paper); padding: 1.25rem; border-left: 4px solid var(--bronze-gold); border-radius: var(--radius-sm);">
+      <h2 style="font-size: 1.35rem; color: #8e6224; margin-top: 0; border: none; padding: 0;">05. 商业推广与联盟返利披露 (Affiliate Disclosure)</h2>
+      <p style="margin-bottom: 0.5rem; line-height: 1.7;">
+        依据国际通用广告披露准则（FTC Guidelines），本站郑重披露：本站部分指向第三方机场服务商的“官方购买入口”包含委托方提供的专属推广代码（Affiliate Link / Referral Code）。
+      </p>
+      <p style="margin-bottom: 0; line-height: 1.7;">
+        当用户通过本站链接注册并产生购买时，本站运营方可能会从服务商处获得一定比例的返利佣金。这种商业模式有助于支持本站持续维护开源年鉴数据库与服务器开销。然而，返利关系绝不会影响我们对品牌价格、线路及不足之处的客观陈述。
+      </p>
+    </section>
+
+    <!-- 6. 联系与纠错 -->
+    <section id="contact" style="margin-bottom: 2rem;">
+      <h2 style="font-size: 1.45rem;">06. 联系与纠错通道</h2>
+      <p>
+        由于网络服务商的套餐方案、优惠活动与线路节点可能发生动态调整，如果您发现本站收录的任何资料存在偏差、优惠码失效或开源仓库链接变动，欢迎向编辑部提交勘误反馈。
+      </p>
+      <p>
+        官方纠错建议请通过项目公开 Issue 或指定联络渠道反馈，我们将在下一次数据核验周期中统一修正并注明修订记录。
+      </p>
+    </section>
+
+    <!-- 7. 隐私政策与使用条款 -->
+    <section id="privacy" style="margin-bottom: 2rem;">
+      <h2 style="font-size: 1.45rem;">07. 隐私政策 (Privacy Policy)</h2>
+      <p>
+        本站为纯静态托管网站，不使用任何侵犯隐私的第三方追踪 Cookie，不收集访问者的真实姓名、手机号或位置信息。服务器日志仅用于基本的访问量统计与防恶意爬虫安全审计。
+      </p>
+    </section>
+
+    <section id="terms">
+      <h2 style="font-size: 1.45rem;">08. 使用条款 (Terms of Service)</h2>
+      <p>
+        本站提供的所有开源技术资料、代码解析与品牌档案仅供网络技术学习、学术科研与合规交流之用。访问者应严格遵守所在国家与地区的法律法规，因不当使用第三方网络工具导致的任何后果由使用者个人承担。
+      </p>
+    </section>
+  </article>
+</AlmanacLayout>

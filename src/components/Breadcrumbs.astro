@@ -1,0 +1,39 @@
+---
+interface Crumb {
+  label: string;
+  href?: string;
+}
+
+interface Props {
+  items: Crumb[];
+}
+
+const { items } = Astro.props;
+---
+
+<nav aria-label="面包屑导航" style="margin-bottom: 1.25rem;">
+  <ol style="display: flex; flex-wrap: wrap; list-style: none; gap: 0.5rem; font-size: 0.875rem; color: var(--text-muted);" itemscope itemtype="https://schema.org/BreadcrumbList">
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a href="/" itemprop="item" style="color: var(--text-muted);"><span itemprop="name">首页</span></a>
+      <meta itemprop="position" content="1" />
+      <span style="margin-left: 0.5rem; opacity: 0.5;">/</span>
+    </li>
+    {items.map((item, index) => {
+      const position = index + 2;
+      const isLast = index === items.length - 1;
+      return (
+        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+          {isLast || !item.href ? (
+            <span itemprop="name" style="color: var(--forest-green-dark); font-weight: 600;">{item.label}</span>
+          ) : (
+            <a href={item.href} itemprop="item" style="color: var(--text-muted);">
+              <span itemprop="name">{item.label}</span>
+            </a>
+          )}
+          <meta itemprop="position" content={String(position)} />
+          {!isLast && <span style="margin-left: 0.5rem; opacity: 0.5;">/</span>}
+        </li>
+      );
+    })}
+  </ol>
+</nav>

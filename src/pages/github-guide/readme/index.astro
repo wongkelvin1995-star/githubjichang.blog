@@ -1,0 +1,87 @@
+---
+import AlmanacLayout from '../../../layouts/AlmanacLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+
+const breadcrumbs = [
+  { label: 'GitHub 使用指南', href: '/github-guide/' },
+  { label: '仓库与 README 阅读指南' }
+];
+
+const title = 'GitHub仓库与README阅读指南2027｜架构拆解、依赖审查与安全防范手册';
+const description = '学习如何专业阅读开源项目仓库结构与 README 文档，掌握架构图解读、核心依赖审查、开源许可证判别及安全隐患排查技巧。';
+---
+
+<AlmanacLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <article class="almanac-card" style="border-top: 4px solid var(--forest-green);">
+    <h1 style="font-size: 2rem; color: var(--forest-green-dark); margin-bottom: 0.75rem; line-height: 1.3;">
+      GitHub 仓库与 README 阅读指南 2027 · 架构拆解与安全依赖审查
+    </h1>
+    <p style="font-size: 1.05rem; color: var(--text-ink); line-height: 1.8; margin-bottom: 1.5rem;">
+      优质开源项目不仅提供可运行的代码，更包含清晰的系统架构与规范文档。掌握 README 与仓库结构的阅读方法，是甄别项目成熟度与安全性的关键基本功。
+    </p>
+
+    <!-- 导航切换 -->
+    <nav class="guide-nav-tabs" style="margin-bottom: 1.75rem;">
+      <a href="/github-guide/" class="guide-nav-tab">指南首页</a>
+      <a href="/github-guide/search/" class="guide-nav-tab">精准搜索</a>
+      <a href="/github-guide/download/" class="guide-nav-tab">安全下载</a>
+      <a href="/github-guide/readme/" class="guide-nav-tab active">文档阅读</a>
+      <a href="/github-guide/releases/" class="guide-nav-tab">版本管理</a>
+      <a href="/github-guide/topics/" class="guide-nav-tab">主题发现</a>
+      <a href="/github-guide/fork/" class="guide-nav-tab">Fork 分析</a>
+      <a href="/github-guide/clone/" class="guide-nav-tab">克隆加速</a>
+    </nav>
+
+    <!-- 核心教程正文 -->
+    <div style="line-height: 1.85; color: var(--text-ink);">
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        01. 规范开源仓库的标准文件目录结构
+      </h2>
+      <p>
+        一个维护良好的开源仓库通常具备标准化的文件拓扑组织：
+      </p>
+      <ul>
+        <li><code>README.md</code>：项目的自述文件，包含功能定位、快速入门、配置示例与环境要求。</li>
+        <li><code>LICENSE</code>：开源协议文本，明确使用者权利与软件商业/学术应用边界。</li>
+        <li><code>.github/workflows/</code>：GitHub Actions 持续集成配置文件，可直接审查项目构建与发布打包过程。</li>
+        <li><code>docs/</code>：进阶使用手册、API 文档或多语言翻译参考。</li>
+        <li><code>go.mod / Cargo.toml / package.json</code>：依赖清单文件，便于开发者核查项目引入的第三方库版本。</li>
+      </ul>
+
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        02. 阅读 README 时的四项核心核查点
+      </h2>
+      <div style="background: #ffffff; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 1.25rem; margin-bottom: 1rem;">
+        <ol style="margin: 0; padding-left: 1.25rem;">
+          <li><strong>架构定位与协议兼容</strong>：确认软件是独立的内核工具（如 mihomo）、图形界面包装器（如 Clash Verge Rev），还是规则配置集合。</li>
+          <li><strong>前置运行环境依赖</strong>：检查是否需要安装 WebView2、.NET 运行时、特定版本 glibc 或管理员权限。</li>
+          <li><strong>隐私政策与遥测说明</strong>：成熟工具会在 README 中明确声明是否包含崩溃日志上报（Telemetry），并提供禁用选项。</li>
+          <li><strong>常见配置与故障排查（Troubleshooting）</strong>：规范文档通常包含端口冲突、TUN 模式网卡故障与 DNS 泄漏的解决建议。</li>
+        </ol>
+      </div>
+
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        03. 警惕 README 中的异常风险信号（Red Flags）
+      </h2>
+      <p>
+        在检索技术资源时，如果发现项目 README 存在以下特征，应提高警惕并暂停使用：
+      </p>
+      <ul>
+        <li><strong>虚构功能与夸大宣传</strong>：宣称“突破所有网络限制”、“100% 绝对安全”等不合常理的技术承诺；</li>
+        <li><strong>要求关闭杀毒防御</strong>：在安装步骤中直接诱导用户永久关闭 Windows Defender 或将整个 C 盘设为白名单；</li>
+        <li><strong>外部加密压缩包引流</strong>：README 仅有几句话，正文放有带解压密码的第三方网盘链接；</li>
+        <li><strong>缺少开源协议支持</strong>：仓库未提供标准 LICENSE 授权文件，代码归属与衍生权利模糊。</li>
+      </ul>
+
+      <div style="background: var(--bg-paper); padding: 1.25rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); margin-top: 1.5rem;">
+        <h3 style="font-size: 1.1rem; color: var(--forest-green-dark); margin-bottom: 0.5rem;">推荐阅读延伸</h3>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="/github-guide/fork/" style="color: var(--forest-green); font-weight: 600;">Fork 项目与原始仓库分析指南 →</a>
+          <a href="/articles/github-repository-security-check-checklist/" style="color: var(--forest-green); font-weight: 600;">GitHub 仓库全维度安全检查清单 →</a>
+        </div>
+      </div>
+    </div>
+  </article>
+</AlmanacLayout>

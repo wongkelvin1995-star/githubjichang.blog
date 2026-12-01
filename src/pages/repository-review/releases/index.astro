@@ -1,0 +1,51 @@
+---
+import AlmanacLayout from '../../../layouts/AlmanacLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+
+const breadcrumbs = [
+  { label: '开源安全与评估', href: '/repository-review/' },
+  { label: 'Release 资产完整性核验' }
+].filter(Boolean);
+
+const title = 'Release 资产完整性核验｜开源安全与项目评估｜GitHub 机场推荐2027';
+const description = '针对编译二进制制品的 SHA256 签名与自动化 GitHub Actions 构建溯源。';
+---
+
+<AlmanacLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <section class="almanac-card" style="border-top: 4px solid #c62828;">
+    <h1 style="font-size: 2.1rem; color: #8c1d1d; margin-bottom: 0.5rem;">
+      🛡️ Release 资产完整性核验
+    </h1>
+    <p style="font-size: 1.05rem; color: var(--text-ink); line-height: 1.7; margin-bottom: 1.25rem;">
+      针对编译二进制制品的 SHA256 签名与自动化 GitHub Actions 构建溯源。
+    </p>
+
+    <!-- 导航切换 -->
+    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-subtle);">
+      <a href="/repository-review/" class="btn btn-outline" style="font-size: 0.85rem;">评估首页</a>
+      <a href="/repository-review/security/" class="btn btn-outline" style="font-size: 0.85rem;">代码安全</a>
+      <a href="/repository-review/licenses/" class="btn btn-outline" style="font-size: 0.85rem;">许可证合规</a>
+      <a href="/repository-review/maintenance/" class="btn btn-outline" style="font-size: 0.85rem;">维护度指标</a>
+      <a href="/repository-review/releases/" class="btn btn-outline" style="font-size: 0.85rem;">Release 核验</a>
+      <a href="/repository-review/forks/" class="btn btn-outline" style="font-size: 0.85rem;">Fork 风险</a>
+      <a href="/repository-review/risk-assessment/" class="btn btn-outline" style="font-size: 0.85rem;">自查清单</a>
+    </div>
+
+    <div style="background: var(--bg-paper); padding: 1.5rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); line-height: 1.8;">
+      <h2>开源安全防范核心准则</h2>
+      <p>
+        由于网络代理工具涉及系统网络栈、底层虚拟网卡适配器（TUN）与数据转发，若被恶意篡改，可能直接造成凭证泄露或流量劫持。
+      </p>
+      <ul>
+        <li><strong>绝不在公网随便运行未经审计的一键脚本</strong>：许多一键脚本在 <code>curl | bash</code> 中隐藏了外部后门。</li>
+        <li><strong>确认许可证范围与商业限制</strong>：许多开源项目采用 GPL-3.0 协议，禁止闭源二次打包分发；注意区分商业授权要求。</li>
+        <li><strong>严禁在公共代码平台公开个人订阅链接与密钥</strong>：切勿将包含 Token 的机场订阅链接误提交至公共仓库。</li>
+      </ul>
+      <p style="margin-top: 1rem;">
+        详尽分析参见专栏：<a href="/articles/is-github-download-safe-verification-guide/">GitHub下载文件安全吗？来源与完整性检查指南 →</a>
+      </p>
+    </div>
+  </section>
+</AlmanacLayout>

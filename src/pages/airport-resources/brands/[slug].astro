@@ -1,0 +1,294 @@
+---
+import AlmanacLayout from '../../../layouts/AlmanacLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import RepoCard from '../../../components/RepoCard.astro';
+import LingdongyunTestReport from '../../../components/LingdongyunTestReport.astro';
+import airportsData from '../../../data/airports.json';
+import reposData from '../../../data/repos.json';
+import { getArticles } from '../../../lib/articles';
+
+export async function getStaticPaths() {
+  return airportsData.map(brand => ({
+    params: { slug: brand.slug },
+    props: { brand }
+  }));
+}
+
+const { brand } = Astro.props;
+
+// Related repos and articles
+const relatedRepos = reposData.filter(r => ['MetaCubeX/mihomo', 'clash-verge-rev/clash-verge-rev', '2dust/v2rayN', 'tindy2013/subconverter'].includes(r.full)).slice(0, 3);
+const relatedArticles = getArticles().filter(a => a.relatedBrands.includes(brand.slug) || a.category === '机场资源').slice(0, 3);
+
+function cleanInternalNotes(text: string): string {
+  if (!text) return '';
+  return text
+    .replace(/\[S\d+\]/g, '')
+    .replace(/。。/g, '。')
+    .replace(/；。/g, '。')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+const cleanIntro = cleanInternalNotes(brand.intro);
+const cleanPos = cleanInternalNotes(brand.positioning);
+const cleanAdv = cleanInternalNotes(brand.advantages);
+const cleanWeak = cleanInternalNotes(brand.weaknesses);
+const cleanRep = cleanInternalNotes(brand.reputation);
+const cleanDiff = cleanInternalNotes(brand.diffNote);
+
+const breadcrumbs = [
+  { label: '机场资源目录', href: '/airport-resources/' },
+  { label: '机场品牌档案中心', href: '/airport-resources/brands/' },
+  { label: `${brand.name} 品牌资料` }
+];
+
+const title = `${brand.name} (${brand.nameEn}) 怎么样？2027 套餐价格、优惠码与资料档案｜GitHub机场推荐`;
+const description = `${brand.name}品牌详细档案：收录最新公开套餐价格、年付折月价、优惠码、线路节点、客户端兼容性与历史口碑分析。数据经2026-11核验。`;
+---
+
+<AlmanacLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <!-- 1. 品牌标题与核验标签 -->
+  <article class="almanac-card" style="border-top: 4px solid var(--forest-green);">
+    <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem;">
+      <h1 style="margin: 0; font-size: 2.2rem; color: var(--forest-green-dark);">
+        {brand.name} 品牌档案年鉴
+      </h1>
+      <span class="tag tag-green" style="font-size: 0.85rem; padding: 0.25rem 0.6rem;">
+        ✓ {brand.status}
+      </span>
+    </div>
+
+    <div style="font-size: 1rem; color: var(--text-muted); margin-bottom: 1.25rem;">
+      英文/别名：<code>{brand.nameEn || brand.slug}</code> · 资料核验基准：{brand.verifiedAt || '2026-11-27'} · 来源分类：第三方公开历史参考
+    </div>
+
+    <!-- 2. 品牌介绍与 3. 品牌定位 -->
+    <div style="background: var(--bg-paper); padding: 1.25rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); margin-bottom: 1.5rem;">
+      <h2 style="font-size: 1.25rem; margin-top: 0; border: none; padding: 0; color: var(--forest-green-dark);">
+        📋 品牌概况与定位解析
+      </h2>
+      <p style="margin-bottom: 0.75rem; font-size: 1rem; line-height: 1.7;">
+        <strong>品牌简介：</strong>{cleanIntro}
+      </p>
+      <p style="margin-bottom: 0; font-size: 1rem; line-height: 1.7;">
+        <strong>编辑定位：</strong>{cleanPos}
+      </p>
+    </div>
+
+    <!-- 4. 核心优势与不足 -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin-bottom: 1.75rem;">
+      <div style="border: 1px solid #c8e6c9; background: #f1f8e9; padding: 1.1rem; border-radius: var(--radius-sm);">
+        <h3 style="margin-top: 0; font-size: 1.1rem; color: #2e7d32;">✨ 核心优势</h3>
+        <p style="margin-bottom: 0; font-size: 0.95rem; line-height: 1.6; color: #1b5e20;">
+          {cleanAdv}
+        </p>
+      </div>
+      <div style="border: 1px solid #ffccbc; background: #fbe9e7; padding: 1.1rem; border-radius: var(--radius-sm);">
+        <h3 style="margin-top: 0; font-size: 1.1rem; color: #d84315;">⚠️ 注意事项与边界</h3>
+        <p style="margin-bottom: 0; font-size: 0.95rem; line-height: 1.6; color: #bf360c;">
+          {cleanWeak}
+        </p>
+      </div>
+    </div>
+
+    <!-- 5. 套餐价格表与 6. 年付折月价格 -->
+    <h2 style="font-size: 1.45rem;">💰 套餐价格结构与周期对比</h2>
+    <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+      重要说明：以下数据为公开历史价目归档，金额为整期实收金额。<strong>年付折月价由实际年付总价 ÷ 12 严格计算</strong>，非月付实收价。一次性流量包按总额计算，不作为周期包折算。
+    </p>
+
+    <div class="table-scroll-container">
+      <div class="table-scroll-tip">
+        <span>全档位价格与规格</span>
+        <span class="scroll-indicator">👉 可左右滑动查看完整表格</span>
+      </div>
+      <div class="almanac-table-wrap">
+        <table class="almanac-table" style="min-width: 780px;">
+          <thead>
+            <tr>
+              <th style="width: 140px; white-space: nowrap;">套餐名称</th>
+              <th style="width: 110px; white-space: nowrap;">整期价格</th>
+              <th style="width: 100px; white-space: nowrap;">计费周期</th>
+              <th style="width: 140px; white-space: nowrap;">额度规格</th>
+              <th style="width: 110px; white-space: nowrap;">折合月费</th>
+              <th style="width: 120px; white-space: nowrap;">理论每GB单价</th>
+              <th>特殊口径说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            {brand.plans.map((p: any) => (
+              <tr>
+                <td><strong>{p.name}</strong></td>
+                <td style="color: #925c14; font-weight: 700;" class="tnum">{p.priceText}</td>
+                <td><span class="tag">{p.cycle}</span></td>
+                <td>{p.quota}</td>
+                <td class="tnum">{p.monthlyEqText || '-'}</td>
+                <td class="tnum">{p.perGbText || '-'}</td>
+                <td style="font-size: 0.8rem; color: var(--text-muted);">{p.conflict ? '⚠️ 存在多来源差异' : '正常'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    {cleanDiff && (
+      <blockquote style="margin: 1rem 0;">
+        <strong>套餐差异与限制：</strong>{cleanDiff}
+      </blockquote>
+    )}
+
+    <!-- 7. 优惠码与购买入口 -->
+    <div style="background: linear-gradient(135deg, #fff9ee 0%, #fff 100%); border: 2px solid #ebd9b9; border-radius: var(--radius-md); padding: 1.5rem; margin: 1.75rem 0;">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+        <div>
+          <div style="font-size: 0.85rem; color: #8e6224; font-weight: 700; text-transform: uppercase;">Promotional Voucher</div>
+          <div style="font-size: 1.25rem; font-weight: 700; color: var(--forest-green-dark); margin-top: 0.2rem; display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+            <span>专属优惠码：</span>
+            {brand.promo ? (
+              <div style="display: inline-flex; align-items: center; gap: 0.4rem;">
+                <code style="font-size: 1.35rem; color: #9c27b0; background: #f3e5f5; border: 1px solid #e1bee7; padding: 0.2rem 0.75rem; border-radius: 4px;">
+                  {brand.promo}
+                </code>
+                <button 
+                  type="button" 
+                  class="promo-copy-btn" 
+                  data-code={brand.promo}
+                  onclick="const code=this.getAttribute('data-code'); navigator.clipboard.writeText(code).then(()=>{ this.innerText='已复制 ✓'; setTimeout(()=>{ this.innerText='复制'; }, 2000); })"
+                  style="padding: 0.3rem 0.75rem; font-size: 13px;"
+                >
+                  复制
+                </button>
+              </div>
+            ) : (
+              <span style="font-size: 1rem; color: var(--text-muted); font-weight: normal;">当前未检索到专属折扣码</span>
+            )}
+          </div>
+          <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.4rem;">
+            {cleanInternalNotes(brand.promoText) ? cleanInternalNotes(brand.promoText).slice(0, 100) : '下单结账时可尝试在优惠码输入框填入上述代码。'}
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 0.75rem;">
+          <a href={brand.affiliateUrl} target="_blank" rel="noopener noreferrer nofollow" class="btn btn-gold" style="padding: 0.75rem 1.75rem; font-size: 1.05rem;">
+            🛒 前往官方购买入口 ↗
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8. 线路及节点信息与 9. 客户端支持 -->
+    <h2 style="font-size: 1.45rem;">🌐 线路架构、协议与客户端适配</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin-bottom: 1.5rem;">
+      <div style="border: 1px solid var(--border-color); padding: 1rem; border-radius: 4px;">
+        <h4 style="margin-top: 0; color: var(--forest-green-dark);">🌍 节点与覆盖地区</h4>
+        <p style="font-size: 0.9rem; color: var(--text-ink); margin-bottom: 0; line-height: 1.6;">
+          {brand.nodes}
+        </p>
+      </div>
+      <div style="border: 1px solid var(--border-color); padding: 1rem; border-radius: 4px;">
+        <h4 style="margin-top: 0; color: var(--forest-green-dark);">🔌 协议支持与线路</h4>
+        <p style="font-size: 0.9rem; color: var(--text-ink); margin-bottom: 0; line-height: 1.6;">
+          {brand.protocols} · {brand.lines}
+        </p>
+      </div>
+      <div style="border: 1px solid var(--border-color); padding: 1rem; border-radius: 4px;">
+        <h4 style="margin-top: 0; color: var(--forest-green-dark);">💻 客户端与第三方订阅</h4>
+        <p style="font-size: 0.9rem; color: var(--text-ink); margin-bottom: 0; line-height: 1.6;">
+          {brand.clients} · {brand.thirdPartySub}
+        </p>
+      </div>
+      <div style="border: 1px solid var(--border-color); padding: 1rem; border-radius: 4px;">
+        <h4 style="margin-top: 0; color: var(--forest-green-dark);">📱 设备数与连接限制</h4>
+        <p style="font-size: 0.9rem; color: var(--text-ink); margin-bottom: 0; line-height: 1.6;">
+          {brand.devices}
+        </p>
+      </div>
+    </div>
+
+    {brand.slug === 'lingdongyun' && (
+      <LingdongyunTestReport />
+    )}
+
+    <!-- 10. 服务特色与 11. 历史口碑与测速 -->
+    <h2 style="font-size: 1.45rem;">📊 实测参考与历史口碑记录</h2>
+    <div style="background: var(--bg-paper); padding: 1.25rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); margin-bottom: 1.5rem;">
+      <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 0.75rem;">
+        <strong>网络性能记录：</strong>{cleanInternalNotes(brand.performance)}
+      </p>
+      <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 0.75rem;">
+        <strong>晚高峰表现分析：</strong>{cleanInternalNotes(brand.peak)}
+      </p>
+      <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 0;">
+        <strong>流媒体与 AI 支持：</strong>{cleanInternalNotes(brand.streaming)} {cleanInternalNotes(brand.ai)}
+      </p>
+    </div>
+
+    <!-- 12. 适用与不适用场景 -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 1.75rem;">
+      <div style="padding: 1rem; border: 1px solid var(--border-color); border-radius: 4px;">
+        <h4 style="margin-top: 0; color: #2e7d32;">🎯 适合人群</h4>
+        <p style="font-size: 0.9rem; margin-bottom: 0; line-height: 1.6;">{cleanInternalNotes(brand.suitable)}</p>
+      </div>
+      <div style="padding: 1rem; border: 1px solid var(--border-color); border-radius: 4px;">
+        <h4 style="margin-top: 0; color: #c62828;">🚫 不适合人群</h4>
+        <p style="font-size: 0.9rem; margin-bottom: 0; line-height: 1.6;">{cleanInternalNotes(brand.notSuitable)}</p>
+      </div>
+    </div>
+
+    <!-- 13. 常见问题 FAQ -->
+    <h2 style="font-size: 1.45rem;">❓ {brand.name} 常见问题解答 (FAQ)</h2>
+    <div style="display: flex; flex-direction: column; gap: 1rem; margin-bottom: 1.75rem;">
+      {brand.faqs.map((faq: any, idx: number) => (
+        <div style="border-bottom: 1px dashed var(--border-subtle); padding-bottom: 0.75rem;">
+          <h4 style="margin-top: 0; font-size: 1.05rem; color: var(--forest-green-dark); margin-bottom: 0.35rem;">
+            {idx + 1}. {faq.q}
+          </h4>
+          <p style="font-size: 0.9rem; color: var(--text-ink); margin-bottom: 0; line-height: 1.6;">
+            {faq.a}
+          </p>
+        </div>
+      ))}
+    </div>
+
+    <!-- 14. 官方网站与 15. 推广购买入口与披露 -->
+    <div class="almanac-card" style="background: var(--bg-subtle); padding: 1.25rem; margin-top: 1.5rem;">
+      <h3 style="margin-top: 0; font-size: 1.15rem; color: var(--forest-green-dark);">
+        🔗 品牌官方网站与购买指引
+      </h3>
+      <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 0.75rem;">
+        - 委托方指定推广入口：<a href={brand.affiliateUrl} target="_blank" rel="noopener noreferrer nofollow" style="color: var(--forest-green); font-weight: 600;">{brand.affiliateUrl}</a><br />
+        - 指定品牌推广域名：<code>{brand.domain || '依官方跳转为准'}</code><br />
+        - 商业透明说明：点击上述链接访问服务商网站并完成购买可能产生返利佣金。本站不负责后续交易、网络连通性或退款纠纷。
+      </p>
+      <a href={brand.affiliateUrl} target="_blank" rel="noopener noreferrer nofollow" class="btn btn-gold">
+        直达 {brand.name} 官方购买入口 ↗
+      </a>
+    </div>
+
+    <!-- 16. 资料来源与 17. 最后核验日期 -->
+    <h2 style="font-size: 1.45rem;">📚 资料来源与核验审计记录</h2>
+    <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;">
+      最后核验日期：{brand.verifiedAt || '2026-11-27'} · 来源引据：
+    </p>
+    <ul style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.8; margin-left: 1.25rem; margin-bottom: 1.5rem;">
+      {brand.sources.map((s: any) => (
+        <li>
+          <a href={s.url} target="_blank" rel="noopener noreferrer nofollow" style="color: var(--forest-green);">{s.label}</a>
+          {s.note ? `（${s.note}）` : ''}
+        </li>
+      ))}
+    </ul>
+
+    <!-- 18. 相关网络工具与教程 -->
+    <h2 style="font-size: 1.45rem;">🛠️ 相关开源工具与教程推荐</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem;">
+      {relatedRepos.map(r => (
+        <RepoCard repo={r} />
+      ))}
+    </div>
+  </article>
+</AlmanacLayout>

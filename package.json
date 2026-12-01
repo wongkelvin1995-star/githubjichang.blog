@@ -1,0 +1,22 @@
+{
+  "name": "githubjichang-blog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GitHub 机场推荐 2027 · GitHub Repository Almanac PRO",
+  "scripts": {
+    "parse:airports": "node scripts/parse-airports.mjs",
+    "fetch:repos": "node scripts/fetch-github.mjs",
+    "dev": "node scripts/parse-airports.mjs && astro dev",
+    "build": "node scripts/parse-airports.mjs && astro build && node scripts/postbuild.mjs",
+    "preview": "astro preview",
+    "audit:links": "node scripts/audit-links.mjs",
+    "audit:seo": "node scripts/audit-seo.mjs",
+    "audit:fonts": "node scripts/audit-fonts.mjs",
+    "audit:all": "node scripts/audit-links.mjs && node scripts/audit-seo.mjs && node scripts/audit-fonts.mjs",
+    "indexnow": "node scripts/indexnow-submit.mjs"
+  },
+  "dependencies": {
+    "astro": "^5.1.0"
+  }
+}

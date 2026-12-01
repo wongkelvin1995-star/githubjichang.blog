@@ -1,0 +1,62 @@
+---
+import { SITE } from '../lib/site';
+---
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>{SITE.name}</h4>
+      <p>
+        经典开源仓库年鉴旗舰（GitHub Repository Almanac PRO）。专注于深度梳理 GitHub 开源网络协议、代理客户端、分流规则与开发工具，同时建立严谨、已核验的第三方机场网络服务品牌档案。
+      </p>
+      <p style="margin-top: 0.75rem; font-size: 0.8125rem; color: #8ea89a;">
+        本站与 GitHub 官方（GitHub, Inc.）无从属或认证关系；本站收录之机场服务均为第三方独立商业实体，保留原始推广链接并遵循清晰商业披露。
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4>核心年鉴栏目</h4>
+      <ul class="footer-links">
+        <li><a href="/repositories/">GitHub 仓库档案馆</a></li>
+        <li><a href="/airport-resources/">机场资源目录</a></li>
+        <li><a href="/airport-resources/brands/">机场品牌档案中心</a></li>
+        <li><a href="/open-source-tools/">开源网络工具库</a></li>
+        <li><a href="/clients/">客户端导航指南</a></li>
+        <li><a href="/best-of-2027/">2027 年度精选</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>指南与合规评估</h4>
+      <ul class="footer-links">
+        <li><a href="/copyright/">开源版权与合规声明</a></li>
+        <li><a href="/copyright/#complaint">版权投诉与即时下架</a></li>
+        <li><a href="/github-guide/">GitHub 使用指南</a></li>
+        <li><a href="/repository-review/">开源安全与评估</a></li>
+        <li><a href="/articles/">原创深度技术专栏</a></li>
+        <li><a href="/sitemap.xml">网站地图 (Sitemap)</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>法律与商业披露</h4>
+      <ul class="footer-links">
+        {SITE.footerLinks.map(link => (
+          <li><a href={link.href}>{link.label}</a></li>
+        ))}
+      </ul>
+      <p style="margin-top: 0.75rem; font-size: 0.8125rem; color: #8ea89a;">
+        数据核验基准日：2026-11-30 · 如发现资料变更或失效链接，请通过纠错通道反馈。
+      </p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div>
+      © 2026–2027 githubjichang.blog · All Rights Reserved. 经典开源仓库年鉴旗舰
+    </div>
+    <div>
+      基于 Astro 静态构建 · Bing 技术 SEO 优化 · 纯净无恶意脚本
+    </div>
+  </div>
+</footer>

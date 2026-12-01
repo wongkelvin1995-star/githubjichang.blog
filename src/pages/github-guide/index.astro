@@ -1,0 +1,728 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import airportsData from '../../data/airports.json';
+import { BRAND_CURATED_DATA } from '../../lib/brand-curated-data';
+
+const breadcrumbs = [
+  { label: 'GitHub 使用指南', href: '/github-guide/' }
+];
+
+const title = 'GitHub使用指南2027｜开源项目搜索、安全下载、Clash与网络工具教程';
+const description = 'GitHub使用指南2027，提供开源项目搜索、仓库阅读、安全下载、版本管理、Clash客户端配置、机场资源检索及网络工具使用教程，帮助用户识别可信项目并掌握实用网络技术。';
+
+// 12 Ordered Target Brands
+const targetBrandSlugs = [
+  'lingdongyun',
+  'muguang',
+  'weifeng',
+  'feimaoyun',
+  'dalaoyun',
+  'flyv',
+  'langwang',
+  'yinxingren',
+  'tiziyun',
+  'wuyou',
+  'firefly',
+  'quanqiuyun'
+];
+
+const brandRecommendations = targetBrandSlugs.map((slug, idx) => {
+  const brand = airportsData.find(a => a.slug === slug);
+  const curated = BRAND_CURATED_DATA[slug] || {
+    oneLineIntro: '已核验网络服务，支持多周期与流量梯度配置。',
+    advantages: ['正规线路配置', '多平台支持', '多档价格可选']
+  };
+  
+  // Calculate yearly per month and yearly total
+  let perMonth = '-';
+  let yearlyTotal = '-';
+  let minMonthly = '-';
+  
+  if (brand && Array.isArray(brand.plans)) {
+    const annualPlans = brand.plans.filter((p: any) => p.cycle === '年付' && p.price > 0).sort((a: any, b: any) => a.price - b.price);
+    const monthlyPlans = brand.plans.filter((p: any) => p.cycle === '月付' && p.price > 0).sort((a: any, b: any) => a.price - b.price);
+    if (annualPlans.length > 0) {
+      yearlyTotal = `¥${annualPlans[0].price}`;
+      perMonth = (annualPlans[0].price / 12).toFixed(2);
+    }
+    if (monthlyPlans.length > 0) {
+      minMonthly = `¥${monthlyPlans[0].price}`;
+    }
+  }
+
+  return {
+    orderStr: String(idx + 1).padStart(2, '0'),
+    name: brand ? (brand.name === '无忧连接' ? '无忧' : brand.name) : slug,
+    slug,
+    perMonth,
+    yearlyTotal,
+    minMonthly,
+    oneLineIntro: curated.oneLineIntro,
+    affiliateUrl: brand?.affiliateUrl || '#'
+  };
+});
+
+// 12 Technical Guide Columns
+const guideColumns = [
+  {
+    idx: '01',
+    title: 'GitHub 精准搜索指南',
+    desc: '系统掌握 in:name、stars:>、fork:true 及语言/路径高级搜索语法，在海量开源项目中秒级定位官方权威源。',
+    href: '/github-guide/search/',
+    iconSvg: '<path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />'
+  },
+  {
+    idx: '02',
+    title: '开源项目安全下载指南',
+    desc: '避开钓鱼仓库与二次恶意打包陷阱，掌握 Release 资产甄别、SHA-256 哈希校验与 GPG 数字签名核验流程。',
+    href: '/github-guide/download/',
+    iconSvg: '<path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" />'
+  },
+  {
+    idx: '03',
+    title: '仓库与 README 阅读指南',
+    desc: '拆解规范开源项目的结构，学会通读架构设计、环境依赖、安装文档及常见配置，杜绝盲目安装。',
+    href: '/github-guide/readme/',
+    iconSvg: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />'
+  },
+  {
+    idx: '04',
+    title: 'Release 版本与更新管理指南',
+    desc: '理解 Pre-release、Latest 与稳定版差异，建立规律的项目更新跟踪机制，防范废弃项目的已知漏洞风险。',
+    href: '/github-guide/releases/',
+    iconSvg: '<path stroke-linecap="round" stroke-linejoin="round" d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.324.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 011.37.49l1.296 2.247a1.125 1.125 0 01-.26 1.431l-1.003.827c-.293.24-.438.613-.431.992a6.759 6.759 0 010 .255c-.007.378.138.75.43.99l1.005.828c.424.35.534.954.26 1.43l-1.298 2.247a1.125 1.125 0 01-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.57 6.57 0 01-.22.128c-.331.183-.581.495-.644.869l-.213 1.28c-.09.543-.56.941-1.11.941h-2.594c-.55 0-1.02-.398-1.11-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 01-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 01-1.369-.49l-1.297-2.247a1.125 1.125 0 01.26-1.431l1.004-.827c.292-.24.437-.613.43-.992a6.932 6.932 0 010-.255c.007-.378-.138-.75-.43-.99l-1.004-.828a1.125 1.125 0 01-.26-1.43l1.297-2.247a1.125 1.125 0 011.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.087.22-.128.332-.183.582-.495.644-.869l.214-1.281z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />'
+  },
+  {
+    idx: '05',
+    title: 'Clash 客户端使用指南',
+    desc: '全景解析 Clash Verge Rev、Mihomo 等现代内核与图形化客户端的配置导入、节点测速与分流模式实战。',
+    href: '/articles/github-clash-ecosystem-projects-guide/',
+    iconSvg: '<path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />'
+  },
+  {
+    idx: '06',
+    title: 'GitHub 机场资源检索指南',
+    desc: '系统梳理 GitHub 上的机场评测、开源客户端及自动化测速脚本，建立清晰的开源工具与商业服务边界。',
+    href: '/articles/github-airport-resources-complete-index/',
+    iconSvg: '<path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />'
+  },
+  {
+    idx: '07',
+    title: 'Fork 项目与原始仓库分析',
+    desc: '深度解析 Fork 分支改动对比机制，核验衍生版本是否植入恶意后门，识别社区活跃维护的真实上游项目。',
+    href: '/github-guide/fork/',
+    iconSvg: '<path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186l9.566-5.314m-9.566 7.5l9.566 5.314m0 0a2.25 2.25 0 103.935 2.186 2.25 2.25 0 00-3.935-2.186zm0-12.814a2.25 2.25 0 103.933-2.185 2.25 2.25 0 00-3.933 2.185z" />'
+  },
+  {
+    idx: '08',
+    title: 'Git Clone 及连接异常指南',
+    desc: '解决国内网络环境下 git clone 缓慢、RPC 失败与 SSL 握手超时问题，配置代理环境变量与镜像加速通道。',
+    href: '/github-guide/clone/',
+    iconSvg: '<path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" />'
+  },
+  {
+    idx: '09',
+    title: '网络测速与延迟诊断指南',
+    desc: '对比 speedtest-go、iperf3、tcping 等开源网络诊断工具，学会分析握手延迟、丢包率与持续吞吐能力。',
+    href: '/articles/github-airport-speed-test-tools-comparison/',
+    iconSvg: '<path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />'
+  },
+  {
+    idx: '10',
+    title: '订阅链接与隐私安全指南',
+    desc: '剖析 subconverter 订阅转换运行原理，揭示公开第三方接口的流量劫持风险，提供本地 Docker 部署方案。',
+    href: '/articles/github-subscription-converters-precautions/',
+    iconSvg: '<path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z" />'
+  },
+  {
+    idx: '11',
+    title: 'YAML 配置与规则集管理指南',
+    desc: '掌握 ACL4SSR 与 Loyalsoldier 分流规则集的引用与维护方法，理解直连、代理与拒绝规则的优先级匹配逻辑。',
+    href: '/articles/github-proxy-rulesets-maintenance-records/',
+    iconSvg: '<path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />'
+  },
+  {
+    idx: '12',
+    title: 'GitHub 常见问题与故障排查',
+    desc: '汇总下载文件杀毒报毒误报甄别、配置报错解析、订阅更新失败等常见故障的排查清单与解决方案。',
+    href: '/articles/is-github-download-safe-verification-guide/',
+    iconSvg: '<path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z" />'
+  }
+];
+
+// 8 Featured Technical Articles
+const featuredArticles = [
+  {
+    cat: '安全审计',
+    title: 'GitHub仓库安全检查：下载项目前应该核对什么',
+    url: '/articles/github-repository-security-check-checklist/'
+  },
+  {
+    cat: '客户端生态',
+    title: 'GitHub Clash项目大全：核心仓库与相关工具整理',
+    url: '/articles/github-clash-ecosystem-projects-guide/'
+  },
+  {
+    cat: '资源索引',
+    title: 'GitHub机场资源大全：开源仓库、工具与配置资源索引',
+    url: '/articles/github-airport-resources-complete-index/'
+  },
+  {
+    cat: '性能测试',
+    title: 'GitHub机场测速工具推荐：开源测试项目与功能对比',
+    url: '/articles/github-airport-speed-test-tools-comparison/'
+  },
+  {
+    cat: '订阅安全',
+    title: 'GitHub订阅转换工具：开源项目与使用注意事项',
+    url: '/articles/github-subscription-converters-precautions/'
+  },
+  {
+    cat: '分流规则',
+    title: 'GitHub代理规则集：开源规则资源与维护记录',
+    url: '/articles/github-proxy-rulesets-maintenance-records/'
+  },
+  {
+    cat: '隐私风险',
+    title: 'GitHub机场订阅工具整理：订阅管理与转换项目介绍',
+    url: '/articles/github-airport-subscription-tools-guide/'
+  },
+  {
+    cat: '新手防坑',
+    title: 'GitHub下载文件安全吗？来源与完整性检查指南',
+    url: '/articles/is-github-download-safe-verification-guide/'
+  }
+];
+
+// 10 Authoritative FAQs
+const faqList = [
+  {
+    q: 'GitHub 上的网络工具是完全免费的吗？',
+    a: 'GitHub 上的开源软件（如 Clash Verge Rev、v2rayN、mihomo 等）均遵循各自开源协议（如 GPL、MIT、Apache-2.0），其源代码、Release 安装包与官方工具本身是完全免费且公开的。但必须注意：这些开源软件仅为“客户端软件/内核工具”，不包含任何预置的境外网络代理节点。用户若需要进行实际的网络连接，需要自行配置合规服务器节点，或结合第三方合规网络服务。'
+  },
+  {
+    q: '为什么有些开源客户端在 Release 里找不到 .exe 或 .dmg？',
+    a: '部分跨平台开源项目在 Release 中可能会针对不同架构提供多样化命名（如 win-x64-setup.exe、darwin-arm64.dmg、linux-amd64.tar.gz），或者出于自动化构建机制将其归档在 Assets 展开列表中。遇到未打包二进制的情况，通常是因为该仓库仅提供核心源码库，或者需要进入项目的 Releases 页面点击“Assets (xx)”下拉菜单方能查看完整安装包。'
+  },
+  {
+    q: '如何判断一个 GitHub 仓库是不是假冒的钓鱼项目？',
+    a: '甄别假冒仓库需遵循“多维核验原则”：1. 核验作者或组织主页是否具有知名度与官方认证（如 MetaCubeX、SagerNet）；2. 检查项目创建时间与 Commit 历史，假冒项目通常创建时间极短且缺乏持续提交；3. 检查 Release 文件的构建来源是否通过 GitHub Actions 自动化工作流构建；4. 坚决不运行要求关闭杀毒软件或缺少代码审查的闭源 .bat/.exe 引导器。'
+  },
+  {
+    q: 'Stars 数量越高的项目就一定越安全吗？',
+    a: '不一定。虽然高 Stars 通常意味着更广泛的社区监督与更高的关注度，但在开源领域，Stars 数量可以通过刷星脚本或社群诱导在短期内人为拉升。此外，即便是有大量 Stars 的历史知名项目，在原作者停更、放弃维护或项目所有权转让后，也有可能被注入恶意代码（供应链投毒）。因此，Stars 仅能作为项目活跃度参考，不能作为安全性的绝对保障。'
+  },
+  {
+    q: '为什么从 GitHub 下载 Release 速度很慢？',
+    a: 'GitHub 的 Release 静态资产托管在 AWS S3 等海外 CDN 节点上（如 objects.githubusercontent.com）。由于跨国网络链路路由拥堵与 DNS 污染影响，国内网络环境直接解析往往速度受限或频繁中断。解决办法包括：在终端或 Git 配置合规代理、使用官方推荐合规镜像加速通道，或通过支持断点续传的下载工具拉取。'
+  },
+  {
+    q: 'Clash 停止维护后，目前推荐使用什么替代客户端？',
+    a: '原版 Clash Core 停更后，社区主流活跃演进方向为基于开源维护的 Mihomo（Clash.Meta）内核。桌面端推荐使用 Clash Verge Rev（支持 Windows/macOS/Linux，跨平台现代 UI，社区活跃度高）、FlClash（轻量现代化多端客户端）；Android 端推荐使用 ClashMetaForAndroid 或 NekoBox；iOS 端可使用 Shadowrocket 或 sing-box 官方客户端。'
+  },
+  {
+    q: '什么是订阅转换？自建和公开订阅转换有什么区别？',
+    a: '订阅转换是将不同协议节点（如 Shadowsocks、VMess、VLESS、Trojan、Hysteria2）及不同格式（Clash YAML、Sing-box JSON、Surge Conf）相互转换的工具。公开的第三方订阅转换网页由于请求需经由第三方后端服务器处理，存在泄露节点地址、连接凭据及密码的潜在隐私风险；推荐技术爱好者使用 subconverter 在本地通过 Docker 或二进制自建转换服务，杜绝敏感凭据外泄。'
+  },
+  {
+    q: '为什么不能直接使用网上公开的免费节点订阅？',
+    a: '网上公开的免费节点订阅通常来源于公网端口扫描、被黑客控制的肉鸡服务器或钓鱼节点。直接使用不仅延迟高、丢包严重且频繁断连，更严重的是恶意节点搭设者可以通过中间人攻击（MITM）嗅探明文 HTTP 流量、记录访问日志并窃取账号凭证。生产与学术研究应坚持使用安全受控的独立网络环境。'
+  },
+  {
+    q: '下载后杀毒软件报毒怎么办？',
+    a: '网络代理与隧道类客户端由于包含底层虚拟网卡驱动（如 TUN/TAP 驱动、Wintun.dll）、系统代理注册表劫持及流量重定向功能，其底层行为特征容易被 Windows Defender 等传统杀毒引擎判定为“风险软件（RiskWare）”或“ProxyTool”。此时应第一步通过 PowerShell 比对官方公布的 SHA-256 哈希值，若哈希一致且来自官方 GitHub 仓库，即可确认属于启发式误报；若哈希不一致，必须立即删除。'
+  },
+  {
+    q: '如何安全地管理和更新自己的网络工具？',
+    a: '安全管理网络工具建议遵循四步法：1. 仅通过官方 GitHub 仓库 Release 页面或 Watch 新版本通知获取更新；2. 每次重大更新后先查阅 Changelog 确认是否有破坏性配置变更；3. 将关键配置文件与分流自定义规则集单独备份在私有目录，避免升级覆盖；4. 关注社区安全公告，若核心依赖曝出严重漏洞（如 cURL、OpenSSL 漏洞），及时跟进内核补丁更新。'
+  }
+];
+
+// Open Source Network Tools Directory
+const toolsCatalog = [
+  {
+    cat: '代理客户端',
+    repos: [
+      { name: 'Clash Verge Rev', desc: '现代跨平台代理客户端，全面支持 Mihomo 内核', repo: 'clash-verge-rev/clash-verge-rev', url: 'https://github.com/clash-verge-rev/clash-verge-rev', license: 'GPL-3.0', status: '已核验' },
+      { name: 'v2rayN', desc: 'Windows 经典多协议图形客户端，成熟稳定', repo: '2dust/v2rayN', url: 'https://github.com/2dust/v2rayN', license: 'GPL-3.0', status: '已核验' },
+      { name: 'FlClash', desc: '基于 Flutter 构建的多平台轻量代理客户端', repo: 'chen08209/FlClash', url: 'https://github.com/chen08209/FlClash', license: 'GPL-3.0', status: '已核验' }
+    ]
+  },
+  {
+    cat: '代理核心与协议',
+    repos: [
+      { name: 'mihomo (Clash.Meta)', desc: '支持全新协议、分流规则与脚本处理的代理内核', repo: 'MetaCubeX/mihomo', url: 'https://github.com/MetaCubeX/mihomo', license: 'GPL-3.0', status: '已核验' },
+      { name: 'sing-box', desc: '通用代理网络平台，架构现代，高性能极低内存', repo: 'SagerNet/sing-box', url: 'https://github.com/SagerNet/sing-box', license: 'GPL-3.0', status: '已核验' },
+      { name: 'Xray-core', desc: 'XTLS 原创团队打造的网络内核，支持多种前沿传输协议', repo: 'XTLS/Xray-core', url: 'https://github.com/XTLS/Xray-core', license: 'MPL-2.0', status: '已核验' }
+    ]
+  },
+  {
+    cat: '订阅转换工具',
+    repos: [
+      { name: 'subconverter', desc: '高效率 C++ 跨协议与配置格式转换后端', repo: 'tindy2013/subconverter', url: 'https://github.com/tindy2013/subconverter', license: 'GPL-3.0', status: '已核验' },
+      { name: 'sub-web', desc: '配合 subconverter 使用的现代化前端配置面板', repo: 'CareyWang/sub-web', url: 'https://github.com/CareyWang/sub-web', license: 'MIT', status: '已核验' }
+    ]
+  },
+  {
+    cat: '分流规则集',
+    repos: [
+      { name: 'v2ray-rules-dat', desc: '高频自动维护的 V2Ray/Xray 路由规则文件', repo: 'Loyalsoldier/v2ray-rules-dat', url: 'https://github.com/Loyalsoldier/v2ray-rules-dat', license: 'GPL-3.0', status: '已核验' },
+      { name: 'ACL4SSR', desc: '全网广泛引用的多协议去广告与分流规则集合', repo: 'ACL4SSR/ACL4SSR', url: 'https://github.com/ACL4SSR/ACL4SSR', license: 'CC-BY-SA-4.0', status: '已核验' }
+    ]
+  },
+  {
+    cat: '网络测速工具',
+    repos: [
+      { name: 'speedtest-go', desc: '基于 Go 语言的命令行多线程网络速度测试工具', repo: 'showwin/speedtest-go', url: 'https://github.com/showwin/speedtest-go', license: 'MIT', status: '已核验' },
+      { name: 'iperf3', desc: '专业级主动测量 IP 网络最大可达带宽的工具', repo: 'esnet/iperf', url: 'https://github.com/esnet/iperf', license: 'BSD-3-Clause', status: '已核验' }
+    ]
+  },
+  {
+    cat: '在线状态监控',
+    repos: [
+      { name: 'Uptime Kuma', desc: '优雅好用的自建网络服务与节点在线监控工具', repo: 'louislam/uptime-kuma', url: 'https://github.com/louislam/uptime-kuma', license: 'MIT', status: '已核验' }
+    ]
+  },
+  {
+    cat: '网络诊断工具',
+    repos: [
+      { name: 'mtr', desc: '网络路由诊断工具，结合 traceroute 与 ping 功能', repo: 'traviscross/mtr', url: 'https://github.com/traviscross/mtr', license: 'GPL-2.0', status: '已核验' },
+      { name: 'tcping', desc: '基于 TCP 端口握手的网络延迟与丢包探测工具', repo: 'pouriyaj/tcping', url: 'https://github.com/pouriyaj/tcping', license: 'MIT', status: '已核验' }
+    ]
+  },
+  {
+    cat: '配置管理工具',
+    repos: [
+      { name: 'yq', desc: '轻量快速的便携式命令行 YAML/JSON/XML 处理器', repo: 'mikefarah/yq', url: 'https://github.com/mikefarah/yq', license: 'MIT', status: '已核验' }
+    ]
+  }
+];
+
+// Schema.org FAQPage extension
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  'mainEntity': faqList.map(item => ({
+    '@type': 'Question',
+    'name': item.q,
+    'acceptedAnswer': {
+      '@type': 'Answer',
+      'text': item.a
+    }
+  }))
+};
+---
+
+<AlmanacLayout title={title} description={description} breadcrumbs={breadcrumbs} fullWidth={true}>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <!-- 01. 页面标题区与导言 -->
+  <section class="guide-hero-banner">
+    <h1 class="guide-hero-title">
+      GitHub 使用指南 2027 · 开源项目与网络工具实战教程
+    </h1>
+    <p class="guide-hero-lead">
+      GitHub 使用指南 2027，面向开发者、网络技术爱好者及入门用户，系统整理 GitHub 项目检索、开源仓库阅读、安全下载、版本管理、Clash 客户端、网络代理工具及项目安全核验等实用知识，帮助用户正确识别可信开源项目，掌握网络工具的使用方法与安全注意事项。
+    </p>
+
+    <!-- 02. 原有导航功能修复 (8大功能导航) -->
+    <nav class="guide-nav-tabs" aria-label="指南子栏目导航">
+      <a href="/github-guide/" class="guide-nav-tab active">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" /></svg>
+        指南首页
+      </a>
+      <a href="/github-guide/search/" class="guide-nav-tab">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" /></svg>
+        精准搜索
+      </a>
+      <a href="/github-guide/download/" class="guide-nav-tab">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" /></svg>
+        安全下载
+      </a>
+      <a href="/github-guide/readme/" class="guide-nav-tab">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+        文档阅读
+      </a>
+      <a href="/github-guide/releases/" class="guide-nav-tab">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.324.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 011.37.49l1.296 2.247a1.125 1.125 0 01-.26 1.431l-1.003.827c-.293.24-.438.613-.431.992a6.759 6.759 0 010 .255c-.007.378.138.75.43.99l1.005.828c.424.35.534.954.26 1.43l-1.298 2.247a1.125 1.125 0 01-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.57 6.57 0 01-.22.128c-.331.183-.581.495-.644.869l-.213 1.28c-.09.543-.56.941-1.11.941h-2.594c-.55 0-1.02-.398-1.11-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 01-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 01-1.369-.49l-1.297-2.247a1.125 1.125 0 01.26-1.431l1.004-.827c.292-.24.437-.613.43-.992a6.932 6.932 0 010-.255c.007-.378-.138-.75-.43-.99l-1.004-.828a1.125 1.125 0 01-.26-1.43l1.297-2.247a1.125 1.125 0 011.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.087.22-.128.332-.183.582-.495.644-.869l.214-1.281z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+        版本管理
+      </a>
+      <a href="/github-guide/topics/" class="guide-nav-tab">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.568 3H5.25A2.25 2.25 0 003 5.25v4.318c0 .597.237 1.17.659 1.591l9.581 9.581c.699.699 1.78.872 2.607.33a18.095 18.095 0 005.223-5.223c.542-.827.369-1.908-.33-2.607L11.16 3.66A2.25 2.25 0 009.568 3z" /><path stroke-linecap="round" stroke-linejoin="round" d="M6 6h.008v.008H6V6z" /></svg>
+        主题发现
+      </a>
+      <a href="/github-guide/fork/" class="guide-nav-tab">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186l9.566-5.314m-9.566 7.5l9.566 5.314m0 0a2.25 2.25 0 103.935 2.186 2.25 2.25 0 00-3.935-2.186zm0-12.814a2.25 2.25 0 103.933-2.185 2.25 2.25 0 00-3.933 2.185z" /></svg>
+        Fork 分析
+      </a>
+      <a href="/github-guide/clone/" class="guide-nav-tab">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" /></svg>
+        克隆加速
+      </a>
+    </nav>
+  </section>
+
+  <!-- 03. 12大技术指南栏目卡片矩阵 -->
+  <section class="guide-section-block">
+    <div class="guide-section-header">
+      <h2 class="guide-section-title">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" /></svg>
+        12 大核心技术指南矩阵
+      </h2>
+      <span class="guide-section-subtitle">涵盖检索、安全核验、客户端与网络运维完整知识谱系</span>
+    </div>
+
+    <div class="guide-matrix-grid">
+      {guideColumns.map(col => (
+        <article class="guide-matrix-card">
+          <div class="guide-card-top">
+            <div class="guide-card-icon-wrap">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" set:html={col.iconSvg} />
+            </div>
+            <span class="guide-card-idx">#{col.idx}</span>
+          </div>
+          <h3 class="guide-card-title">{col.title}</h3>
+          <p class="guide-card-desc">{col.desc}</p>
+          <a href={col.href} class="guide-card-link">
+            阅读专题教程
+            <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+          </a>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <!-- 04. 六大安全检查法则 (重构原有核心原则) -->
+  <section class="guide-section-block">
+    <div class="guide-section-header">
+      <h2 class="guide-section-title">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" /></svg>
+        六大安全检查法则 · 资源与网络工具核验规范
+      </h2>
+      <span class="guide-section-subtitle">严格杜绝凭 Stars 盲信盲装，建立科学的代码与二进制审查习惯</span>
+    </div>
+
+    <div class="safety-rules-grid">
+      <div class="safety-rule-card">
+        <div class="safety-rule-header">
+          <span class="safety-rule-num">01</span>
+          <span class="safety-rule-title">核验项目发布者与原始仓库</span>
+        </div>
+        <p class="safety-rule-text">
+          优先选择知名开源组织（如 MetaCubeX、SagerNet、XTLS）或资深维护者所属仓库。确认仓库地址属于 Upstream 权威根源，防范恶意攻击者通过同名高仿账号克隆的钓鱼仓库。
+        </p>
+      </div>
+
+      <div class="safety-rule-card">
+        <div class="safety-rule-header">
+          <span class="safety-rule-num">02</span>
+          <span class="safety-rule-title">检查 Release 版本及发布日期</span>
+        </div>
+        <p class="safety-rule-text">
+          优先下载标有“Latest”的正式稳定版，审慎安装带有 Pre-release、Alpha 或 Beta 标识的测试版本。若项目已超过 12 个月未提交代码更新，应审查其协议库是否存在未修复的严重 CVE 漏洞。
+        </p>
+      </div>
+
+      <div class="safety-rule-card">
+        <div class="safety-rule-header">
+          <span class="safety-rule-num">03</span>
+          <span class="safety-rule-title">检查官方文件哈希与数字签名</span>
+        </div>
+        <p class="safety-rule-text">
+          下载安装包（.zip / .exe / .dmg）后，必须使用终端 <code>Get-FileHash</code> 或 <code>sha256sum</code> 计算文件散列值，严格比对 Release 页面公布的 SHA-256 校验和，确保文件在传输中未被篡改。
+        </p>
+      </div>
+
+      <div class="safety-rule-card">
+        <div class="safety-rule-header">
+          <span class="safety-rule-num">04</span>
+          <span class="safety-rule-title">通读 README 与核心依赖文档</span>
+        </div>
+        <p class="safety-rule-text">
+          阅读官方架构设计说明、系统环境依赖要求与配置样例。规范项目通常具备完善的参数解释与安全提示；缺乏完整 README 或文档机翻严重的项目需保持警惕。
+        </p>
+      </div>
+
+      <div class="safety-rule-card">
+        <div class="safety-rule-header">
+          <span class="safety-rule-num">05</span>
+          <span class="safety-rule-title">检查许可证与 Issue 活跃度</span>
+        </div>
+        <p class="safety-rule-text">
+          确认仓库采用明确的开源许可证（如 GPL-3.0、MIT、Apache-2.0）。查阅 Issues 列表中用户反馈的 Bug 与安全隐患，审查维护团队对于漏洞响应的处置速度与专业程度。
+        </p>
+      </div>
+
+      <div class="safety-rule-card">
+        <div class="safety-rule-header">
+          <span class="safety-rule-num">06</span>
+          <span class="safety-rule-title">检查配置文件与敏感信息安全</span>
+        </div>
+        <p class="safety-rule-text">
+          坚决不在公开仓库或 Issue 中提交包含真实密码、API Token 或个人订阅链接的配置文件；运行前检查脚本是否含有静默向第三方上报数据的未经授权请求行为。
+        </p>
+      </div>
+    </div>
+
+    <!-- 重要安全声明警示框 -->
+    <div class="safety-warning-banner">
+      <div class="safety-warning-header">
+        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" /></svg>
+        <span>重要安全合规警示与责任声明</span>
+      </div>
+      <ul class="safety-warning-list">
+        <li><strong>关注度参考局限</strong>：Stars 数量、Commit 提交历史与 Issue 活跃度仅能作为项目活跃度的参考依据，<strong>绝不能作为项目绝对安全的保障</strong>；高关注度项目亦存在供应链投毒风险。</li>
+        <li><strong>校验和权威渠道</strong>：比对文件哈希时，必须以<strong>项目发布者官方权威渠道公布的校验和</strong>为准，切勿采信未经核实的第三方重打包源。</li>
+        <li><strong>杜绝绝对安全虚构</strong>：网络安全属于动态博弈过程，<strong>任何情况下均不存在所谓“绝对安全”</strong>。用户应根据自身设备环境，采取最小权限运行与定期数据备份策略。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 05. GitHub 五阶段学习路线 -->
+  <section class="guide-section-block">
+    <div class="guide-section-header">
+      <h2 class="guide-section-title">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 6.75V15m6-6v8.25m.503 3.498l4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.284a2.25 2.25 0 00-2.012 0L2.616 5.722c-.381.19-.622.58-.622 1.006v11.677c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0z" /></svg>
+        GitHub 实战进阶 · 五阶段学习路线
+      </h2>
+      <span class="guide-section-subtitle">从小白认知、检索筛选到安全运维的循序渐进路径</span>
+    </div>
+
+    <div class="learning-timeline-container">
+      <div class="learning-stage-card">
+        <div class="learning-stage-badge">
+          <div class="learning-stage-seq">STAGE 01</div>
+          <div class="learning-stage-name">基础认知</div>
+        </div>
+        <div class="learning-stage-content">
+          <h3 class="learning-stage-title">阶段一：认识 GitHub 与开源协作生态</h3>
+          <p class="learning-stage-desc">
+            理解 Git 版本控制概念，掌握 GitHub 仓库（Repository）、分支（Branch）、发布资产（Release）、问题追踪（Issue）与合并请求（Pull Request）的基础运作逻辑，建立开源协作概念。
+          </p>
+          <a href="/github-guide/readme/" class="learning-stage-action">查阅仓库与文档阅读指南 →</a>
+        </div>
+      </div>
+
+      <div class="learning-stage-card">
+        <div class="learning-stage-badge">
+          <div class="learning-stage-seq">STAGE 02</div>
+          <div class="learning-stage-name">精准检索</div>
+        </div>
+        <div class="learning-stage-content">
+          <h3 class="learning-stage-title">阶段二：精准检索与开源项目筛选</h3>
+          <p class="learning-stage-desc">
+            掌握 GitHub 搜索语法糖（如 <code>stars:>1000</code>、<code>pushed:>2026-01-01</code>、<code>language:Go</code>），学会在海量技术项目中准确筛选出处于活跃维护状态的高质量权威项目。
+          </p>
+          <a href="/github-guide/search/" class="learning-stage-action">掌握精准搜索高级语法 →</a>
+        </div>
+      </div>
+
+      <div class="learning-stage-card">
+        <div class="learning-stage-badge">
+          <div class="learning-stage-seq">STAGE 03</div>
+          <div class="learning-stage-name">安全核验</div>
+        </div>
+        <div class="learning-stage-content">
+          <h3 class="learning-stage-title">阶段三：项目来源核对与代码安全核验</h3>
+          <p class="learning-stage-desc">
+            学习辨别钓鱼与盗版项目，熟练运用哈希校验工具核对二进制完整性，审查 Commit 提交历史与开源许可证，避免引入供应链后门或恶意捆绑程序。
+          </p>
+          <a href="/github-guide/download/" class="learning-stage-action">执行安全下载与哈希比对流程 →</a>
+        </div>
+      </div>
+
+      <div class="learning-stage-card">
+        <div class="learning-stage-badge">
+          <div class="learning-stage-seq">STAGE 04</div>
+          <div class="learning-stage-name">工具实战</div>
+        </div>
+        <div class="learning-stage-content">
+          <h3 class="learning-stage-title">阶段四：网络工具与跨平台客户端实战</h3>
+          <p class="learning-stage-desc">
+            深入学习 Clash Verge Rev、Mihomo、sing-box 与 v2rayN 等客户端的配置导入、节点测速、分流规则编写与 TUN 虚拟网卡模式应用，构建高效透明的开发网络环境。
+          </p>
+          <a href="/articles/github-clash-ecosystem-projects-guide/" class="learning-stage-action">进入 Clash 生态工具专题实战 →</a>
+        </div>
+      </div>
+
+      <div class="learning-stage-card">
+        <div class="learning-stage-badge">
+          <div class="learning-stage-seq">STAGE 05</div>
+          <div class="learning-stage-name">长期运维</div>
+        </div>
+        <div class="learning-stage-content">
+          <h3 class="learning-stage-title">阶段五：网络链路诊断与长期版本维护</h3>
+          <p class="learning-stage-desc">
+            掌握本地 Docker 自建 subconverter 订阅安全转换技术，掌握 speedtest-go 与 mtr 网络诊断工具，建立定期备份与内核平滑升级机制，实现系统长期稳定运行。
+          </p>
+          <a href="/articles/github-subscription-converters-precautions/" class="learning-stage-action">学习自建订阅转换与防泄露方案 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06. GitHub 网络工具资源目录 (8大分类真实开源项目) -->
+  <section class="guide-section-block">
+    <div class="guide-section-header">
+      <h2 class="guide-section-title">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" /></svg>
+        GitHub 网络工具资源目录 · 8 大技术分类参考
+      </h2>
+      <span class="guide-section-subtitle">严选活跃维护、官方权威且具备完整开源协议的代表性项目</span>
+    </div>
+
+    <div class="tools-catalog-wrapper">
+      <table class="tools-catalog-table">
+        <thead>
+          <tr>
+            <th style="width: 16%;">技术分类</th>
+            <th style="width: 22%;">代表开源项目</th>
+            <th style="width: 34%;">核心功能与应用定位</th>
+            <th style="width: 14%;">开源许可证</th>
+            <th style="width: 14%;">核验状态</th>
+          </tr>
+        </thead>
+        <tbody>
+          {toolsCatalog.map(group => (
+            group.repos.map((repo, rIdx) => (
+              <tr>
+                {rIdx === 0 && (
+                  <td rowspan={group.repos.length} style="background: #fafaf8; font-weight: 700; color: var(--forest-green-dark); border-right: 1px solid var(--border-subtle);">
+                    {group.cat}
+                  </td>
+                )}
+                <td>
+                  <strong>{repo.name}</strong>
+                  <br />
+                  <a href={repo.url} target="_blank" rel="noopener noreferrer" style="font-size: 0.8rem; color: var(--text-muted); text-decoration: none;">
+                    {repo.repo} ↗
+                  </a>
+                </td>
+                <td style="line-height: 1.6;">{repo.desc}</td>
+                <td>
+                  <span style="font-family: var(--font-mono, monospace); font-size: 0.8rem; background: rgba(0,0,0,0.04); padding: 0.15rem 0.4rem; border-radius: 3px;">
+                    {repo.license}
+                  </span>
+                </td>
+                <td>
+                  <span style="color: var(--forest-green); font-weight: 600; font-size: 0.85rem; display: inline-flex; align-items: center; gap: 0.2rem;">
+                    ✓ {repo.status}
+                  </span>
+                </td>
+              </tr>
+            ))
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 07. 重点机场品牌推荐模块 (12家指定顺序) -->
+  <section class="guide-section-block">
+    <div class="guide-section-header">
+      <h2 class="guide-section-title">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" /></svg>
+        重点已核验机场品牌推荐
+      </h2>
+      <span class="guide-section-subtitle">基于真实价格与历史档案复核，严格按指定序号排列</span>
+    </div>
+
+    <div class="brand-rec-grid">
+      {brandRecommendations.map(brand => (
+        <article class="brand-rec-card">
+          <div class="brand-rec-top">
+            <span class="brand-rec-order">NO.{brand.orderStr}</span>
+            <span class="brand-rec-badge" title="该品牌已核实价格与档案记录">
+              <svg width="14" height="14" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 1.944A11.954 11.954 0 012.166 5C2.056 5.649 2 6.319 2 7c0 5.225 3.34 9.67 8 11.317C14.66 16.67 18 12.225 18 7c0-.682-.057-1.35-.166-2.001A11.954 11.954 0 0110 1.944zM11 14a1 1 0 11-2 0 1 1 0 012 0zm0-7a1 1 0 10-2 0v3a1 1 0 102 0V7z" clip-rule="evenodd" /></svg>
+              已核验
+            </span>
+          </div>
+
+          <h3 class="brand-rec-title">
+            <a href={`/airport-resources/brands/${brand.slug}/`}>{brand.name}</a>
+          </h3>
+
+          <p class="brand-rec-intro">{brand.oneLineIntro}</p>
+
+          <div class="brand-rec-price-box">
+            <div class="brand-rec-price-main">
+              <span class="brand-rec-price-label">最低年付折月</span>
+              <span class="brand-rec-price-val tnum">¥{brand.perMonth}<span style="font-size: 0.75rem; font-weight: 400; color: var(--text-muted);">/月</span></span>
+            </div>
+            <div class="brand-rec-price-sub">
+              <span>年付总计：{brand.yearlyTotal}</span>
+              <span>月付起：{brand.minMonthly}</span>
+            </div>
+          </div>
+
+          <div class="brand-rec-actions">
+            <a href={`/airport-resources/brands/${brand.slug}/`} class="brand-rec-btn-outline">
+              查看档案
+            </a>
+            <a href={brand.affiliateUrl} target="_blank" rel="noopener noreferrer nofollow" class="brand-rec-btn-primary">
+              官方购买
+            </a>
+          </div>
+        </article>
+      ))}
+    </div>
+
+    <!-- 商业独立性披露声明 -->
+    <div class="brand-independence-note">
+      <strong>商业独立性与风险披露</strong>：商业机场服务与 GitHub 开源项目属于完全独立的运行主体。本站提供客观资料整理与核验记录，不承担第三方服务运营责任。用户应遵守当地法律法规，结合自身网络环境理性选购。
+    </div>
+  </section>
+
+  <!-- 08. 相关技术文章推荐 (8篇深度专栏) -->
+  <section class="guide-section-block">
+    <div class="guide-section-header">
+      <h2 class="guide-section-title">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>
+        相关技术文章精选
+      </h2>
+      <span class="guide-section-subtitle">深度技术评测、工具配置与安全排查实录</span>
+    </div>
+
+    <div class="articles-rec-grid">
+      {featuredArticles.map(art => (
+        <article class="article-rec-card">
+          <span class="article-rec-cat">{art.cat}</span>
+          <h3 class="article-rec-title">
+            <a href={art.url}>{art.title}</a>
+          </h3>
+          <a href={art.url} class="article-rec-link">
+            阅读全文
+            <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+          </a>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <!-- 09. FAQ 常见问题模块 (10大专业解答) -->
+  <section class="guide-section-block">
+    <div class="guide-section-header">
+      <h2 class="guide-section-title">
+        <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z" /></svg>
+        FAQ 常见问题与技术答疑
+      </h2>
+      <span class="guide-section-subtitle">解答 GitHub 开源软件使用、杀毒报毒与网络安全核心疑难</span>
+    </div>
+
+    <div class="faq-list-container">
+      {faqList.map(item => (
+        <div class="faq-card-item">
+          <div class="faq-question-title">
+            <span class="faq-q-badge">Q:</span>
+            <span>{item.q}</span>
+          </div>
+          <p class="faq-answer-text">{item.a}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Schema.org FAQPage Structured Data -->
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+</AlmanacLayout>

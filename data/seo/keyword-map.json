@@ -1,0 +1,3202 @@
+[
+  {
+    "id": "001",
+    "keyword": "GitHub机场推荐",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P0 (核心聚焦)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub机场推荐下载",
+      "GitHub机场推荐教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "002",
+    "keyword": "GitHub机场推荐2027",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P0 (核心聚焦)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub机场推荐2027下载",
+      "GitHub机场推荐2027教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "003",
+    "keyword": "GitHub免费机场",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P0 (核心聚焦)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub免费机场下载",
+      "GitHub免费机场教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "004",
+    "keyword": "GitHub稳定机场推荐",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P0 (核心聚焦)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub稳定机场推荐下载",
+      "GitHub稳定机场推荐教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "005",
+    "keyword": "GitHub机场测速",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P0 (核心聚焦)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub机场测速下载",
+      "GitHub机场测速教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "006",
+    "keyword": "GitHub机场订阅",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P1 (重点覆盖)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub机场订阅下载",
+      "GitHub机场订阅教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "007",
+    "keyword": "GitHub节点订阅",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P1 (重点覆盖)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub节点订阅下载",
+      "GitHub节点订阅教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "008",
+    "keyword": "GitHub机场配置",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P1 (重点覆盖)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub机场配置下载",
+      "GitHub机场配置教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "009",
+    "keyword": "GitHub机场评测",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P1 (重点覆盖)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub机场评测下载",
+      "GitHub机场评测教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "010",
+    "keyword": "GitHub白嫖节点",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P1 (重点覆盖)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub白嫖节点下载",
+      "GitHub白嫖节点教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "011",
+    "keyword": "GitHub免费节点池",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P1 (重点覆盖)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub免费节点池下载",
+      "GitHub免费节点池教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "012",
+    "keyword": "GitHub机场导航",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P1 (重点覆盖)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub机场导航下载",
+      "GitHub机场导航教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "013",
+    "keyword": "GitHub科学上网项目",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P1 (重点覆盖)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub科学上网项目下载",
+      "GitHub科学上网项目教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "014",
+    "keyword": "GitHub翻墙工具",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P1 (重点覆盖)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub翻墙工具下载",
+      "GitHub翻墙工具教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "015",
+    "keyword": "GitHub代理项目大全",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P1 (重点覆盖)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub代理项目大全下载",
+      "GitHub代理项目大全教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "016",
+    "keyword": "GitHub机场汇总",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P1 (重点覆盖)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub机场汇总下载",
+      "GitHub机场汇总教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "017",
+    "keyword": "GitHub精选机场",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P1 (重点覆盖)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub精选机场下载",
+      "GitHub精选机场教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "018",
+    "keyword": "GitHub性价比机场",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P1 (重点覆盖)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub性价比机场下载",
+      "GitHub性价比机场教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "019",
+    "keyword": "GitHub高端专线机场",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub高端专线机场下载",
+      "GitHub高端专线机场教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "020",
+    "keyword": "GitHub游戏加速机场",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub游戏加速机场下载",
+      "GitHub游戏加速机场教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "021",
+    "keyword": "GitHub流媒体机场",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub流媒体机场下载",
+      "GitHub流媒体机场教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "022",
+    "keyword": "GitHub 4K秒开机场",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub 4K秒开机场下载",
+      "GitHub 4K秒开机场教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "023",
+    "keyword": "GitHub IPLC专线机场",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub IPLC专线机场下载",
+      "GitHub IPLC专线机场教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "024",
+    "keyword": "GitHub IEPL机场推荐",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub IEPL机场推荐下载",
+      "GitHub IEPL机场推荐教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "025",
+    "keyword": "GitHub BGP中转机场",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub BGP中转机场下载",
+      "GitHub BGP中转机场教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "026",
+    "keyword": "GitHub机场合集",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub机场合集下载",
+      "GitHub机场合集教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "027",
+    "keyword": "GitHub机场节点每日更新",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub机场节点每日更新下载",
+      "GitHub机场节点每日更新教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "028",
+    "keyword": "GitHub机场优惠码",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub机场优惠码下载",
+      "GitHub机场优惠码教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "029",
+    "keyword": "GitHub便宜机场推荐",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub便宜机场推荐下载",
+      "GitHub便宜机场推荐教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "030",
+    "keyword": "GitHub免流项目",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub免流项目下载",
+      "GitHub免流项目教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "031",
+    "keyword": "GitHub跨平台机场客户端",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub跨平台机场客户端下载",
+      "GitHub跨平台机场客户端教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "032",
+    "keyword": "GitHub路由器机场插件",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub路由器机场插件下载",
+      "GitHub路由器机场插件教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "033",
+    "keyword": "GitHub软路由机场配置",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub软路由机场配置下载",
+      "GitHub软路由机场配置教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "034",
+    "keyword": "GitHub Docker机场工具",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub Docker机场工具下载",
+      "GitHub Docker机场工具教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "035",
+    "keyword": "GitHub机场知识库",
+    "group": "GitHub 机场核心关键词",
+    "priority": "P2 (长尾扩展)",
+    "intent": "信息搜寻/资源获取",
+    "mainKeyword": "GitHub机场推荐",
+    "secondaryKeywords": [
+      "GitHub机场知识库下载",
+      "GitHub机场知识库教程"
+    ],
+    "targetUrl": "/airport-resources/",
+    "pageType": "栏目/聚合页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "036",
+    "keyword": "GitHub开源项目推荐",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P0 (核心聚焦)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub开源项目推荐下载",
+      "GitHub开源项目推荐教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "037",
+    "keyword": "GitHub仓库推荐",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P0 (核心聚焦)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub仓库推荐下载",
+      "GitHub仓库推荐教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "038",
+    "keyword": "GitHub热门开源项目",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P0 (核心聚焦)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub热门开源项目下载",
+      "GitHub热门开源项目教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "039",
+    "keyword": "GitHub中文项目排行榜",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P0 (核心聚焦)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub中文项目排行榜下载",
+      "GitHub中文项目排行榜教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "040",
+    "keyword": "GitHub优质仓库导航",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P0 (核心聚焦)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub优质仓库导航下载",
+      "GitHub优质仓库导航教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "041",
+    "keyword": "GitHub网络开源项目",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P1 (重点覆盖)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub网络开源项目下载",
+      "GitHub网络开源项目教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "042",
+    "keyword": "GitHub精选项目目录",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P1 (重点覆盖)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub精选项目目录下载",
+      "GitHub精选项目目录教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "043",
+    "keyword": "GitHub仓库排行榜2027",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P1 (重点覆盖)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub仓库排行榜2027下载",
+      "GitHub仓库排行榜2027教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "044",
+    "keyword": "GitHub高星项目精选",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P1 (重点覆盖)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub高星项目精选下载",
+      "GitHub高星项目精选教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "045",
+    "keyword": "GitHub开发者必看项目",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P1 (重点覆盖)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub开发者必看项目下载",
+      "GitHub开发者必看项目教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "046",
+    "keyword": "GitHub工具类开源项目",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P1 (重点覆盖)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub工具类开源项目下载",
+      "GitHub工具类开源项目教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "047",
+    "keyword": "GitHub每日精选仓库",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P1 (重点覆盖)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub每日精选仓库下载",
+      "GitHub每日精选仓库教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "048",
+    "keyword": "GitHub趋势榜项目",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P1 (重点覆盖)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub趋势榜项目下载",
+      "GitHub趋势榜项目教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "049",
+    "keyword": "GitHub开源网络工具",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P1 (重点覆盖)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub开源网络工具下载",
+      "GitHub开源网络工具教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "050",
+    "keyword": "GitHub开源代理协议",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P1 (重点覆盖)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub开源代理协议下载",
+      "GitHub开源代理协议教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "051",
+    "keyword": "GitHub自建节点项目",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P1 (重点覆盖)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub自建节点项目下载",
+      "GitHub自建节点项目教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "052",
+    "keyword": "GitHub服务器测速脚本",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P1 (重点覆盖)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub服务器测速脚本下载",
+      "GitHub服务器测速脚本教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "053",
+    "keyword": "GitHub开源防火墙规则",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P1 (重点覆盖)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub开源防火墙规则下载",
+      "GitHub开源防火墙规则教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "054",
+    "keyword": "GitHub DNS分流项目",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub DNS分流项目下载",
+      "GitHub DNS分流项目教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "055",
+    "keyword": "GitHub开源网关工具",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub开源网关工具下载",
+      "GitHub开源网关工具教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "056",
+    "keyword": "GitHub内网穿透项目",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub内网穿透项目下载",
+      "GitHub内网穿透项目教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "057",
+    "keyword": "GitHub开源VPN服务器",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub开源VPN服务器下载",
+      "GitHub开源VPN服务器教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "058",
+    "keyword": "GitHub开源代理服务端",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub开源代理服务端下载",
+      "GitHub开源代理服务端教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "059",
+    "keyword": "GitHub网络加速项目",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub网络加速项目下载",
+      "GitHub网络加速项目教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "060",
+    "keyword": "GitHub开源路由系统",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub开源路由系统下载",
+      "GitHub开源路由系统教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "061",
+    "keyword": "GitHub OpenWrt固件项目",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub OpenWrt固件项目下载",
+      "GitHub OpenWrt固件项目教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "062",
+    "keyword": "GitHub网络安全开源工具",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub网络安全开源工具下载",
+      "GitHub网络安全开源工具教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "063",
+    "keyword": "GitHub开源蜜罐系统",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub开源蜜罐系统下载",
+      "GitHub开源蜜罐系统教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "064",
+    "keyword": "GitHub开源流量分析",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub开源流量分析下载",
+      "GitHub开源流量分析教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "065",
+    "keyword": "GitHub包管理开源工具",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub包管理开源工具下载",
+      "GitHub包管理开源工具教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "066",
+    "keyword": "GitHub自动化部署脚本",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub自动化部署脚本下载",
+      "GitHub自动化部署脚本教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "067",
+    "keyword": "GitHub容器化网络项目",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub容器化网络项目下载",
+      "GitHub容器化网络项目教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "068",
+    "keyword": "GitHub开源反向代理",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub开源反向代理下载",
+      "GitHub开源反向代理教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "069",
+    "keyword": "GitHub边缘计算项目",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub边缘计算项目下载",
+      "GitHub边缘计算项目教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "070",
+    "keyword": "GitHub开源协议栈",
+    "group": "GitHub 仓库与开源项目",
+    "priority": "P2 (长尾扩展)",
+    "intent": "技术探索/仓库发现",
+    "mainKeyword": "GitHub开源项目推荐",
+    "secondaryKeywords": [
+      "GitHub开源协议栈下载",
+      "GitHub开源协议栈教程"
+    ],
+    "targetUrl": "/repositories/",
+    "pageType": "档案馆/列表页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "071",
+    "keyword": "GitHub Clash项目",
+    "group": "Clash、订阅及配置",
+    "priority": "P0 (核心聚焦)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash项目下载",
+      "GitHub Clash项目教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "072",
+    "keyword": "GitHub Clash.Meta",
+    "group": "Clash、订阅及配置",
+    "priority": "P0 (核心聚焦)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash.Meta下载",
+      "GitHub Clash.Meta教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "073",
+    "keyword": "GitHub mihomo项目",
+    "group": "Clash、订阅及配置",
+    "priority": "P0 (核心聚焦)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub mihomo项目下载",
+      "GitHub mihomo项目教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "074",
+    "keyword": "GitHub Clash客户端推荐",
+    "group": "Clash、订阅及配置",
+    "priority": "P0 (核心聚焦)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash客户端推荐下载",
+      "GitHub Clash客户端推荐教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "075",
+    "keyword": "GitHub Clash Verge Rev",
+    "group": "Clash、订阅及配置",
+    "priority": "P0 (核心聚焦)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash Verge Rev下载",
+      "GitHub Clash Verge Rev教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "076",
+    "keyword": "GitHub FlClash客户端",
+    "group": "Clash、订阅及配置",
+    "priority": "P1 (重点覆盖)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub FlClash客户端下载",
+      "GitHub FlClash客户端教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "077",
+    "keyword": "GitHub OpenClash插件",
+    "group": "Clash、订阅及配置",
+    "priority": "P1 (重点覆盖)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub OpenClash插件下载",
+      "GitHub OpenClash插件教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "078",
+    "keyword": "GitHub ShellCrash工具",
+    "group": "Clash、订阅及配置",
+    "priority": "P1 (重点覆盖)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub ShellCrash工具下载",
+      "GitHub ShellCrash工具教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "079",
+    "keyword": "GitHub Clash订阅转换",
+    "group": "Clash、订阅及配置",
+    "priority": "P1 (重点覆盖)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash订阅转换下载",
+      "GitHub Clash订阅转换教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "080",
+    "keyword": "GitHub subconverter项目",
+    "group": "Clash、订阅及配置",
+    "priority": "P1 (重点覆盖)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub subconverter项目下载",
+      "GitHub subconverter项目教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "081",
+    "keyword": "GitHub sub-web前端",
+    "group": "Clash、订阅及配置",
+    "priority": "P1 (重点覆盖)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub sub-web前端下载",
+      "GitHub sub-web前端教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "082",
+    "keyword": "GitHub Clash规则集",
+    "group": "Clash、订阅及配置",
+    "priority": "P1 (重点覆盖)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash规则集下载",
+      "GitHub Clash规则集教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "083",
+    "keyword": "GitHub Loyalsoldier规则",
+    "group": "Clash、订阅及配置",
+    "priority": "P1 (重点覆盖)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Loyalsoldier规则下载",
+      "GitHub Loyalsoldier规则教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "084",
+    "keyword": "GitHub ACL4SSR规则",
+    "group": "Clash、订阅及配置",
+    "priority": "P1 (重点覆盖)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub ACL4SSR规则下载",
+      "GitHub ACL4SSR规则教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "085",
+    "keyword": "GitHub Clash分流配置",
+    "group": "Clash、订阅及配置",
+    "priority": "P1 (重点覆盖)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash分流配置下载",
+      "GitHub Clash分流配置教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "086",
+    "keyword": "GitHub Clash配置文件下载",
+    "group": "Clash、订阅及配置",
+    "priority": "P1 (重点覆盖)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash配置文件下载下载",
+      "GitHub Clash配置文件下载教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "087",
+    "keyword": "GitHub Clash TUN模式设置",
+    "group": "Clash、订阅及配置",
+    "priority": "P1 (重点覆盖)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash TUN模式设置下载",
+      "GitHub Clash TUN模式设置教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "088",
+    "keyword": "GitHub Clash节点导入教程",
+    "group": "Clash、订阅及配置",
+    "priority": "P1 (重点覆盖)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash节点导入教程下载",
+      "GitHub Clash节点导入教程教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "089",
+    "keyword": "GitHub Clash更新订阅失败",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash更新订阅失败下载",
+      "GitHub Clash更新订阅失败教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "090",
+    "keyword": "GitHub Clash Meta内核下载",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash Meta内核下载下载",
+      "GitHub Clash Meta内核下载教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "091",
+    "keyword": "GitHub Clash Verge汉化教程",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash Verge汉化教程下载",
+      "GitHub Clash Verge汉化教程教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "092",
+    "keyword": "GitHub Clash自动测速脚本",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash自动测速脚本下载",
+      "GitHub Clash自动测速脚本教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "093",
+    "keyword": "GitHub Clash多订阅合并",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash多订阅合并下载",
+      "GitHub Clash多订阅合并教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "094",
+    "keyword": "GitHub Clash去广告规则",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash去广告规则下载",
+      "GitHub Clash去广告规则教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "095",
+    "keyword": "GitHub Clash流媒体分流",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash流媒体分流下载",
+      "GitHub Clash流媒体分流教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "096",
+    "keyword": "GitHub Clash游戏规则配置",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash游戏规则配置下载",
+      "GitHub Clash游戏规则配置教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "097",
+    "keyword": "GitHub Clash局域网共享代理",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash局域网共享代理下载",
+      "GitHub Clash局域网共享代理教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "098",
+    "keyword": "GitHub Clash混合配置教程",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash混合配置教程下载",
+      "GitHub Clash混合配置教程教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "099",
+    "keyword": "GitHub Clash覆写脚本",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash覆写脚本下载",
+      "GitHub Clash覆写脚本教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "100",
+    "keyword": "GitHub Clash Meta外部控制面板",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash Meta外部控制面板下载",
+      "GitHub Clash Meta外部控制面板教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "101",
+    "keyword": "GitHub metacubexd面板",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub metacubexd面板下载",
+      "GitHub metacubexd面板教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "102",
+    "keyword": "GitHub Yacd控制面板",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Yacd控制面板下载",
+      "GitHub Yacd控制面板教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "103",
+    "keyword": "GitHub Clash Meta规则集格式",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash Meta规则集格式下载",
+      "GitHub Clash Meta规则集格式教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "104",
+    "keyword": "GitHub Clash节点故障排查",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash节点故障排查下载",
+      "GitHub Clash节点故障排查教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "105",
+    "keyword": "GitHub Clash桌面客户端对比",
+    "group": "Clash、订阅及配置",
+    "priority": "P2 (长尾扩展)",
+    "intent": "配置实操/工具获取",
+    "mainKeyword": "GitHub Clash项目",
+    "secondaryKeywords": [
+      "GitHub Clash桌面客户端对比下载",
+      "GitHub Clash桌面客户端对比教程"
+    ],
+    "targetUrl": "/open-source-tools/proxy/",
+    "pageType": "文章/工具导航",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "106",
+    "keyword": "GitHub VPN开源项目",
+    "group": "VPN、代理与网络协议",
+    "priority": "P0 (核心聚焦)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub VPN开源项目下载",
+      "GitHub VPN开源项目教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "107",
+    "keyword": "GitHub WireGuard开源项目",
+    "group": "VPN、代理与网络协议",
+    "priority": "P0 (核心聚焦)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub WireGuard开源项目下载",
+      "GitHub WireGuard开源项目教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "108",
+    "keyword": "GitHub WireGuard-Go",
+    "group": "VPN、代理与网络协议",
+    "priority": "P0 (核心聚焦)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub WireGuard-Go下载",
+      "GitHub WireGuard-Go教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "109",
+    "keyword": "GitHub wg-easy面板",
+    "group": "VPN、代理与网络协议",
+    "priority": "P0 (核心聚焦)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub wg-easy面板下载",
+      "GitHub wg-easy面板教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "110",
+    "keyword": "GitHub WireGuard配置生成",
+    "group": "VPN、代理与网络协议",
+    "priority": "P0 (核心聚焦)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub WireGuard配置生成下载",
+      "GitHub WireGuard配置生成教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "111",
+    "keyword": "GitHub Tailscale开源客户端",
+    "group": "VPN、代理与网络协议",
+    "priority": "P1 (重点覆盖)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub Tailscale开源客户端下载",
+      "GitHub Tailscale开源客户端教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "112",
+    "keyword": "GitHub Headscale自托管",
+    "group": "VPN、代理与网络协议",
+    "priority": "P1 (重点覆盖)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub Headscale自托管下载",
+      "GitHub Headscale自托管教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "113",
+    "keyword": "GitHub NetBird组网工具",
+    "group": "VPN、代理与网络协议",
+    "priority": "P1 (重点覆盖)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub NetBird组网工具下载",
+      "GitHub NetBird组网工具教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "114",
+    "keyword": "GitHub Nebula覆盖网络",
+    "group": "VPN、代理与网络协议",
+    "priority": "P1 (重点覆盖)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub Nebula覆盖网络下载",
+      "GitHub Nebula覆盖网络教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "115",
+    "keyword": "GitHub ZeroTier项目",
+    "group": "VPN、代理与网络协议",
+    "priority": "P1 (重点覆盖)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub ZeroTier项目下载",
+      "GitHub ZeroTier项目教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "116",
+    "keyword": "GitHub Shadowsocks-rust",
+    "group": "VPN、代理与网络协议",
+    "priority": "P1 (重点覆盖)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub Shadowsocks-rust下载",
+      "GitHub Shadowsocks-rust教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "117",
+    "keyword": "GitHub Shadowsocks-libev",
+    "group": "VPN、代理与网络协议",
+    "priority": "P1 (重点覆盖)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub Shadowsocks-libev下载",
+      "GitHub Shadowsocks-libev教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "118",
+    "keyword": "GitHub Shadowsocks客户端",
+    "group": "VPN、代理与网络协议",
+    "priority": "P1 (重点覆盖)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub Shadowsocks客户端下载",
+      "GitHub Shadowsocks客户端教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "119",
+    "keyword": "GitHub Xray-core项目",
+    "group": "VPN、代理与网络协议",
+    "priority": "P1 (重点覆盖)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub Xray-core项目下载",
+      "GitHub Xray-core项目教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "120",
+    "keyword": "GitHub Xray协议",
+    "group": "VPN、代理与网络协议",
+    "priority": "P1 (重点覆盖)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub Xray协议下载",
+      "GitHub Xray协议教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "121",
+    "keyword": "GitHub VLESS协议配置",
+    "group": "VPN、代理与网络协议",
+    "priority": "P1 (重点覆盖)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub VLESS协议配置下载",
+      "GitHub VLESS协议配置教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "122",
+    "keyword": "GitHub REALITY伪装协议",
+    "group": "VPN、代理与网络协议",
+    "priority": "P1 (重点覆盖)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub REALITY伪装协议下载",
+      "GitHub REALITY伪装协议教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "123",
+    "keyword": "GitHub XTLS核心技术",
+    "group": "VPN、代理与网络协议",
+    "priority": "P1 (重点覆盖)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub XTLS核心技术下载",
+      "GitHub XTLS核心技术教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "124",
+    "keyword": "GitHub v2ray-core项目",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub v2ray-core项目下载",
+      "GitHub v2ray-core项目教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "125",
+    "keyword": "GitHub VMess协议教程",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub VMess协议教程下载",
+      "GitHub VMess协议教程教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "126",
+    "keyword": "GitHub Trojan协议",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub Trojan协议下载",
+      "GitHub Trojan协议教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "127",
+    "keyword": "GitHub trojan-go项目",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub trojan-go项目下载",
+      "GitHub trojan-go项目教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "128",
+    "keyword": "GitHub Hysteria协议",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub Hysteria协议下载",
+      "GitHub Hysteria协议教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "129",
+    "keyword": "GitHub Hysteria2核心",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub Hysteria2核心下载",
+      "GitHub Hysteria2核心教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "130",
+    "keyword": "GitHub TUIC协议项目",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub TUIC协议项目下载",
+      "GitHub TUIC协议项目教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "131",
+    "keyword": "GitHub sing-box项目",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub sing-box项目下载",
+      "GitHub sing-box项目教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "132",
+    "keyword": "GitHub sing-box官方客户端",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub sing-box官方客户端下载",
+      "GitHub sing-box官方客户端教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "133",
+    "keyword": "GitHub sing-box配置指南",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub sing-box配置指南下载",
+      "GitHub sing-box配置指南教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "134",
+    "keyword": "GitHub sing-geosite规则",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub sing-geosite规则下载",
+      "GitHub sing-geosite规则教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "135",
+    "keyword": "GitHub NekoBox安卓版",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub NekoBox安卓版下载",
+      "GitHub NekoBox安卓版教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "136",
+    "keyword": "GitHub Hiddify多平台客户端",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub Hiddify多平台客户端下载",
+      "GitHub Hiddify多平台客户端教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "137",
+    "keyword": "GitHub OpenVPN官方源码",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub OpenVPN官方源码下载",
+      "GitHub OpenVPN官方源码教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "138",
+    "keyword": "GitHub IPsec VPN搭建脚本",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub IPsec VPN搭建脚本下载",
+      "GitHub IPsec VPN搭建脚本教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "139",
+    "keyword": "GitHub SOCKS5代理项目",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub SOCKS5代理项目下载",
+      "GitHub SOCKS5代理项目教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "140",
+    "keyword": "GitHub HTTP代理服务器源码",
+    "group": "VPN、代理与网络协议",
+    "priority": "P2 (长尾扩展)",
+    "intent": "协议学习/自建方案",
+    "mainKeyword": "GitHub VPN开源项目",
+    "secondaryKeywords": [
+      "GitHub HTTP代理服务器源码下载",
+      "GitHub HTTP代理服务器源码教程"
+    ],
+    "targetUrl": "/open-source-tools/vpn/",
+    "pageType": "文章/专栏页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "141",
+    "keyword": "GitHub网络测速工具",
+    "group": "网络测速及诊断",
+    "priority": "P0 (核心聚焦)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub网络测速工具下载",
+      "GitHub网络测速工具教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "142",
+    "keyword": "GitHub开源测速项目",
+    "group": "网络测速及诊断",
+    "priority": "P0 (核心聚焦)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub开源测速项目下载",
+      "GitHub开源测速项目教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "143",
+    "keyword": "GitHub Librespeed测速",
+    "group": "网络测速及诊断",
+    "priority": "P0 (核心聚焦)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub Librespeed测速下载",
+      "GitHub Librespeed测速教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "144",
+    "keyword": "GitHub OpenSpeedTest",
+    "group": "网络测速及诊断",
+    "priority": "P0 (核心聚焦)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub OpenSpeedTest下载",
+      "GitHub OpenSpeedTest教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "145",
+    "keyword": "GitHub speedtest-cli",
+    "group": "网络测速及诊断",
+    "priority": "P0 (核心聚焦)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub speedtest-cli下载",
+      "GitHub speedtest-cli教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "146",
+    "keyword": "GitHub iperf3吞吐量测试",
+    "group": "网络测速及诊断",
+    "priority": "P1 (重点覆盖)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub iperf3吞吐量测试下载",
+      "GitHub iperf3吞吐量测试教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "147",
+    "keyword": "GitHub speedtest-go",
+    "group": "网络测速及诊断",
+    "priority": "P1 (重点覆盖)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub speedtest-go下载",
+      "GitHub speedtest-go教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "148",
+    "keyword": "GitHub Clash节点批量测速",
+    "group": "网络测速及诊断",
+    "priority": "P1 (重点覆盖)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub Clash节点批量测速下载",
+      "GitHub Clash节点批量测速教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "149",
+    "keyword": "GitHub LiteSpeedTest工具",
+    "group": "网络测速及诊断",
+    "priority": "P1 (重点覆盖)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub LiteSpeedTest工具下载",
+      "GitHub LiteSpeedTest工具教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "150",
+    "keyword": "GitHub网络诊断工具",
+    "group": "网络测速及诊断",
+    "priority": "P1 (重点覆盖)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub网络诊断工具下载",
+      "GitHub网络诊断工具教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "151",
+    "keyword": "GitHub mtr路由追踪",
+    "group": "网络测速及诊断",
+    "priority": "P1 (重点覆盖)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub mtr路由追踪下载",
+      "GitHub mtr路由追踪教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "152",
+    "keyword": "GitHub NextTrace开源版",
+    "group": "网络测速及诊断",
+    "priority": "P1 (重点覆盖)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub NextTrace开源版下载",
+      "GitHub NextTrace开源版教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "153",
+    "keyword": "GitHub回程路由测试脚本",
+    "group": "网络测速及诊断",
+    "priority": "P1 (重点覆盖)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub回程路由测试脚本下载",
+      "GitHub回程路由测试脚本教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "154",
+    "keyword": "GitHub流媒体解锁检测脚本",
+    "group": "网络测速及诊断",
+    "priority": "P1 (重点覆盖)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub流媒体解锁检测脚本下载",
+      "GitHub流媒体解锁检测脚本教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "155",
+    "keyword": "GitHub Nmap扫描工具",
+    "group": "网络测速及诊断",
+    "priority": "P1 (重点覆盖)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub Nmap扫描工具下载",
+      "GitHub Nmap扫描工具教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "156",
+    "keyword": "GitHub Uptime Kuma监控",
+    "group": "网络测速及诊断",
+    "priority": "P1 (重点覆盖)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub Uptime Kuma监控下载",
+      "GitHub Uptime Kuma监控教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "157",
+    "keyword": "GitHub Gatus健康检查",
+    "group": "网络测速及诊断",
+    "priority": "P1 (重点覆盖)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub Gatus健康检查下载",
+      "GitHub Gatus健康检查教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "158",
+    "keyword": "GitHub哪吒监控面板",
+    "group": "网络测速及诊断",
+    "priority": "P1 (重点覆盖)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub哪吒监控面板下载",
+      "GitHub哪吒监控面板教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "159",
+    "keyword": "GitHub ServerStatus云探针",
+    "group": "网络测速及诊断",
+    "priority": "P2 (长尾扩展)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub ServerStatus云探针下载",
+      "GitHub ServerStatus云探针教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "160",
+    "keyword": "GitHub Netdata性能监控",
+    "group": "网络测速及诊断",
+    "priority": "P2 (长尾扩展)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub Netdata性能监控下载",
+      "GitHub Netdata性能监控教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "161",
+    "keyword": "GitHub SmokePing网络监控",
+    "group": "网络测速及诊断",
+    "priority": "P2 (长尾扩展)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub SmokePing网络监控下载",
+      "GitHub SmokePing网络监控教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "162",
+    "keyword": "GitHub Prometheus黑盒探测",
+    "group": "网络测速及诊断",
+    "priority": "P2 (长尾扩展)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub Prometheus黑盒探测下载",
+      "GitHub Prometheus黑盒探测教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "163",
+    "keyword": "GitHub网络丢包测试工具",
+    "group": "网络测速及诊断",
+    "priority": "P2 (长尾扩展)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub网络丢包测试工具下载",
+      "GitHub网络丢包测试工具教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "164",
+    "keyword": "GitHub延迟抖动分析",
+    "group": "网络测速及诊断",
+    "priority": "P2 (长尾扩展)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub延迟抖动分析下载",
+      "GitHub延迟抖动分析教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "165",
+    "keyword": "GitHub节点可用率监控",
+    "group": "网络测速及诊断",
+    "priority": "P2 (长尾扩展)",
+    "intent": "性能排查/状态监控",
+    "mainKeyword": "GitHub网络测速工具",
+    "secondaryKeywords": [
+      "GitHub节点可用率监控下载",
+      "GitHub节点可用率监控教程"
+    ],
+    "targetUrl": "/open-source-tools/speed-test/",
+    "pageType": "工具页/对比表",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "166",
+    "keyword": "GitHub Windows代理客户端",
+    "group": "设备与客户端",
+    "priority": "P0 (核心聚焦)",
+    "intent": "客户端下载/系统适配",
+    "mainKeyword": "GitHub Windows代理客户端",
+    "secondaryKeywords": [
+      "GitHub Windows代理客户端下载",
+      "GitHub Windows代理客户端教程"
+    ],
+    "targetUrl": "/clients/",
+    "pageType": "客户端导航页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "167",
+    "keyword": "GitHub macOS网络代理工具",
+    "group": "设备与客户端",
+    "priority": "P0 (核心聚焦)",
+    "intent": "客户端下载/系统适配",
+    "mainKeyword": "GitHub Windows代理客户端",
+    "secondaryKeywords": [
+      "GitHub macOS网络代理工具下载",
+      "GitHub macOS网络代理工具教程"
+    ],
+    "targetUrl": "/clients/",
+    "pageType": "客户端导航页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "168",
+    "keyword": "GitHub Android科学上网客户端",
+    "group": "设备与客户端",
+    "priority": "P0 (核心聚焦)",
+    "intent": "客户端下载/系统适配",
+    "mainKeyword": "GitHub Windows代理客户端",
+    "secondaryKeywords": [
+      "GitHub Android科学上网客户端下载",
+      "GitHub Android科学上网客户端教程"
+    ],
+    "targetUrl": "/clients/",
+    "pageType": "客户端导航页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "169",
+    "keyword": "GitHub iOS代理应用源码",
+    "group": "设备与客户端",
+    "priority": "P0 (核心聚焦)",
+    "intent": "客户端下载/系统适配",
+    "mainKeyword": "GitHub Windows代理客户端",
+    "secondaryKeywords": [
+      "GitHub iOS代理应用源码下载",
+      "GitHub iOS代理应用源码教程"
+    ],
+    "targetUrl": "/clients/",
+    "pageType": "客户端导航页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "170",
+    "keyword": "GitHub Linux代理客户端",
+    "group": "设备与客户端",
+    "priority": "P0 (核心聚焦)",
+    "intent": "客户端下载/系统适配",
+    "mainKeyword": "GitHub Windows代理客户端",
+    "secondaryKeywords": [
+      "GitHub Linux代理客户端下载",
+      "GitHub Linux代理客户端教程"
+    ],
+    "targetUrl": "/clients/",
+    "pageType": "客户端导航页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "171",
+    "keyword": "GitHub OpenWrt网络插件",
+    "group": "设备与客户端",
+    "priority": "P1 (重点覆盖)",
+    "intent": "客户端下载/系统适配",
+    "mainKeyword": "GitHub Windows代理客户端",
+    "secondaryKeywords": [
+      "GitHub OpenWrt网络插件下载",
+      "GitHub OpenWrt网络插件教程"
+    ],
+    "targetUrl": "/clients/",
+    "pageType": "客户端导航页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "172",
+    "keyword": "GitHub v2rayN最新版",
+    "group": "设备与客户端",
+    "priority": "P1 (重点覆盖)",
+    "intent": "客户端下载/系统适配",
+    "mainKeyword": "GitHub Windows代理客户端",
+    "secondaryKeywords": [
+      "GitHub v2rayN最新版下载",
+      "GitHub v2rayN最新版教程"
+    ],
+    "targetUrl": "/clients/",
+    "pageType": "客户端导航页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "173",
+    "keyword": "GitHub v2rayNG安卓下载",
+    "group": "设备与客户端",
+    "priority": "P1 (重点覆盖)",
+    "intent": "客户端下载/系统适配",
+    "mainKeyword": "GitHub Windows代理客户端",
+    "secondaryKeywords": [
+      "GitHub v2rayNG安卓下载下载",
+      "GitHub v2rayNG安卓下载教程"
+    ],
+    "targetUrl": "/clients/",
+    "pageType": "客户端导航页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "174",
+    "keyword": "GitHub Shadowsocks-Windows",
+    "group": "设备与客户端",
+    "priority": "P1 (重点覆盖)",
+    "intent": "客户端下载/系统适配",
+    "mainKeyword": "GitHub Windows代理客户端",
+    "secondaryKeywords": [
+      "GitHub Shadowsocks-Windows下载",
+      "GitHub Shadowsocks-Windows教程"
+    ],
+    "targetUrl": "/clients/",
+    "pageType": "客户端导航页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "175",
+    "keyword": "GitHub Clash安卓客户端",
+    "group": "设备与客户端",
+    "priority": "P1 (重点覆盖)",
+    "intent": "客户端下载/系统适配",
+    "mainKeyword": "GitHub Windows代理客户端",
+    "secondaryKeywords": [
+      "GitHub Clash安卓客户端下载",
+      "GitHub Clash安卓客户端教程"
+    ],
+    "targetUrl": "/clients/",
+    "pageType": "客户端导航页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "176",
+    "keyword": "GitHub GUI for SingBox",
+    "group": "设备与客户端",
+    "priority": "P1 (重点覆盖)",
+    "intent": "客户端下载/系统适配",
+    "mainKeyword": "GitHub Windows代理客户端",
+    "secondaryKeywords": [
+      "GitHub GUI for SingBox下载",
+      "GitHub GUI for SingBox教程"
+    ],
+    "targetUrl": "/clients/",
+    "pageType": "客户端导航页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "177",
+    "keyword": "GitHub多平台通用代理工具",
+    "group": "设备与客户端",
+    "priority": "P1 (重点覆盖)",
+    "intent": "客户端下载/系统适配",
+    "mainKeyword": "GitHub Windows代理客户端",
+    "secondaryKeywords": [
+      "GitHub多平台通用代理工具下载",
+      "GitHub多平台通用代理工具教程"
+    ],
+    "targetUrl": "/clients/",
+    "pageType": "客户端导航页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "178",
+    "keyword": "GitHub软路由翻墙配置",
+    "group": "设备与客户端",
+    "priority": "P1 (重点覆盖)",
+    "intent": "客户端下载/系统适配",
+    "mainKeyword": "GitHub Windows代理客户端",
+    "secondaryKeywords": [
+      "GitHub软路由翻墙配置下载",
+      "GitHub软路由翻墙配置教程"
+    ],
+    "targetUrl": "/clients/",
+    "pageType": "客户端导航页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "179",
+    "keyword": "GitHub电视盒子代理客户端",
+    "group": "设备与客户端",
+    "priority": "P1 (重点覆盖)",
+    "intent": "客户端下载/系统适配",
+    "mainKeyword": "GitHub Windows代理客户端",
+    "secondaryKeywords": [
+      "GitHub电视盒子代理客户端下载",
+      "GitHub电视盒子代理客户端教程"
+    ],
+    "targetUrl": "/clients/",
+    "pageType": "客户端导航页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "180",
+    "keyword": "GitHub Docker代理容器",
+    "group": "设备与客户端",
+    "priority": "P1 (重点覆盖)",
+    "intent": "客户端下载/系统适配",
+    "mainKeyword": "GitHub Windows代理客户端",
+    "secondaryKeywords": [
+      "GitHub Docker代理容器下载",
+      "GitHub Docker代理容器教程"
+    ],
+    "targetUrl": "/clients/",
+    "pageType": "客户端导航页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "181",
+    "keyword": "GitHub仓库安全检查",
+    "group": "GitHub 安全及教程",
+    "priority": "P0 (核心聚焦)",
+    "intent": "安全防范/新手指导",
+    "mainKeyword": "GitHub仓库安全检查",
+    "secondaryKeywords": [
+      "GitHub仓库安全检查下载",
+      "GitHub仓库安全检查教程"
+    ],
+    "targetUrl": "/github-guide/",
+    "pageType": "指南专栏",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "182",
+    "keyword": "GitHub下载文件安全吗",
+    "group": "GitHub 安全及教程",
+    "priority": "P0 (核心聚焦)",
+    "intent": "安全防范/新手指导",
+    "mainKeyword": "GitHub仓库安全检查",
+    "secondaryKeywords": [
+      "GitHub下载文件安全吗下载",
+      "GitHub下载文件安全吗教程"
+    ],
+    "targetUrl": "/github-guide/",
+    "pageType": "指南专栏",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "183",
+    "keyword": "GitHub开源协议与许可证",
+    "group": "GitHub 安全及教程",
+    "priority": "P0 (核心聚焦)",
+    "intent": "安全防范/新手指导",
+    "mainKeyword": "GitHub仓库安全检查",
+    "secondaryKeywords": [
+      "GitHub开源协议与许可证下载",
+      "GitHub开源协议与许可证教程"
+    ],
+    "targetUrl": "/github-guide/",
+    "pageType": "指南专栏",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "184",
+    "keyword": "GitHub Release完整性校验",
+    "group": "GitHub 安全及教程",
+    "priority": "P0 (核心聚焦)",
+    "intent": "安全防范/新手指导",
+    "mainKeyword": "GitHub仓库安全检查",
+    "secondaryKeywords": [
+      "GitHub Release完整性校验下载",
+      "GitHub Release完整性校验教程"
+    ],
+    "targetUrl": "/github-guide/",
+    "pageType": "指南专栏",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "185",
+    "keyword": "GitHub Fork仓库安全性分析",
+    "group": "GitHub 安全及教程",
+    "priority": "P0 (核心聚焦)",
+    "intent": "安全防范/新手指导",
+    "mainKeyword": "GitHub仓库安全检查",
+    "secondaryKeywords": [
+      "GitHub Fork仓库安全性分析下载",
+      "GitHub Fork仓库安全性分析教程"
+    ],
+    "targetUrl": "/github-guide/",
+    "pageType": "指南专栏",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "186",
+    "keyword": "GitHub开源项目维护状态检查",
+    "group": "GitHub 安全及教程",
+    "priority": "P1 (重点覆盖)",
+    "intent": "安全防范/新手指导",
+    "mainKeyword": "GitHub仓库安全检查",
+    "secondaryKeywords": [
+      "GitHub开源项目维护状态检查下载",
+      "GitHub开源项目维护状态检查教程"
+    ],
+    "targetUrl": "/github-guide/",
+    "pageType": "指南专栏",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "187",
+    "keyword": "GitHub精准搜索技巧指南",
+    "group": "GitHub 安全及教程",
+    "priority": "P1 (重点覆盖)",
+    "intent": "安全防范/新手指导",
+    "mainKeyword": "GitHub仓库安全检查",
+    "secondaryKeywords": [
+      "GitHub精准搜索技巧指南下载",
+      "GitHub精准搜索技巧指南教程"
+    ],
+    "targetUrl": "/github-guide/",
+    "pageType": "指南专栏",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "188",
+    "keyword": "GitHub高效克隆与下载加速",
+    "group": "GitHub 安全及教程",
+    "priority": "P1 (重点覆盖)",
+    "intent": "安全防范/新手指导",
+    "mainKeyword": "GitHub仓库安全检查",
+    "secondaryKeywords": [
+      "GitHub高效克隆与下载加速下载",
+      "GitHub高效克隆与下载加速教程"
+    ],
+    "targetUrl": "/github-guide/",
+    "pageType": "指南专栏",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "189",
+    "keyword": "GitHub README文档深度解析",
+    "group": "GitHub 安全及教程",
+    "priority": "P1 (重点覆盖)",
+    "intent": "安全防范/新手指导",
+    "mainKeyword": "GitHub仓库安全检查",
+    "secondaryKeywords": [
+      "GitHub README文档深度解析下载",
+      "GitHub README文档深度解析教程"
+    ],
+    "targetUrl": "/github-guide/",
+    "pageType": "指南专栏",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "190",
+    "keyword": "GitHub项目风险评估清单",
+    "group": "GitHub 安全及教程",
+    "priority": "P1 (重点覆盖)",
+    "intent": "安全防范/新手指导",
+    "mainKeyword": "GitHub仓库安全检查",
+    "secondaryKeywords": [
+      "GitHub项目风险评估清单下载",
+      "GitHub项目风险评估清单教程"
+    ],
+    "targetUrl": "/github-guide/",
+    "pageType": "指南专栏",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "191",
+    "keyword": "2027精选机场品牌档案",
+    "group": "机场品牌及商业服务",
+    "priority": "P0 (核心聚焦)",
+    "intent": "品牌调研/套餐比价",
+    "mainKeyword": "2027精选机场品牌档案",
+    "secondaryKeywords": [
+      "2027精选机场品牌档案下载",
+      "2027精选机场品牌档案教程"
+    ],
+    "targetUrl": "/airport-resources/brands/",
+    "pageType": "品牌独立页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "192",
+    "keyword": "灵动云机场套餐与评测",
+    "group": "机场品牌及商业服务",
+    "priority": "P0 (核心聚焦)",
+    "intent": "品牌调研/套餐比价",
+    "mainKeyword": "2027精选机场品牌档案",
+    "secondaryKeywords": [
+      "灵动云机场套餐与评测下载",
+      "灵动云机场套餐与评测教程"
+    ],
+    "targetUrl": "/airport-resources/brands/lingdongyun/",
+    "pageType": "品牌独立页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "193",
+    "keyword": "暮光加速机场评测与价格",
+    "group": "机场品牌及商业服务",
+    "priority": "P0 (核心聚焦)",
+    "intent": "品牌调研/套餐比价",
+    "mainKeyword": "2027精选机场品牌档案",
+    "secondaryKeywords": [
+      "暮光加速机场评测与价格下载",
+      "暮光加速机场评测与价格教程"
+    ],
+    "targetUrl": "/airport-resources/brands/muguang/",
+    "pageType": "品牌独立页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "194",
+    "keyword": "微风网络机场怎么样",
+    "group": "机场品牌及商业服务",
+    "priority": "P0 (核心聚焦)",
+    "intent": "品牌调研/套餐比价",
+    "mainKeyword": "2027精选机场品牌档案",
+    "secondaryKeywords": [
+      "微风网络机场怎么样下载",
+      "微风网络机场怎么样教程"
+    ],
+    "targetUrl": "/airport-resources/brands/weifeng/",
+    "pageType": "品牌独立页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "195",
+    "keyword": "飞猫云机场优惠码",
+    "group": "机场品牌及商业服务",
+    "priority": "P0 (核心聚焦)",
+    "intent": "品牌调研/套餐比价",
+    "mainKeyword": "2027精选机场品牌档案",
+    "secondaryKeywords": [
+      "飞猫云机场优惠码下载",
+      "飞猫云机场优惠码教程"
+    ],
+    "targetUrl": "/airport-resources/brands/feimaoyun/",
+    "pageType": "品牌独立页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "196",
+    "keyword": "飞V机场评测与线路分析",
+    "group": "机场品牌及商业服务",
+    "priority": "P1 (重点覆盖)",
+    "intent": "品牌调研/套餐比价",
+    "mainKeyword": "2027精选机场品牌档案",
+    "secondaryKeywords": [
+      "飞V机场评测与线路分析下载",
+      "飞V机场评测与线路分析教程"
+    ],
+    "targetUrl": "/airport-resources/brands/flyv/",
+    "pageType": "品牌独立页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "197",
+    "keyword": "浪网WaveNet机场套餐",
+    "group": "机场品牌及商业服务",
+    "priority": "P1 (重点覆盖)",
+    "intent": "品牌调研/套餐比价",
+    "mainKeyword": "2027精选机场品牌档案",
+    "secondaryKeywords": [
+      "浪网WaveNet机场套餐下载",
+      "浪网WaveNet机场套餐教程"
+    ],
+    "targetUrl": "/airport-resources/brands/langwang/",
+    "pageType": "品牌独立页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "198",
+    "keyword": "隐形人机场性价比分析",
+    "group": "机场品牌及商业服务",
+    "priority": "P1 (重点覆盖)",
+    "intent": "品牌调研/套餐比价",
+    "mainKeyword": "2027精选机场品牌档案",
+    "secondaryKeywords": [
+      "隐形人机场性价比分析下载",
+      "隐形人机场性价比分析教程"
+    ],
+    "targetUrl": "/airport-resources/brands/yinxingren/",
+    "pageType": "品牌独立页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "199",
+    "keyword": "梯子云LadderCloud折月价",
+    "group": "机场品牌及商业服务",
+    "priority": "P1 (重点覆盖)",
+    "intent": "品牌调研/套餐比价",
+    "mainKeyword": "2027精选机场品牌档案",
+    "secondaryKeywords": [
+      "梯子云LadderCloud折月价下载",
+      "梯子云LadderCloud折月价教程"
+    ],
+    "targetUrl": "/airport-resources/brands/tiziyun/",
+    "pageType": "品牌独立页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  },
+  {
+    "id": "200",
+    "keyword": "唯兔云V2云专线节点资料",
+    "group": "机场品牌及商业服务",
+    "priority": "P1 (重点覆盖)",
+    "intent": "品牌调研/套餐比价",
+    "mainKeyword": "2027精选机场品牌档案",
+    "secondaryKeywords": [
+      "唯兔云V2云专线节点资料下载",
+      "唯兔云V2云专线节点资料教程"
+    ],
+    "targetUrl": "/airport-resources/brands/v2yun/",
+    "pageType": "品牌独立页",
+    "contentStatus": "已建设并上线",
+    "bingStatus": "待提交/待抓取"
+  }
+]

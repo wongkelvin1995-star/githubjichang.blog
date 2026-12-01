@@ -1,0 +1,130 @@
+---
+import airportsData from '../data/airports.json';
+import { getVerifiedBrandProfile } from '../lib/brand-curated-data';
+
+// 品牌数据库总数动态读取（18 家）
+const totalBrands = airportsData.length;
+
+// 用户指定的 15 家主品牌严格置顶排序规则
+const priorityOrder = [
+  'lingdongyun', 'muguang', 'weifeng', 'feimaoyun', 'dalaoyun',
+  'flyv', 'langwang', 'yinxingren', 'tiziyun', 'wuyou',
+  'firefly', 'quanqiuyun', 'v2yun', 'lingmao', 'flashleap',
+  'kuajieyun', 'sogoyun', 'u1s1'
+];
+
+// 按优先顺序重排品牌数据
+const sortedBrands = [...airportsData].sort((a, b) => {
+  const indexA = priorityOrder.indexOf(a.slug);
+  const indexB = priorityOrder.indexOf(b.slug);
+  return (indexA === -1 ? 999 : indexA) - (indexB === -1 ? 999 : indexB);
+});
+
+// 右侧边栏精选展示前 5 家已核验代表品牌（与右上角「全部 18 家 →」形成主次呼应）
+const displayBrands = sortedBrands.slice(0, 5).map(brand => {
+  const profile = getVerifiedBrandProfile(brand.slug, brand);
+  const minAnnual = brand.minAnnual;
+  const priceMonth = minAnnual ? `¥${minAnnual.perMonth}` : (brand.minMonthly ? `¥${brand.minMonthly.price}` : '详见套餐');
+  return {
+    name: brand.name,
+    slug: brand.slug,
+    affiliateUrl: brand.affiliateUrl,
+    curatedIntro: profile.curatedIntro,
+    tags: profile.tags,
+    trustLevel: profile.trustLevel,
+    verifiedDate: profile.verifiedDate,
+    sourceNote: profile.sourceNote,
+    priceMonth
+  };
+});
+---
+
+<div class="almanac-card verified-brands-sidebar-card" id="verified-brands-sidebar-widget">
+  <!-- 01. 优化模块标题与副标题 -->
+  <header class="verified-module-header">
+    <div class="verified-header-left">
+      <div class="verified-title-row">
+        <span class="verified-header-icon" aria-hidden="true">🏢</span>
+        <h3 class="verified-module-title">已核验机场品牌</h3>
+      </div>
+      <p class="verified-module-subtitle">品牌档案 · 套餐价格 · 资料来源</p>
+    </div>
+    <a href="/airport-resources/brands/" class="verified-view-all-link" title={`查看全部 ${totalBrands} 家已核验机场品牌`}>
+      全部 {totalBrands} 家 →
+    </a>
+  </header>
+
+  <!-- 06. 统一品牌目录排版（四行规范结构） -->
+  <ul class="verified-brands-list">
+    {displayBrands.map((b) => (
+      <li class="verified-brand-item">
+        <!-- 第一行：中文品牌名称 + 绿色核验盾牌图标 + 最低年付折月价 -->
+        <div class="brand-item-row-1">
+          <div class="brand-item-title-wrap">
+            <a href={`/airport-resources/brands/${b.slug}/`} class="brand-item-title" title={`查看 ${b.name} 独立核验档案`}>
+              {b.name}
+            </a>
+            <span 
+              class="brand-trust-shield" 
+              title={`【本站已核验】\n• 品牌资料：公开资料已校对\n• 套餐价格：套餐实测已复核\n• 最近核验：${b.verifiedDate}\n• 资料来源：${b.sourceNote}`}
+            >
+              <svg class="trust-shield-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#1a4f37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+              <span class="custom-trust-tooltip" role="tooltip">
+                <span class="tooltip-badge-title">【本站已核验】</span>
+                <span class="tooltip-line">• 品牌资料：公开资料已校对</span>
+                <span class="tooltip-line">• 套餐价格：套餐实测已复核</span>
+                <span class="tooltip-line">• 最近核验：{b.verifiedDate}</span>
+                <span class="tooltip-line">• 资料来源：{b.sourceNote}</span>
+              </span>
+            </span>
+          </div>
+
+          <div class="brand-item-price-tag">
+            <span class="price-prefix">折合</span>
+            <span class="price-val tnum">{b.priceMonth}</span>
+            <span class="price-suffix">/月</span>
+          </div>
+        </div>
+
+        <!-- 第二行：简洁的品牌定位与核心特色介绍（30–55字独立提取，完整句子无省略号） -->
+        <p class="brand-item-desc">
+          {b.curatedIntro}
+        </p>
+
+        <!-- 第三行：2 个品牌特色标签 -->
+        <div class="brand-item-tags">
+          {b.tags.map((tag) => (
+            <span class="brand-feature-pill">{tag}</span>
+          ))}
+        </div>
+
+        <!-- 第四行：核验状态 + 查看档案 + 官方购买入口 -->
+        <div class="brand-item-footer">
+          <span class="brand-verify-badge">
+            <span class="verify-dot">●</span> {b.trustLevel}
+          </span>
+          <div class="brand-item-actions">
+            <a href={`/airport-resources/brands/${b.slug}/`} class="brand-doc-link">查看档案</a>
+            <span class="action-divider">|</span>
+            <a href={b.affiliateUrl} target="_blank" rel="noopener noreferrer nofollow" class="brand-buy-link">官方购买 ↗</a>
+          </div>
+        </div>
+      </li>
+    ))}
+  </ul>
+
+  <!-- 08. 品牌可信度说明与底部入口 -->
+  <footer class="verified-module-footer">
+    <p class="verified-disclaimer-note">
+      ⚖️ 本站根据品牌公开资料、套餐价格记录及可核验来源整理品牌档案，并持续复核相关信息。价格以品牌实际购买页面为准。
+    </p>
+    <div class="verified-footer-actions">
+      <a href="/airport-resources/brands/" class="verified-footer-link">
+        查看全部 {totalBrands} 家品牌核验总表 →
+      </a>
+    </div>
+  </footer>
+</div>

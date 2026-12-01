@@ -1,0 +1,101 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+
+const breadcrumbs = [
+  { label: '全站开源版权声明与合规中心' }
+];
+
+const title = '全站开源版权声明与第三方资源合规中心｜侵权投诉反馈通道｜GitHub 机场推荐 2027';
+const description = '详细说明 GitHub 机场推荐 2027 对收录之第三方开源项目、机场品牌资料的知识产权保护政策、许可证合规说明及侵权投诉处理通道。';
+---
+
+<AlmanacLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <article class="almanac-card" style="border-top: 4px solid var(--forest-green); padding: 2.25rem 2rem;">
+    <h1 style="font-size: 2.1rem; color: var(--forest-green-dark); margin-bottom: 0.75rem;">
+      ⚖️ 全站开源版权声明、第三方资源合规与侵权投诉通道
+    </h1>
+
+    <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.5rem;">
+      生效基准日：2026-11-30 · 适用站点：https://githubjichang.blog/ · 监督原则：开源合规、客观索引、尊重版权
+    </div>
+
+    <!-- 01. 开源项目版权原则 -->
+    <section style="margin-bottom: 2rem;">
+      <h2 style="font-size: 1.45rem;">01. 第三方开源项目知识产权声明</h2>
+      <p>
+        <strong>githubjichang.blog</strong>（网站名称：<strong>GitHub 机场推荐 2027</strong>）高度尊重全球开源开发者与开源组织的劳动成果与知识产权。全站对 GitHub 平台开源仓库的收录与展示严格遵守以下合规原则：
+      </p>
+      <ul>
+        <li><strong>版权归属明确</strong>：本站收录的所有第三方开源项目（包括但不限于 mihomo、sing-box、clash-verge-rev、v2rayN、WireGuard、Tailscale 等），其代码、商标、Logo、文档及 Release 制品的知识产权均归原作者或对应开源基金会/组织所有。</li>
+        <li><strong>禁止私自声明所有权</strong>：本站绝不将任何第三方开源项目标注为“本站自研”、“本站官方项目”或“本站自有资源”。</li>
+        <li><strong>独立资源导航模式</strong>：本站对第三方仓库仅采用“原创中文介绍 + 架构分析 + 适用场景指引 + 官方原始链接”的独立导航模式。</li>
+        <li><strong>不托管私有二进制分发包</strong>：本站不直接在站内服务器转存、镜像或二次打包第三方开发者的安装包，所有下载引导均直链至原作者官方 GitHub Releases 页面，保障软件制品的数字完整性与代码安全性。</li>
+      </ul>
+    </section>
+
+    <!-- 02. 无显式许可证仓库的保守收录规范 -->
+    <section style="margin-bottom: 2rem;">
+      <h2 style="font-size: 1.45rem;">02. 无显式许可证公开仓库的保守处理规范</h2>
+      <p>
+        依据 GitHub 服务条款与国际版权法，对于在 GitHub 上公开但未声明明确开源许可证（如 MIT、GPL、Apache-2.0 等）的仓库，受著作权法的全权保留保护（All Rights Reserved）。本站执行极其严格的保守处理：
+      </p>
+      <ol style="margin-left: 1.5rem; line-height: 1.8;">
+        <li>禁止复制、转载或抓取其 README 原文、源代码片段或内嵌图片。</li>
+        <li>仅列示仓库名称、所有者用户名、由本站编辑部独立撰写的原创事实性介绍、以及指向 GitHub 官方仓库的纯文本超链接。</li>
+        <li>严格遵循合理使用原则（Fair Use），仅用于学术引用与技术知识库编制。</li>
+      </ol>
+    </section>
+
+    <!-- 03. 严禁敏感信息与隐私防泄露安全承诺 -->
+    <section style="margin-bottom: 2rem; background: var(--bg-paper); padding: 1.25rem; border-left: 4px solid var(--bronze-gold); border-radius: var(--radius-sm);">
+      <h2 style="font-size: 1.35rem; color: #8e6224; margin-top: 0; border: none; padding: 0;">03. 严禁敏感数据与网络安全合规承诺</h2>
+      <p style="margin-bottom: 0.5rem; line-height: 1.7;">
+        本站坚决执行网络安全与防泄漏底线：
+      </p>
+      <ul style="margin-bottom: 0; line-height: 1.7;">
+        <li><strong>零敏感数据公开</strong>：严禁收录、解析或公开任何个人私有的订阅链接、未授权节点配置（如包含 UUID、密钥的 VMess/VLESS/Trojan URI）或任何第三方服务器的访问凭证。</li>
+        <li><strong>API 凭证安全</strong>：本站调用 GitHub 公开 REST API 严格限制在服务端安全环境变量中，前端页面不泄露任何私有 Token。</li>
+        <li><strong>拒绝恶意与来源不明项目</strong>：本站定期运行安全审计脚本，对发现已归档（Archived）、存在供应链投毒风险或停更无维护的项目进行显式风险标注。</li>
+      </ul>
+    </section>
+
+    <!-- 04. 机场商业品牌展示与推广披露声明 -->
+    <section style="margin-bottom: 2rem;">
+      <h2 style="font-size: 1.45rem;">04. 第三方机场品牌资料与商业推广披露</h2>
+      <p>
+        本站收录的机场品牌服务均属于独立的第三方网络商业实体。本站与各机场品牌之间为公开资料收录与联盟推广合作关系：
+      </p>
+      <ul>
+        <li>所有套餐价格均基于真实公开历史数据归档，年付折月价严格按年付总价除以 12 计算。</li>
+        <li>本站不代表任何机场品牌官方，亦不暗示任何开源项目官方为特定机场服务背书。</li>
+        <li>用户通过本站推广链接访问第三方商家并发生购买时，本站可能获得服务商返利，但返利关系绝不干预本站对线路特点、不足之处的客观记录。</li>
+      </ul>
+    </section>
+
+    <!-- 05. 版权投诉、勘误与侵权快速下架机制 -->
+    <section id="complaint" style="background: #ffffff; border: 2px solid var(--border-color); border-radius: var(--radius-md); padding: 1.5rem; margin-top: 1.5rem;">
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 0; border: none; padding: 0;">
+        📩 知识产权投诉、信息勘误与即时下架通道 (DMCA / Notice & Takedown)
+      </h2>
+      <p style="font-size: 0.95rem; line-height: 1.7; margin-bottom: 1rem;">
+        如果您是某个开源项目的作者、维护者或商业实体的知识产权权利人，若您认为本站收录的内容、引用方式或链接存在侵权、不妥之处，或希望撤下相关收录条目，请随时联系我们。我们承诺在收到合法有效的权利通知后 <strong>24–48 小时内</strong> 完成核实与下架处理。
+      </p>
+      
+      <div style="background: var(--bg-paper); padding: 1.25rem; border-radius: 4px; border: 1px solid var(--border-subtle); line-height: 1.8; font-size: 0.9rem;">
+        <h4 style="margin-top: 0; margin-bottom: 0.5rem; color: var(--forest-green-dark);">投诉与勘误通知建议包含以下信息：</h4>
+        <ol style="margin-left: 1.25rem; margin-bottom: 0.75rem;">
+          <li>您主张拥有知识产权的原始仓库链接或版权登记凭证。</li>
+          <li>涉嫌侵权的内容在本站的具体 URL 地址。</li>
+          <li>具体的处理诉求（如：修改项目简介、更新许可证声明、撤销收录链接等）。</li>
+          <li>您的身份证明或官方维护者联系方式（建议使用与 GitHub 提交记录一致的组织/个人邮箱）。</li>
+        </ol>
+        <div style="border-top: 1px dashed var(--border-subtle); padding-top: 0.5rem;">
+          <strong>反馈与纠错邮箱：</strong><code>copyright@githubjichang.blog</code> 或通过公开代码仓库提交合规 Issue。
+        </div>
+      </div>
+    </section>
+  </article>
+</AlmanacLayout>

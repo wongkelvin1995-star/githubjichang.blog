@@ -1,0 +1,54 @@
+---
+import { SITE } from '../lib/site';
+
+interface Props {
+  currentPath?: string;
+}
+
+const { currentPath = '/' } = Astro.props;
+---
+
+<header class="site-header">
+  <div class="top-notice-bar">
+    <div class="top-notice-inner">
+      <div class="notice-meta">
+        <span class="notice-badge">ALMANAC 2027</span>
+        <span>GitHub Repository Almanac PRO · 经典开源仓库年鉴旗舰</span>
+      </div>
+      <div class="notice-meta">
+        <span>最后数据核验：{SITE.verificationDate}</span>
+        <span style="opacity: 0.8;">|</span>
+        <span>编辑核验：非官方商业代购，真实数据收录</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="header-inner">
+    <a href="/" class="brand-title-wrap">
+      <div class="brand-logo">
+        <span>{SITE.name}</span>
+        <span class="brand-badge">2027</span>
+      </div>
+      <span class="brand-sub">开源网络项目 · 机场品牌档案 · 客户端与配置指南</span>
+    </a>
+
+    <nav aria-label="全站导航">
+      <ul class="nav-links">
+        {SITE.nav.map(item => {
+          const isActive = currentPath === item.href || (item.href !== '/' && currentPath.startsWith(item.href));
+          return (
+            <li>
+              <a 
+                href={item.href} 
+                class={`nav-link ${isActive ? 'active' : ''}`}
+                aria-current={isActive ? 'page' : undefined}
+              >
+                {item.label}
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
+  </div>
+</header>

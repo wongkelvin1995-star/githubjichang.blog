@@ -1,0 +1,94 @@
+---
+import AlmanacLayout from '../../../layouts/AlmanacLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+
+const breadcrumbs = [
+  { label: 'GitHub 使用指南', href: '/github-guide/' },
+  { label: 'GitHub 主题发现指南' }
+];
+
+const title = 'GitHub主题发现指南2027｜Topic标签探索、垂直技术生态与项目发掘';
+const description = '掌握 GitHub Topic 主题标签体系，学习利用 #proxy、#clash、#network-tools 等标签发掘优质开源软件、生态工具与前沿技术方案。';
+---
+
+<AlmanacLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <article class="almanac-card" style="border-top: 4px solid var(--forest-green);">
+    <h1 style="font-size: 2rem; color: var(--forest-green-dark); margin-bottom: 0.75rem; line-height: 1.3;">
+      GitHub 主题发现指南 2027 · Topic 标签与技术生态发掘
+    </h1>
+    <p style="font-size: 1.05rem; color: var(--text-ink); line-height: 1.8; margin-bottom: 1.5rem;">
+      GitHub Topics（主题标签）是连接相似技术项目的语义纽带。善用 Topic 体系，可以突破关键词搜索的局限，按领域和垂直生态一站式发掘前沿工具与高质量解决方案。
+    </p>
+
+    <!-- 导航切换 -->
+    <nav class="guide-nav-tabs" style="margin-bottom: 1.75rem;">
+      <a href="/github-guide/" class="guide-nav-tab">指南首页</a>
+      <a href="/github-guide/search/" class="guide-nav-tab">精准搜索</a>
+      <a href="/github-guide/download/" class="guide-nav-tab">安全下载</a>
+      <a href="/github-guide/readme/" class="guide-nav-tab">文档阅读</a>
+      <a href="/github-guide/releases/" class="guide-nav-tab">版本管理</a>
+      <a href="/github-guide/topics/" class="guide-nav-tab active">主题发现</a>
+      <a href="/github-guide/fork/" class="guide-nav-tab">Fork 分析</a>
+      <a href="/github-guide/clone/" class="guide-nav-tab">克隆加速</a>
+    </nav>
+
+    <!-- 核心教程正文 -->
+    <div style="line-height: 1.85; color: var(--text-ink);">
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        01. 什么是 GitHub Topics 与其核心价值
+      </h2>
+      <p>
+        GitHub 允许仓库维护者为项目打上分类标签（Topics）。与简单的文本匹配相比，Topic 具备更高的聚合精度：
+      </p>
+      <ul>
+        <li><strong>生态圈聚合</strong>：一个优秀的 Topic（如 <code>sing-box</code>）会汇聚官方核心、第三方图形界面、分流转换工具、Docker 镜像及部署模版；</li>
+        <li><strong>权威官方推荐</strong>：访问 <code>github.com/topics/&lt;topic-name&gt;</code> 可以查阅由 GitHub 官方编辑审定的“Featured（精选）”仓库；</li>
+        <li><strong>组合筛选</strong>：在搜索栏中结合多个 Topic 语法，例如 <code>topic:proxy topic:go</code>，可迅速收窄至特定技术栈项目。</li>
+      </ul>
+
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        02. 网络技术与系统工具核心 Topic 索引
+      </h2>
+      <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 1.25rem;">
+        <div style="background: #ffffff; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 1rem;">
+          <h3 style="font-size: 1rem; color: var(--forest-green-dark); margin-bottom: 0.35rem;">代理与通信协议类</h3>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;">追踪现代代理协议与内核发展：</p>
+          <div style="display: flex; gap: 0.4rem; flex-wrap: wrap;">
+            <code style="background: rgba(27,61,47,0.06); padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.8rem;">#proxy</code>
+            <code style="background: rgba(27,61,47,0.06); padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.8rem;">#clash</code>
+            <code style="background: rgba(27,61,47,0.06); padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.8rem;">#sing-box</code>
+            <code style="background: rgba(27,61,47,0.06); padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.8rem;">#vpn</code>
+          </div>
+        </div>
+
+        <div style="background: #ffffff; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 1rem;">
+          <h3 style="font-size: 1rem; color: var(--forest-green-dark); margin-bottom: 0.35rem;">网络运维与性能诊断类</h3>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;">链路测试、路由诊断与状态监控：</p>
+          <div style="display: flex; gap: 0.4rem; flex-wrap: wrap;">
+            <code style="background: rgba(27,61,47,0.06); padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.8rem;">#speedtest</code>
+            <code style="background: rgba(27,61,47,0.06); padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.8rem;">#monitoring</code>
+            <code style="background: rgba(27,61,47,0.06); padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.8rem;">#dns</code>
+            <code style="background: rgba(27,61,47,0.06); padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.8rem;">#ruleset</code>
+          </div>
+        </div>
+      </div>
+
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        03. 主题发掘实战技巧
+      </h2>
+      <p>
+        在浏览某个已知优质仓库（例如 <code>MetaCubeX/mihomo</code>）时，关注仓库标题下方展示的蓝色椭圆标签。点击任意标签（如 <code>mihomo</code> 或 <code>tproxy</code>），即可瞬间跳转至全网同主题所有项目的聚合页面，是发现优质配套周边脚本与增强工具最高效的捷径。
+      </p>
+
+      <div style="background: var(--bg-paper); padding: 1.25rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); margin-top: 1.5rem;">
+        <h3 style="font-size: 1.1rem; color: var(--forest-green-dark); margin-bottom: 0.5rem;">关联专题推荐</h3>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="/github-guide/search/" style="color: var(--forest-green); font-weight: 600;">GitHub 精准搜索高级语法指南 →</a>
+          <a href="/articles/github-open-source-projects-discovery-guide/" style="color: var(--forest-green); font-weight: 600;">GitHub 开源项目发掘与评选专题 →</a>
+        </div>
+      </div>
+    </div>
+  </article>
+</AlmanacLayout>

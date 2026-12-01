@@ -1,0 +1,25 @@
+---
+import AlmanacLayout from '../layouts/AlmanacLayout.astro';
+
+const title = '404 页面未找到｜GitHub 机场推荐 2027';
+const description = '您访问的资源档案不存在或已调整路径。请返回年鉴首页或使用全站搜索。';
+---
+
+<AlmanacLayout title={title} description={description}>
+  <section class="almanac-card" style="text-align: center; padding: 4rem 1.5rem;">
+    <div style="font-size: 4rem; font-family: var(--font-serif); font-weight: 700; color: var(--forest-green); margin-bottom: 0.5rem;">
+      404
+    </div>
+    <h1 style="font-size: 1.8rem; margin-bottom: 1rem;">未在年鉴档案馆中检索到该页面</h1>
+    <p style="font-size: 1.05rem; color: var(--text-muted); max-width: 500px; margin: 0 auto 2rem auto; line-height: 1.6;">
+      您所请求的 URL 可能已更新分类层级或调整了档案索引。建议通过以下链接导航至核心栏目：
+    </p>
+
+    <div style="display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap;">
+      <a href="/" class="btn btn-primary">返回年鉴首页</a>
+      <a href="/repositories/" class="btn btn-outline">GitHub 仓库档案馆</a>
+      <a href="/airport-resources/brands/" class="btn btn-gold">机场品牌中心</a>
+      <a href="/articles/" class="btn btn-outline">技术专栏目录</a>
+    </div>
+  </section>
+</AlmanacLayout>

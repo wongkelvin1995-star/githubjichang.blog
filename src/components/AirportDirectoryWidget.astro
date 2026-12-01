@@ -1,0 +1,67 @@
+---
+import airportsData from '../data/airports.json';
+
+// 用户指定优先排列的 15 家主品牌，加其余 3 家扩展品牌
+const priorityList = [
+  { name: '灵动云', slug: 'lingdongyun' },
+  { name: '暮光加速', slug: 'muguang' },
+  { name: '微风网络', slug: 'weifeng' },
+  { name: '飞猫云', slug: 'feimaoyun' },
+  { name: '大佬云', slug: 'dalaoyun' },
+  { name: 'FLYV', slug: 'flyv' },
+  { name: '浪网', slug: 'langwang' },
+  { name: '隐形人', slug: 'yinxingren' },
+  { name: '梯子云', slug: 'tiziyun' },
+  { name: '无忧', slug: 'wuyou' },
+  { name: 'Firefly', slug: 'firefly' },
+  { name: '全球云', slug: 'quanqiuyun' },
+  { name: '唯兔云', slug: 'v2yun' },
+  { name: '灵猫', slug: 'lingmao' },
+  { name: '闪跃', slug: 'flashleap' },
+  // 扩展其余 3 家已有数据，保持年鉴数据完整性
+  { name: '跨界云', slug: 'kuajieyun' },
+  { name: 'Sogo云', slug: 'sogoyun' },
+  { name: 'U1S1', slug: 'u1s1' }
+];
+
+// 关联详细资料库数据
+const directoryBrands = priorityList.map((item, idx) => {
+  const match = airportsData.find(a => a.slug === item.slug);
+  return {
+    index: idx + 1,
+    name: item.name,
+    fullName: match ? match.name : item.name,
+    nameEn: match ? match.nameEn : '',
+    slug: item.slug,
+    url: `/airport-resources/brands/${item.slug}/`
+  };
+});
+---
+
+<div class="almanac-card airport-directory-card" id="airport-directory-widget">
+  <div class="airport-dir-header">
+    <div class="airport-dir-title-row">
+      <span class="airport-dir-icon" aria-hidden="true">📑</span>
+      <h3 class="airport-dir-title">机场目录</h3>
+    </div>
+    <p class="airport-dir-subtitle">快速查看热门机场与品牌资料</p>
+  </div>
+
+  <nav class="airport-dir-grid" aria-label="机场品牌快捷目录导航">
+    {directoryBrands.map((b) => (
+      <a 
+        href={b.url} 
+        class="airport-dir-item"
+        title={`查看 ${b.fullName} (${b.nameEn}) 品牌年鉴档案与套餐评测`}
+      >
+        <span class="airport-dir-name">{b.name}</span>
+      </a>
+    ))}
+  </nav>
+
+  <div class="airport-dir-footer">
+    <a href="/airport-resources/brands/" class="airport-dir-all-link">
+      查看全部机场 →
+    </a>
+  </div>
+</div>

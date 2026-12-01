@@ -1,0 +1,99 @@
+---
+import AlmanacLayout from '../../../layouts/AlmanacLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+
+const breadcrumbs = [
+  { label: 'GitHub 使用指南', href: '/github-guide/' },
+  { label: '开源项目安全下载指南' }
+];
+
+const title = 'GitHub开源项目安全下载指南2027｜Release资产甄别与SHA-256哈希比对实战';
+const description = '详解 GitHub 官方 Release 资产安全下载规范，掌握 Windows/macOS/Linux 架构选型、SHA-256 哈希比对与杀毒误报甄别方法。';
+---
+
+<AlmanacLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <article class="almanac-card" style="border-top: 4px solid var(--forest-green);">
+    <h1 style="font-size: 2rem; color: var(--forest-green-dark); margin-bottom: 0.75rem; line-height: 1.3;">
+      GitHub 开源项目安全下载指南 2027 · 资产甄别与完整性校验实战
+    </h1>
+    <p style="font-size: 1.05rem; color: var(--text-ink); line-height: 1.8; margin-bottom: 1.5rem;">
+      在 GitHub 下载二进制软件与客户端时，如何避开仿冒镜像、钓鱼 Release 与供应链污染？本篇实战手册为您建立系统严谨的文件核验流程。
+    </p>
+
+    <!-- 导航切换 -->
+    <nav class="guide-nav-tabs" style="margin-bottom: 1.75rem;">
+      <a href="/github-guide/" class="guide-nav-tab">指南首页</a>
+      <a href="/github-guide/search/" class="guide-nav-tab">精准搜索</a>
+      <a href="/github-guide/download/" class="guide-nav-tab active">安全下载</a>
+      <a href="/github-guide/readme/" class="guide-nav-tab">文档阅读</a>
+      <a href="/github-guide/releases/" class="guide-nav-tab">版本管理</a>
+      <a href="/github-guide/topics/" class="guide-nav-tab">主题发现</a>
+      <a href="/github-guide/fork/" class="guide-nav-tab">Fork 分析</a>
+      <a href="/github-guide/clone/" class="guide-nav-tab">克隆加速</a>
+    </nav>
+
+    <!-- 核心教程正文 -->
+    <div style="line-height: 1.85; color: var(--text-ink);">
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        01. 甄别官方 Releases 专区与 Assets 清单
+      </h2>
+      <p>
+        正规开源项目的编译产物均托管在仓库主页右侧的 <strong>Releases</strong> 区域。切勿通过 README 中指向的未经认证的第三方网盘、个人网盘或即时聊天群链接下载压缩包。
+      </p>
+      <ul>
+        <li><strong>Latest 标记</strong>：优先选择标有绿色“Latest”徽章的官方稳定版本，避开未经验证的 Pre-release 测试版。</li>
+        <li><strong>展开 Assets 列表</strong>：官方发布包通常包含针对不同操作系统和 CPU 架构（如 x86_64、arm64、universal）的独立安装文件，点击“Assets”下拉菜单查看全部构建物。</li>
+      </ul>
+
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        02. 使用命令行计算并比对 SHA-256 校验和
+      </h2>
+      <p>
+        许多高质量开源仓库在 Release 中会附带一个 <code>sha256sums.txt</code> 文件。下载完成后，使用本机终端计算散列值进行比对是验证文件未被篡改的黄金标准：
+      </p>
+
+      <div style="background: #2d3748; color: #f7fafc; padding: 1rem 1.25rem; border-radius: var(--radius-sm); font-family: monospace; font-size: 0.875rem; margin-bottom: 1rem;">
+        <span style="color: #a0aec0;"># Windows PowerShell 比对命令</span><br />
+        Get-FileHash -Algorithm SHA256 .\Clash.Verge_x64_setup.exe<br /><br />
+        <span style="color: #a0aec0;"># macOS / Linux 终端比对命令</span><br />
+        sha256sum Clash.Verge_x64.tar.gz
+      </div>
+
+      <p>
+        将终端输出的 64 位十六进制字符与官方发布的哈希文本逐字比对。<strong>如果哈希值哪怕仅有一位不符，表明文件已被篡改或下载不完整，切勿运行并应立即删除</strong>。
+      </p>
+
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        03. 杀毒软件“启发式报毒”的科学甄别
+      </h2>
+      <p>
+        网络代理工具常调用底层网络接口（如创建虚拟网卡驱动 Wintun、修改系统全局代理注册表），此类行为特征极易触发杀毒软件的“启发式特征拦截（Heuristic / RiskWare）”。
+      </p>
+      <div style="background: #ffffff; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 1rem 1.25rem; margin-bottom: 1rem;">
+        <ol style="margin: 0; padding-left: 1.25rem;">
+          <li>确认该二进制文件的 SHA-256 哈希与 GitHub 官方 Release 页面完全一致；</li>
+          <li>将文件上传至 VirusTotal（virustotal.com）进行多引擎扫描，观察是否仅少数小引擎报毒；</li>
+          <li>审查仓库的 GitHub Actions 工作流文件（.github/workflows），确认安装包系自动化公开透明构建；</li>
+          <li>切勿运行要求“手动退出所有杀毒软件方可解压”的来源不明批处理脚本。</li>
+        </ol>
+      </div>
+
+      <div style="background: #fff8eb; border: 1px solid #e0c283; border-radius: var(--radius-sm); padding: 1rem 1.25rem; margin-top: 1.5rem;">
+        <strong style="color: #8c5b05;">安全合规特别提示：</strong>
+        <p style="margin: 0.5rem 0 0; color: #614207; font-size: 0.875rem; line-height: 1.65;">
+          Stars 数量仅能作为社区知名度的参考指标，不能作为绝对安全的背书；所有文件比对必须严格以项目作者在 GitHub 官方页面发布的校验值为准。
+        </p>
+      </div>
+
+      <div style="background: var(--bg-paper); padding: 1.25rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); margin-top: 1.5rem;">
+        <h3 style="font-size: 1.1rem; color: var(--forest-green-dark); margin-bottom: 0.5rem;">关联专题推荐</h3>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="/articles/is-github-download-safe-verification-guide/" style="color: var(--forest-green); font-weight: 600;">GitHub 下载文件安全吗？来源与完整性检查指南 →</a>
+          <a href="/github-guide/releases/" style="color: var(--forest-green); font-weight: 600;">Release 版本与更新管理指南 →</a>
+        </div>
+      </div>
+    </div>
+  </article>
+</AlmanacLayout>

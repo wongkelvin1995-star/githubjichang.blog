@@ -1,0 +1,142 @@
+---
+import { SITE } from '../lib/site';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Sidebar from '../components/Sidebar.astro';
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  canonical?: string;
+  type?: 'website' | 'article';
+  publishedTime?: string;
+  modifiedTime?: string;
+  fullWidth?: boolean;
+  breadcrumbs?: Array<{ label: string; href?: string }>;
+}
+
+const {
+  title = SITE.title,
+  description = SITE.description,
+  canonical = SITE.canonicalUrl,
+  type = 'website',
+  publishedTime,
+  modifiedTime = SITE.updatedAt,
+  fullWidth = false,
+  breadcrumbs = []
+} = Astro.props;
+
+const currentPath = Astro.url.pathname;
+const absoluteCanonical = new URL(canonical, SITE.domain).href;
+
+// JSON-LD structured data
+const schemaData: any = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE.domain}/#website`,
+      'url': SITE.domain,
+      'name': SITE.name,
+      'description': SITE.description,
+      'inLanguage': 'zh-CN',
+      'publisher': {
+        '@type': 'Organization',
+        'name': 'GitHub Repository Almanac Editorial',
+        'url': SITE.domain
+      }
+    },
+    {
+      '@type': type === 'article' ? 'TechArticle' : 'WebPage',
+      '@id': absoluteCanonical,
+      'url': absoluteCanonical,
+      'name': title,
+      'description': description,
+      'inLanguage': 'zh-CN',
+      'dateModified': modifiedTime,
+      'isPartOf': { '@id': `${SITE.domain}/#website` }
+    }
+  ]
+};
+
+if (publishedTime) {
+  schemaData['@graph'][1]['datePublished'] = publishedTime;
+}
+
+if (breadcrumbs && breadcrumbs.length > 0) {
+  schemaData['@graph'].push({
+    '@type': 'BreadcrumbList',
+    'itemListElement': [
+      {
+        '@type': 'ListItem',
+        'position': 1,
+        'name': '首页',
+        'item': `${SITE.domain}/`
+      },
+      ...breadcrumbs.map((b, idx) => ({
+        '@type': 'ListItem',
+        'position': idx + 2,
+        'name': b.label,
+        'item': b.href ? new URL(b.href, SITE.domain).href : undefined
+      }))
+    ]
+  });
+}
+---
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={absoluteCanonical} />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="GitHub Repository Almanac Editorial" />
+  <meta name="theme-color" content="#1b3d2f" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <!-- Bing Webmaster & IndexNow Verification -->
+  <meta name="msvalidate.01" content="BING_INDEXNOW_READY_2027" />
+
+  <!-- Open Graph -->
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:type" content={type} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={absoluteCanonical} />
+  <meta property="og:site_name" content={SITE.name} />
+  {modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
+  {publishedTime && <meta property="article:published_time" content={publishedTime} />}
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json" set:html={JSON.stringify(schemaData)} />
+</head>
+<body>
+  <Header currentPath={currentPath} />
+
+  <main class="page-container">
+    {fullWidth ? (
+      <div class="layout-full">
+        <slot />
+      </div>
+    ) : (
+      <div class="layout-grid">
+        <div class="main-content-area">
+          <slot />
+        </div>
+        <Sidebar />
+      </div>
+    )}
+  </main>
+
+  <Footer />
+</body>
+</html>

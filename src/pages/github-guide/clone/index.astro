@@ -1,0 +1,88 @@
+---
+import AlmanacLayout from '../../../layouts/AlmanacLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+
+const breadcrumbs = [
+  { label: 'GitHub 使用指南', href: '/github-guide/' },
+  { label: 'Git Clone 及连接异常指南' }
+];
+
+const title = 'Git Clone及连接异常指南2027｜克隆加速、代理配置与SSL超时排查';
+const description = '解决 Git Clone 缓慢、RPC failed、SSL connect error 与网络超时疑难，掌握全局/针对性代理配置、浅层克隆及 SSH 优化实战方案。';
+---
+
+<AlmanacLayout title={title} description={description} breadcrumbs={breadcrumbs}>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <article class="almanac-card" style="border-top: 4px solid var(--forest-green);">
+    <h1 style="font-size: 2rem; color: var(--forest-green-dark); margin-bottom: 0.75rem; line-height: 1.3;">
+      Git Clone 及连接异常指南 2027 · 克隆加速与网络代理配置实战
+    </h1>
+    <p style="font-size: 1.05rem; color: var(--text-ink); line-height: 1.8; margin-bottom: 1.5rem;">
+      在拉取 GitHub 开源项目或规则集时，频繁遭遇 <code>Failed to connect</code>、<code>RPC failed</code> 或只有几十 KB/s 的龟速？本手册提供稳定高效的 Git 终端网络优化配置方案。
+    </p>
+
+    <!-- 导航切换 -->
+    <nav class="guide-nav-tabs" style="margin-bottom: 1.75rem;">
+      <a href="/github-guide/" class="guide-nav-tab">指南首页</a>
+      <a href="/github-guide/search/" class="guide-nav-tab">精准搜索</a>
+      <a href="/github-guide/download/" class="guide-nav-tab">安全下载</a>
+      <a href="/github-guide/readme/" class="guide-nav-tab">文档阅读</a>
+      <a href="/github-guide/releases/" class="guide-nav-tab">版本管理</a>
+      <a href="/github-guide/topics/" class="guide-nav-tab">主题发现</a>
+      <a href="/github-guide/fork/" class="guide-nav-tab">Fork 分析</a>
+      <a href="/github-guide/clone/" class="guide-nav-tab active">克隆加速</a>
+    </nav>
+
+    <!-- 核心教程正文 -->
+    <div style="line-height: 1.85; color: var(--text-ink);">
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        01. 为 Git 配置本地代理端口（针对性限定）
+      </h2>
+      <p>
+        多数网络客户端运行后会在本地提供 HTTP 代理端口（如 7890）。为了避免全局代理影响内网或国内仓库，推荐仅针对 <code>github.com</code> 域名设置代理通道：
+      </p>
+
+      <div style="background: #2d3748; color: #f7fafc; padding: 1rem 1.25rem; border-radius: var(--radius-sm); font-family: monospace; font-size: 0.875rem; margin-bottom: 1rem;">
+        <span style="color: #a0aec0;"># 仅对 github.com 域名启用 HTTP 代理（以本地 7890 端口为例）</span><br />
+        git config --global http.https://github.com.proxy http://127.0.0.1:7890<br />
+        git config --global https.https://github.com.proxy http://127.0.0.1:7890<br /><br />
+        <span style="color: #a0aec0;"># 若需要取消代理设置</span><br />
+        git config --global --unset http.https://github.com.proxy<br />
+        git config --global --unset https.https://github.com.proxy
+      </div>
+
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        02. 使用浅层克隆（Shallow Clone）大幅减少传输量
+      </h2>
+      <p>
+        对于拥有数万次提交历史的超大项目（如内核项目或规则文件库），完整的 Git 历史对象数据可能高达数 GB。如果你仅需编译或使用最新代码，应加上 <code>--depth=1</code> 参数：
+      </p>
+      <div style="background: #ffffff; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 1rem 1.25rem; margin-bottom: 1rem;">
+        <code style="font-family: monospace; font-size: 0.9rem; color: var(--forest-green-dark); font-weight: 600;">
+          git clone --depth=1 https://github.com/MetaCubeX/mihomo.git
+        </code>
+        <p style="margin: 0.5rem 0 0; font-size: 0.85rem; color: var(--text-muted);">
+          该参数只克隆最新的一次 Commit 快照，跳过庞大的历史提交树，通常可将克隆时间从数十分钟压缩至几秒钟。
+        </p>
+      </div>
+
+      <h2 style="font-size: 1.35rem; color: var(--forest-green-dark); margin-top: 1.5rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 0.35rem;">
+        03. 常见连接报错与排查清单
+      </h2>
+      <ul style="padding-left: 1.25rem;">
+        <li><strong>RPC failed; curl 56 OpenSSL SSL_read: Connection reset</strong>：通常是因跨国网络链路突发抖动导致连接重置。可尝试调大 Git 缓冲区容量：<code>git config --global http.postBuffer 524288000</code>。</li>
+        <li><strong>SSL certificate problem: unable to get local issuer certificate</strong>：系统证书链缺失或安全软件拦截引起。不要盲目设置 <code>http.sslVerify false</code>，应优先修复系统根证书。</li>
+        <li><strong>Failed to connect to 127.0.0.1 port xxxx: Connection refused</strong>：此前配置了代理端口，但客户端未启动或端口号已改变。检查本地客户端当前实际混合端口或通过命令取消旧代理即可恢复。</li>
+      </ul>
+
+      <div style="background: var(--bg-paper); padding: 1.25rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); margin-top: 1.5rem;">
+        <h3 style="font-size: 1.1rem; color: var(--forest-green-dark); margin-bottom: 0.5rem;">关联专题推荐</h3>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="/github-guide/download/" style="color: var(--forest-green); font-weight: 600;">开源项目安全下载指南 →</a>
+          <a href="/articles/is-github-download-safe-verification-guide/" style="color: var(--forest-green); font-weight: 600;">新手必读下载防坑指南 →</a>
+        </div>
+      </div>
+    </div>
+  </article>
+</AlmanacLayout>

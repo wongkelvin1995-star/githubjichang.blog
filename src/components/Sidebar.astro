@@ -1,0 +1,75 @@
+---
+import airportsData from '../data/airports.json';
+import reposData from '../data/repos.json';
+import AirportDirectoryWidget from './AirportDirectoryWidget.astro';
+import VerifiedBrandsWidget from './VerifiedBrandsWidget.astro';
+
+const topRepos = [...reposData].sort((a, b) => b.stars - a.stars).slice(0, 5);
+---
+
+<aside class="sidebar-wrapper" aria-label="辅助年鉴导航">
+  <!-- 站内搜索索引 -->
+  <div class="almanac-card" style="padding: 1.25rem;">
+    <h3 style="font-size: 1.15rem; margin-top: 0; margin-bottom: 0.75rem; border-bottom: 2px solid var(--border-subtle); padding-bottom: 0.4rem;">
+      🔍 全站资源快捷检索
+    </h3>
+    <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+      快速查找 80+ 开源仓库、18 家机场品牌与 30 篇技术专栏：
+    </p>
+    <div style="display: flex; gap: 0.4rem;">
+      <input 
+        type="search" 
+        id="side-search-input" 
+        placeholder="输入关键词，如 mihomo / 专线..." 
+        style="flex: 1; padding: 0.4rem 0.6rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); font-size: 0.875rem; font-family: inherit;"
+        onkeydown="if(event.key==='Enter'){location.href='/repositories/?q='+encodeURIComponent(this.value)}"
+      />
+      <button 
+        onclick="const v=document.getElementById('side-search-input').value; if(v) location.href='/repositories/?q='+encodeURIComponent(v)"
+        class="btn btn-primary" 
+        style="padding: 0.4rem 0.75rem; font-size: 0.85rem;"
+      >
+        搜索
+      </button>
+    </div>
+  </div>
+
+  <!-- 核心新增模块：机场目录（快速查看热门机场与品牌资料，消除右侧留白） -->
+  <AirportDirectoryWidget />
+
+  <!-- 专项优化模块：已核验机场品牌（品牌可信度、4行统一排版、30-55字独立特色介绍） -->
+  <VerifiedBrandsWidget />
+
+  <!-- 高关注度 GitHub 仓库 -->
+  <div class="almanac-card" style="padding: 1.25rem;">
+    <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.75rem; border-bottom: 2px solid var(--border-subtle); padding-bottom: 0.4rem;">
+      <h3 style="font-size: 1.15rem; margin: 0;">⭐ 热门开源仓库</h3>
+      <a href="/repositories/" style="font-size: 0.8rem;">全部 80+ →</a>
+    </div>
+    <ul style="list-style: none;">
+      {topRepos.map(r => (
+        <li style="margin-bottom: 0.85rem; padding-bottom: 0.85rem; border-bottom: 1px dashed var(--border-subtle);">
+          <div style="display: flex; justify-content: space-between; align-items: baseline;">
+            <a href={r.url} target="_blank" rel="noopener noreferrer" style="font-family: var(--font-mono); font-weight: 600; font-size: 0.875rem; color: var(--forest-green-dark);">
+              {r.repo}
+            </a>
+            <span style="font-size: 0.75rem; color: #b07d2b; font-weight: 600;">★ {r.stars.toLocaleString()}</span>
+          </div>
+          <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.2rem; line-height: 1.4;">
+            {r.zh ? r.zh.slice(0, 35) + '...' : r.description.slice(0, 35) + '...'}
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+
+  <!-- 商业披露说明 -->
+  <div class="almanac-card" style="padding: 1.1rem; background: var(--bg-subtle); border-left: 3px solid var(--bronze-gold);">
+    <h4 style="font-size: 0.95rem; margin-top: 0; margin-bottom: 0.4rem; color: var(--forest-green-dark);">
+      ⚖️ 独立性与商业披露
+    </h4>
+    <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0; line-height: 1.6;">
+      本站不冒充 GitHub 官方。开源仓库与商业机场为独立体系。点击机场“官方购买”链接可能产生推广返利，但绝不影响数据客观性与核验事实。
+    </p>
+  </div>
+</aside>

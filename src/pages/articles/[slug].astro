@@ -1,0 +1,106 @@
+---
+import AlmanacLayout from '../../layouts/AlmanacLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import AirportCard from '../../components/AirportCard.astro';
+import RepoCard from '../../components/RepoCard.astro';
+import { getArticles } from '../../lib/articles';
+import { renderMarkdown } from '../../lib/render-markdown';
+import airportsData from '../../data/airports.json';
+import reposData from '../../data/repos.json';
+
+export async function getStaticPaths() {
+  const articles = getArticles();
+  return articles.map(art => ({
+    params: { slug: art.slug },
+    props: { article: art }
+  }));
+}
+
+const { article } = Astro.props;
+const htmlContent = renderMarkdown(article.rawMarkdown);
+
+// Find related airport brands and repos
+const relatedBrands = article.relatedBrands.map(s => airportsData.find(a => a.slug === s)).filter(Boolean);
+const focusRepos = article.focusRepos.map(f => reposData.find(r => r.full === f)).filter(Boolean);
+
+const breadcrumbs = [
+  { label: '技术文章专栏', href: '/articles/' },
+  { label: article.category, href: `/articles/?category=${encodeURIComponent(article.category)}` },
+  { label: article.title }
+];
+---
+
+<AlmanacLayout 
+  title={`${article.seoTitle || article.title}｜GitHub机场推荐2027`}
+  description={article.description}
+  canonical={`/articles/${article.slug}/`}
+  type="article"
+  publishedTime={article.publishedAt}
+  modifiedTime={article.updatedAt}
+  breadcrumbs={breadcrumbs}
+>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <article class="almanac-card" style="border-top: 4px solid var(--forest-green); padding: 2.25rem 2rem;">
+    <!-- 文章头部元数据 -->
+    <header style="border-bottom: 2px solid var(--border-subtle); padding-bottom: 1.25rem; margin-bottom: 1.75rem;">
+      <div style="display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.75rem; flex-wrap: wrap;">
+        <span class="tag tag-green">{article.category}</span>
+        <span style="font-size: 0.85rem; color: var(--text-light);">发布日期：{article.publishedAt}</span>
+        <span style="font-size: 0.85rem; color: var(--text-light);">· 更新日期：{article.updatedAt}</span>
+        <span style="font-size: 0.85rem; color: var(--text-light);">· 全文约 {article.charCount.toLocaleString()} 字</span>
+      </div>
+
+      <h1 style="font-size: 2.2rem; color: var(--forest-green-dark); line-height: 1.3; margin-bottom: 0.75rem;">
+        {article.title}
+      </h1>
+
+      <p style="font-size: 1.05rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 0;">
+        <strong>导读摘要：</strong>{article.summary}
+      </p>
+    </header>
+
+    <!-- 文章正文 -->
+    <div class="article-body-content" set:html={htmlContent} />
+
+    <!-- 关联的开源项目 -->
+    {focusRepos.length > 0 && (
+      <section style="margin-top: 2.5rem; border-top: 2px solid var(--border-subtle); padding-top: 1.5rem;">
+        <h2 style="font-size: 1.45rem;">⭐ 本文涉及的核心 GitHub 开源仓库</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1rem; margin-top: 1rem;">
+          {focusRepos.map(r => (
+            <RepoCard repo={r} />
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- 关联的机场品牌与商业披露 -->
+    {relatedBrands.length > 0 && (
+      <section style="margin-top: 2.5rem; border-top: 2px solid var(--border-subtle); padding-top: 1.5rem;">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem;">
+          <h2 style="font-size: 1.45rem; margin: 0;">🏢 相关机场品牌与网络服务档案</h2>
+          <span style="font-size: 0.8rem; color: var(--text-muted);">商业推广已披露 · 保留原始链接</span>
+        </div>
+        <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 1rem;">
+          针对本文涉及的网络连接与客户端分流配置，以下展示具备相关协议兼容资料的已核验机场品牌：
+        </p>
+        <div class="brand-card-grid">
+          {relatedBrands.map(b => (
+            <AirportCard brand={b} />
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- 尾部导航与版权 -->
+    <footer style="margin-top: 3rem; padding-top: 1.5rem; border-top: 1px dashed var(--border-color); font-size: 0.875rem; color: var(--text-muted); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+      <div>
+        <span>关键词：{article.keywords.join('、')}</span>
+      </div>
+      <div>
+        <a href="/articles/" class="btn btn-outline" style="font-size: 0.85rem;">← 返回文章专栏目录</a>
+      </div>
+    </footer>
+  </article>
+</AlmanacLayout>
