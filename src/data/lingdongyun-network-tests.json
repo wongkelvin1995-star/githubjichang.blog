@@ -97,10 +97,10 @@
       "region": "五大地区 (新加坡/香港/台湾/日本/美国)",
       "source": "灵动云官方客户端实测截屏归档",
       "description": "2026年11月29日采集自灵动云官方客户端的实时显示延迟，涵盖5个地区共60个独立节点，已对用户敏感标识进行脱敏遮盖处理。",
-      "src": "/images/tests/lingdongyun/lingdongyun-node-latency-2026-11-29.jpg",
+      "src": "/images/tests/lingdongyun/lingdongyun-node-latency-2026-11-29.webp",
       "alt": "灵动云2026年11月29日五大地区60个节点历史延迟测试记录截图",
-      "width": 1080,
-      "height": 1920
+      "width": 1024,
+      "height": 768
     },
     {
       "id": "bandwidth-infographic",
@@ -109,10 +109,10 @@
       "region": "香港 / 新加坡 / 美国",
       "source": "第三方网络环境测试归档",
       "description": "基于中国联通网络环境对各地区典型节点的下载吞吐量与上传带宽汇总看板。",
-      "src": "/images/tests/lingdongyun/lingdongyun-bandwidth-infographic.png",
+      "src": "/images/tests/lingdongyun/lingdongyun-bandwidth-infographic.webp",
       "alt": "灵动云网络测速与宽带性能信息图表",
-      "width": 1200,
-      "height": 2400
+      "width": 1448,
+      "height": 1086
     },
     {
       "id": "cloudflare-4nodes",
@@ -121,10 +121,10 @@
       "region": "香港 / 新加坡 / 美国",
       "source": "Cloudflare Speed Test 网页引擎实测",
       "description": "展示四个测速样本的下载速率、上传速率、延迟以及抖动指标原始截图证据。",
-      "src": "/images/tests/lingdongyun/lingdongyun-cloudflare-4nodes.png",
+      "src": "/images/tests/lingdongyun/lingdongyun-cloudflare-4nodes.webp",
       "alt": "灵动云 Cloudflare 测速结果原始截图",
-      "width": 1280,
-      "height": 960
+      "width": 2000,
+      "height": 2161
     },
     {
       "id": "full-report-light",
@@ -133,10 +133,10 @@
       "region": "全球节点综合",
       "source": "传统年鉴评测组归档",
       "description": "包含节点延迟统计分布、吞吐稳定性与多端适配综合评分看板。",
-      "src": "/images/tests/lingdongyun/lingdongyun-full-report-light.png",
+      "src": "/images/tests/lingdongyun/lingdongyun-full-report-light.webp",
       "alt": "灵动云网络性能全维度综合评测报告白底高清版",
-      "width": 1400,
-      "height": 2800
+      "width": 2000,
+      "height": 1369
     },
     {
       "id": "full-report-dark",
@@ -145,10 +145,10 @@
       "region": "全球节点综合",
       "source": "传统年鉴评测组归档",
       "description": "深色高对比度版评测大图，便于在不同光线环境与屏幕下核验参数细节。",
-      "src": "/images/tests/lingdongyun/lingdongyun-full-report-dark.png",
+      "src": "/images/tests/lingdongyun/lingdongyun-full-report-dark.webp",
       "alt": "灵动云网络性能全维度评测报告深色版",
-      "width": 1400,
-      "height": 2800
+      "width": 2000,
+      "height": 1369
     }
   ],
   "nodes": [
